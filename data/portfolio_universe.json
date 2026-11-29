@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-11-28T17:59:14Z",
+ "fetched_at": "2026-11-29T18:33:51Z",
  "source_fetched_at": {
-  "portfolio": "2026-11-28T17:59:14Z",
-  "speedrun": "2026-11-28T17:59:14Z",
-  "investments": "2026-11-28T17:59:14Z"
+  "portfolio": "2026-11-29T18:33:51Z",
+  "speedrun": "2026-11-29T18:33:51Z",
+  "investments": "2026-11-29T18:33:51Z"
  },
- "on_network": 340,
- "off_network": 1076,
+ "on_network": 338,
+ "off_network": 1078,
  "companies": [
   {
    "slug": "abridge",
@@ -1477,7 +1477,7 @@
    "url": "https://speedrun-talent-network.com/companies/benchling",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 63,
+   "open_roles": 61,
    "location": "San Francisco, California",
    "industries": [
     "Bio Health"
@@ -1504,7 +1504,6 @@
     "San Diego",
     "San Francisco",
     "Tarrytown",
-    "United States",
     "Zurich"
    ],
    "investors": [
@@ -1685,47 +1684,6 @@
     "a16z:bounce"
    ],
    "website": "https://bounce.com/"
-  },
-  {
-   "slug": "braintrust-data",
-   "name": "Braintrust",
-   "url": "https://speedrun-talent-network.com/companies/braintrust-data",
-   "tier": "a16z",
-   "cohort": null,
-   "open_roles": 35,
-   "location": "San Francisco, California",
-   "industries": [
-    "AI"
-   ],
-   "blurb": "AI observability platform for teams shipping agents: trace production traffic, run evals, and catch regressions before they reach users.",
-   "logo": "https://www.braintrust.dev/icon180.png?v=2",
-   "stage": "growth",
-   "remote_policy": null,
-   "functions": [
-    "design",
-    "engineering",
-    "marketing",
-    "operations",
-    "sales"
-   ],
-   "cities": [
-    "Austin",
-    "Chicago",
-    "Denver",
-    "London",
-    "New York",
-    "San Francisco"
-   ],
-   "investors": [
-    "Andreessen Horowitz",
-    "Greylock Partners"
-   ],
-   "on_network": true,
-   "also": [
-    "a16z:braintrust-data",
-    "a16z:braintrust"
-   ],
-   "website": "https://www.braintrust.dev/"
   },
   {
    "slug": "brief",
@@ -3767,7 +3725,7 @@
    "url": "https://speedrun-talent-network.com/companies/flexport",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 209,
+   "open_roles": 207,
    "location": "San Francisco, California",
    "industries": [
     "American Dynamism",
@@ -8069,7 +8027,7 @@
    "url": "https://speedrun-talent-network.com/companies/pave",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 15,
+   "open_roles": 14,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise",
@@ -8309,7 +8267,7 @@
    "url": "https://speedrun-talent-network.com/companies/pindrop",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 21,
+   "open_roles": 20,
    "location": "Atlanta, GA",
    "industries": [
     "Security",
@@ -9600,7 +9558,7 @@
    "url": "https://speedrun-talent-network.com/companies/shield-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 686,
+   "open_roles": 685,
    "location": "San Diego, California",
    "industries": [
     "American Dynamism",
@@ -10920,7 +10878,7 @@
    "url": "https://speedrun-talent-network.com/companies/tanium",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 67,
+   "open_roles": 66,
    "location": "Kirkland, Washington",
    "industries": [
     "Enterprise"
@@ -11040,35 +10998,6 @@
    "website": "https://temporal.io"
   },
   {
-   "slug": "tenera",
-   "name": "Tenera",
-   "url": "https://speedrun-talent-network.com/companies/tenera",
-   "tier": "speedrun",
-   "cohort": "SR007",
-   "open_roles": 1,
-   "location": "San Francisco, California",
-   "industries": [
-    "Enterprise SaaS",
-    "AI Agents",
-    "Dev Tools & DevOps"
-   ],
-   "blurb": "Simulation models that predict how users react to software before it ships, for product teams at Fortune 500s",
-   "logo": "https://cdn.a16zspeedrun.com/platform/companies/feea385a-4fe5-4dd9-8c33-3392b91af281/logos/cropped.png",
-   "stage": "series-a",
-   "remote_policy": "onsite-leaning",
-   "functions": [
-    "engineering"
-   ],
-   "cities": [
-    "San Francisco"
-   ],
-   "investors": [],
-   "on_network": true,
-   "also": [
-    "speedrun:tenera"
-   ]
-  },
-  {
    "slug": "tenex-ai",
    "name": "TENEX.AI",
    "url": "https://speedrun-talent-network.com/companies/tenex-ai",
@@ -11112,7 +11041,7 @@
    "url": "https://speedrun-talent-network.com/companies/tennr",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 24,
+   "open_roles": 23,
    "location": "New York, New York",
    "industries": [
     "Bio Health",
@@ -11125,7 +11054,6 @@
    "functions": [
     "design",
     "engineering",
-    "marketing",
     "operations",
     "other",
     "product",
@@ -13144,6 +13072,25 @@
     "Frontier"
    ],
    "first_funded": "2023-10-04 00:00:00"
+  },
+  {
+   "slug": "a16z:braintrust-data",
+   "name": "Braintrust",
+   "tier": "a16z",
+   "on_network": false,
+   "location": null,
+   "blurb": null,
+   "url": "https://a16z.com/companies/braintrust-data/",
+   "website": "https://www.braintrust.dev/",
+   "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/04/logo_0018b00002YcK2wAAF-20260406210450.svg",
+   "focus_areas": [
+    "Infra"
+   ],
+   "first_funded": "2024-02-27 00:00:00",
+   "also": [
+    "braintrust-data",
+    "a16z:braintrust"
+   ]
   },
   {
    "slug": "a16z:branch-international",
@@ -19824,6 +19771,21 @@
    "url": "https://speedrun.a16z.com/companies/switchfrog",
    "website": null,
    "logo": "https://cdn.a16zspeedrun.com/platform/companies/882b63b7-9552-4f56-a901-4899b79467e2/logos/cropped_e2RptHF.png"
+  },
+  {
+   "slug": "speedrun:tenera",
+   "name": "Tenera",
+   "tier": "speedrun",
+   "on_network": false,
+   "cohort": "SR007",
+   "location": "San Francisco, California",
+   "blurb": "Simulation models that predict how users react to software before it ships, for product teams at Fortune 500s",
+   "url": "https://speedrun.a16z.com/companies/tenera",
+   "website": null,
+   "logo": "https://cdn.a16zspeedrun.com/platform/companies/feea385a-4fe5-4dd9-8c33-3392b91af281/logos/cropped.png",
+   "also": [
+    "tenera"
+   ]
   },
   {
    "slug": "speedrun:truli",

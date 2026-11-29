@@ -1,11 +1,11 @@
 {
- "fetched_at": "2026-11-28T17:59:14Z",
- "listed_total": 761,
- "portfolio_total": 340,
+ "fetched_at": "2026-11-29T18:33:51Z",
+ "listed_total": 759,
+ "portfolio_total": 338,
  "tiers": {
-  "a16z": 292,
+  "a16z": 291,
   "market": 421,
-  "speedrun": 48
+  "speedrun": 47
  },
  "companies": [
   {
@@ -1281,7 +1281,7 @@
    "url": "https://speedrun-talent-network.com/companies/benchling",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 63,
+   "open_roles": 61,
    "location": "San Francisco, California",
    "industries": [
     "Bio Health"
@@ -1308,7 +1308,6 @@
     "San Diego",
     "San Francisco",
     "Tarrytown",
-    "United States",
     "Zurich"
    ],
    "investors": [
@@ -1459,41 +1458,6 @@
    "investors": [
     "Andreessen Horowitz",
     "General Catalyst"
-   ]
-  },
-  {
-   "slug": "braintrust-data",
-   "name": "Braintrust",
-   "url": "https://speedrun-talent-network.com/companies/braintrust-data",
-   "tier": "a16z",
-   "cohort": null,
-   "open_roles": 35,
-   "location": "San Francisco, California",
-   "industries": [
-    "AI"
-   ],
-   "blurb": "AI observability platform for teams shipping agents: trace production traffic, run evals, and catch regressions before they reach users.",
-   "logo": "https://www.braintrust.dev/icon180.png?v=2",
-   "stage": "growth",
-   "remote_policy": null,
-   "functions": [
-    "design",
-    "engineering",
-    "marketing",
-    "operations",
-    "sales"
-   ],
-   "cities": [
-    "Austin",
-    "Chicago",
-    "Denver",
-    "London",
-    "New York",
-    "San Francisco"
-   ],
-   "investors": [
-    "Andreessen Horowitz",
-    "Greylock Partners"
    ]
   },
   {
@@ -3284,7 +3248,7 @@
    "url": "https://speedrun-talent-network.com/companies/flexport",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 209,
+   "open_roles": 207,
    "location": "San Francisco, California",
    "industries": [
     "American Dynamism",
@@ -7021,7 +6985,7 @@
    "url": "https://speedrun-talent-network.com/companies/pave",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 15,
+   "open_roles": 14,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise",
@@ -7229,7 +7193,7 @@
    "url": "https://speedrun-talent-network.com/companies/pindrop",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 21,
+   "open_roles": 20,
    "location": "Atlanta, GA",
    "industries": [
     "Security",
@@ -8356,7 +8320,7 @@
    "url": "https://speedrun-talent-network.com/companies/shield-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 686,
+   "open_roles": 685,
    "location": "San Diego, California",
    "industries": [
     "American Dynamism",
@@ -9541,7 +9505,7 @@
    "url": "https://speedrun-talent-network.com/companies/tanium",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 67,
+   "open_roles": 66,
    "location": "Kirkland, Washington",
    "industries": [
     "Enterprise"
@@ -9650,31 +9614,6 @@
    "investors": []
   },
   {
-   "slug": "tenera",
-   "name": "Tenera",
-   "url": "https://speedrun-talent-network.com/companies/tenera",
-   "tier": "speedrun",
-   "cohort": "SR007",
-   "open_roles": 1,
-   "location": "San Francisco, California",
-   "industries": [
-    "Enterprise SaaS",
-    "AI Agents",
-    "Dev Tools & DevOps"
-   ],
-   "blurb": "Simulation models that predict how users react to software before it ships, for product teams at Fortune 500s",
-   "logo": "https://cdn.a16zspeedrun.com/platform/companies/feea385a-4fe5-4dd9-8c33-3392b91af281/logos/cropped.png",
-   "stage": "series-a",
-   "remote_policy": "onsite-leaning",
-   "functions": [
-    "engineering"
-   ],
-   "cities": [
-    "San Francisco"
-   ],
-   "investors": []
-  },
-  {
    "slug": "tenex-ai",
    "name": "TENEX.AI",
    "url": "https://speedrun-talent-network.com/companies/tenex-ai",
@@ -9717,7 +9656,7 @@
    "url": "https://speedrun-talent-network.com/companies/tennr",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 24,
+   "open_roles": 23,
    "location": "New York, New York",
    "industries": [
     "Bio Health",
@@ -9730,7 +9669,6 @@
    "functions": [
     "design",
     "engineering",
-    "marketing",
     "operations",
     "other",
     "product",
