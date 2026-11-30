@@ -45,7 +45,7 @@
     "url": "https://speedrun-talent-network.com/companies/armadin",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 25,
+    "open_roles": 30,
     "location": "Palo Alto, CA",
     "blurb": "Offensive security run by AI agents: specialized agents probe a company's systems and test whether weaknesses chain into real attack paths. Founded by Mandiant founder Kevin Mandia.",
     "stage": "series-a",
@@ -131,7 +131,7 @@
     "url": "https://speedrun-talent-network.com/companies/stuut",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 24,
+    "open_roles": 21,
     "location": "San Francisco, California",
     "blurb": "Agentic AI for accounts receivable: runs collections outreach, payment matching, and dispute resolution across the order-to-cash cycle. Partnered with Fiserv on enterprise receivables.",
     "stage": "seed",
@@ -141,18 +141,17 @@
      "Khosla Ventures"
     ],
     "functions": [
-     "design",
      "engineering",
      "marketing",
      "other",
      "sales"
     ],
     "cities": [
-     "Chicago",
      "Dublin",
      "London",
      "New York",
-     "San Francisco"
+     "San Francisco",
+     "United States of America"
     ],
     "logo": "https://cdn.prod.website-files.com/6a071561c8d2a321a5d0a044/6a07419e7826e9c19b955997_stuut-webclip.png"
    },
@@ -194,7 +193,7 @@
     "url": "https://speedrun-talent-network.com/companies/harvey",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 387,
+    "open_roles": 385,
     "location": "San Francisco, California",
     "blurb": "AI agents that execute legal work end-to-end: contract analysis, due diligence, compliance, and litigation, for law firms and corporate legal teams.",
     "stage": "growth",

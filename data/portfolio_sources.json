@@ -1,7 +1,22 @@
 {
  "portfolio": {
-  "fetched_at": "2026-11-29T18:33:51Z",
+  "fetched_at": "2026-11-30T23:09:59Z",
   "companies": [
+   {
+    "slug": "a16z:embo",
+    "name": "Embo",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Embo is developing AI models that help humanoid robots understand the physical world, learn motor skills, and perform tasks in new environments.",
+    "url": "https://a16z.com/companies/embo/",
+    "website": "https://embo.com/",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/11/logo_001Up000007boEjIAI-20261112181621.svg",
+    "focus_areas": [
+     "Infra"
+    ],
+    "first_funded": "2026-11-23 00:00:00"
+   },
    {
     "slug": "a16z:boltz",
     "name": "Boltz",
@@ -10642,7 +10657,7 @@
   ]
  },
  "speedrun": {
-  "fetched_at": "2026-11-29T18:33:51Z",
+  "fetched_at": "2026-11-30T23:09:59Z",
   "companies": [
    {
     "slug": "speedrun:abliteration",
@@ -10861,6 +10876,18 @@
     "logo": "https://cdn.a16zspeedrun.com/platform/companies/945a95c0-632a-4987-82bf-0eaaac3cc73f/logos/cropped_ceMuzST.png"
    },
    {
+    "slug": "speedrun:embrasure",
+    "name": "Contrast",
+    "tier": "speedrun",
+    "on_network": false,
+    "cohort": "SR007",
+    "location": "San Francisco, California",
+    "blurb": "The fastest, realtime, open data warehouse built for agents.",
+    "url": "https://speedrun.a16z.com/companies/embrasure",
+    "website": null,
+    "logo": "https://cdn.a16zspeedrun.com/platform/companies/6f7e695f-6c95-47c2-8901-c26bd26ed4d5/logos/Embrasure_ProfilePicture_2.png"
+   },
+   {
     "slug": "speedrun:contxt",
     "name": "Contxt",
     "tier": "speedrun",
@@ -10955,18 +10982,6 @@
     "url": "https://speedrun.a16z.com/companies/elu",
     "website": null,
     "logo": "https://cdn.a16zspeedrun.com/platform/companies/abcc260a-c6be-4522-ba65-346255bba943/logos/cropped_FKZq8Rg.png"
-   },
-   {
-    "slug": "speedrun:embrasure",
-    "name": "Embrasure",
-    "tier": "speedrun",
-    "on_network": false,
-    "cohort": "SR007",
-    "location": "San Francisco, California",
-    "blurb": "An autonomous data warehouse run entirely by AI agents that build pipelines, maintain data, and discover business opportunities.",
-    "url": "https://speedrun.a16z.com/companies/embrasure",
-    "website": null,
-    "logo": "https://cdn.a16zspeedrun.com/platform/companies/6f7e695f-6c95-47c2-8901-c26bd26ed4d5/logos/Embrasure_ProfilePicture_2.png"
    },
    {
     "slug": "speedrun:fictional",
@@ -11595,7 +11610,7 @@
   ]
  },
  "investments": {
-  "fetched_at": "2026-11-29T18:33:51Z",
+  "fetched_at": "2026-11-30T23:09:59Z",
   "companies": [
    {
     "slug": "a16z:0x",
