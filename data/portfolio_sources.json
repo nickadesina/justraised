@@ -1,7 +1,22 @@
 {
  "portfolio": {
-  "fetched_at": "2026-11-30T23:09:59Z",
+  "fetched_at": "2026-12-02T07:36:53Z",
   "companies": [
+   {
+    "slug": "a16z:pure",
+    "name": "Pure",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Pure is a marketplace for buying and selling precious metals and rare coins, with live bids and offers, item authentication, and insured shipping.",
+    "url": "https://a16z.com/companies/pure/",
+    "website": "https://collectpure.com",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/10/logo_0018b00002SF2ACAA1-20261015204130.svg",
+    "focus_areas": [
+     "Consumer"
+    ],
+    "first_funded": "2026-12-01 00:00:00"
+   },
    {
     "slug": "a16z:embo",
     "name": "Embo",
@@ -106,19 +121,6 @@
      "Infra"
     ],
     "first_funded": "2026-11-04 00:00:00"
-   },
-   {
-    "slug": "a16z:tutor-intelligence",
-    "name": "Tutor Intelligence",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": "Tutor Intelligence develops AI-powered robots for factories and warehouses, automating palletizing, case picking, and order fulfillment within existing facilities.",
-    "url": "https://a16z.com/companies/tutor-intelligence/",
-    "website": "https://tutorintelligence.com/",
-    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/10/logo_0011E00001qCZ4yQAG-20261014145852.svg",
-    "focus_areas": [],
-    "first_funded": "2026-11-02 00:00:00"
    },
    {
     "slug": "a16z:hopin",
@@ -7872,22 +7874,6 @@
     "first_funded": "2019-10-04 00:00:00"
    },
    {
-    "slug": "a16z:rune-technologies",
-    "name": "Rune Technologies",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": "https://a16z.com/companies/rune-technologies/",
-    "website": "https://www.runetech.co/",
-    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2025/10/logo_001Up000006x8B1IAI-20250305181314.svg",
-    "focus_areas": [
-     "American Dynamism",
-     "Seed"
-    ],
-    "first_funded": "2024-06-26 00:00:00"
-   },
-   {
     "slug": "a16z:runloop",
     "name": "Runloop",
     "tier": "a16z",
@@ -9573,6 +9559,19 @@
     "first_funded": "2021-06-08 00:00:00"
    },
    {
+    "slug": "a16z:tutor-intelligence",
+    "name": "Tutor Intelligence",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Tutor Intelligence develops AI-powered robots for factories and warehouses, automating palletizing, case picking, and order fulfillment within existing facilities.",
+    "url": "https://a16z.com/companies/tutor-intelligence/",
+    "website": "https://tutorintelligence.com/",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/10/logo_0011E00001qCZ4yQAG-20261014145852.svg",
+    "focus_areas": [],
+    "first_funded": "2026-11-02 00:00:00"
+   },
+   {
     "slug": "a16z:typesafe-ai",
     "name": "TypeSafe AI",
     "tier": "a16z",
@@ -10598,6 +10597,7 @@
    "rockmelt",
    "rome therapeutics",
    "rtfkt",
+   "rune",
    "samsara",
    "scribe therapeutics",
    "season health",
@@ -10657,7 +10657,7 @@
   ]
  },
  "speedrun": {
-  "fetched_at": "2026-11-30T23:09:59Z",
+  "fetched_at": "2026-12-02T07:36:53Z",
   "companies": [
    {
     "slug": "speedrun:abliteration",
@@ -10845,7 +10845,7 @@
     "tier": "speedrun",
     "on_network": false,
     "cohort": "SR007",
-    "location": "San Francisco, California",
+    "location": "London, United Kingdom",
     "blurb": "The virtual Chief AI Officer that turns AI into P&L impact. 7-digit live ARR, 50% MoM, ex-McKinsey and Meta ML team.",
     "url": "https://speedrun.a16z.com/companies/codos",
     "website": null,
@@ -11610,7 +11610,7 @@
   ]
  },
  "investments": {
-  "fetched_at": "2026-11-30T23:09:59Z",
+  "fetched_at": "2026-12-02T07:36:53Z",
   "companies": [
    {
     "slug": "a16z:0x",
