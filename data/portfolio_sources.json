@@ -1,6 +1,6 @@
 {
  "portfolio": {
-  "fetched_at": "2026-12-02T07:36:53Z",
+  "fetched_at": "2026-12-03T12:20:21Z",
   "companies": [
    {
     "slug": "a16z:pure",
@@ -4729,7 +4729,7 @@
     "location": null,
     "blurb": "Kaizen builds and runs the application layer for America's mission-critical services, helping federal agencies replace legacy systems with AI-native applications that warfighters, public servants, Veterans, and citizens rely on to complete essential work. ",
     "url": "https://a16z.com/companies/kaizen-labs/",
-    "website": "https://www.kaizenlabs.com/",
+    "website": "https://www.kaizenlabs.co/",
     "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/11/logo_0018b000024pNtzAAE-20261117162637.svg",
     "focus_areas": [
      "American Dynamism"
@@ -6783,7 +6783,7 @@
     "location": null,
     "blurb": "Palmstreet is the #1 live shopping app for rare plants, handmade crafts, & unique goods. Founded in 2020 by Instagram and Apple veterans, Palmstreet began as a plant identification app and quickly evolved into a trailblazer in live shopping.",
     "url": "https://a16z.com/companies/palmstreet/",
-    "website": "https://palmstreet.app/",
+    "website": "https://palmstreet.com/",
     "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2025/05/logo_0018b00002YczjrAAB-20250523111435.svg",
     "focus_areas": [
      "Consumer"
@@ -6923,7 +6923,7 @@
     "location": null,
     "blurb": "Petual's AI agents deliver audit testing results from any dataset in minutes, with better than human precision.",
     "url": "https://a16z.com/companies/petual/",
-    "website": "https://www.petual.ai/",
+    "website": "https://petual.com/",
     "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/03/logo_001Up000007SmAXIA0-20260319110201.svg",
     "focus_areas": [
      "Fintech"
@@ -9363,7 +9363,7 @@
     "location": null,
     "blurb": "Toma builds AI agents that automate customer communications and operational tasks for automotive dealerships.",
     "url": "https://a16z.com/companies/toma/",
-    "website": "https://toma.so",
+    "website": "https://www.toma.com/",
     "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2025/05/logo_001Up000006uplxIAA-20250528141315.svg",
     "focus_areas": [
      "Enterprise"
@@ -10657,7 +10657,7 @@
   ]
  },
  "speedrun": {
-  "fetched_at": "2026-12-02T07:36:53Z",
+  "fetched_at": "2026-12-03T12:20:21Z",
   "companies": [
    {
     "slug": "speedrun:abliteration",
@@ -11610,7 +11610,7 @@
   ]
  },
  "investments": {
-  "fetched_at": "2026-12-02T07:36:53Z",
+  "fetched_at": "2026-12-03T12:20:21Z",
   "companies": [
    {
     "slug": "a16z:0x",
