@@ -1,7 +1,22 @@
 {
  "portfolio": {
-  "fetched_at": "2026-12-03T12:20:21Z",
+  "fetched_at": "2026-12-04T18:47:15Z",
   "companies": [
+   {
+    "slug": "a16z:pangram",
+    "name": "Pangram",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Pangram builds AI detection software for educators, publishers, and businesses, helping them identify AI-generated text and images and check written content for plagiarism.",
+    "url": "https://a16z.com/companies/pangram/",
+    "website": "https://pangram.com",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/10/logo_001Up000007b37mIAA-20261014150005.svg",
+    "focus_areas": [
+     "Consumer"
+    ],
+    "first_funded": "2026-12-03 00:00:00"
+   },
    {
     "slug": "a16z:pure",
     "name": "Pure",
@@ -106,21 +121,6 @@
      "Infra"
     ],
     "first_funded": "2026-11-10 00:00:00"
-   },
-   {
-    "slug": "a16z:phaze",
-    "name": "Phaze",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": "Phaze builds remote desktop software that lets teams and AI agents access and operate workstations, with support for demanding 3D and CAD applications.",
-    "url": "https://a16z.com/companies/phaze/",
-    "website": "https://phaze.app/",
-    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/11/logo_001Up00000ENK62IAH-20261103234152.svg",
-    "focus_areas": [
-     "Infra"
-    ],
-    "first_funded": "2026-11-04 00:00:00"
    },
    {
     "slug": "a16z:hopin",
@@ -230,6 +230,21 @@
      "Seed"
     ],
     "first_funded": "2018-10-04 00:00:00"
+   },
+   {
+    "slug": "a16z:aerodome",
+    "name": "Aerodome",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Aerodome is bringing the future of air support to public safety agencies around the world. Using a fully integrated, fully remote, automated, and AI-driven software operating system, we equip agencies with highly advanced, 24/7 drone-as-first-response capabilities. This means police and fire departments can automatically fly a drone to an emergency incident located anywhere in their city in less t",
+    "url": "https://a16z.com/companies/aerodome/",
+    "website": "https://www.aerodome.com/",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2023/10/logo_0018b00002OJRxVAAX-20231030154417.svg",
+    "focus_areas": [
+     "American Dynamism"
+    ],
+    "first_funded": "2023-06-06 00:00:00"
    },
    {
     "slug": "a16z:airbase-2",
@@ -1334,6 +1349,21 @@
     "first_funded": "2019-10-25 00:00:00"
    },
    {
+    "slug": "a16z:cadre",
+    "name": "Cadre",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Cadre is the first digital investment marketplace that provides access to institutional, quality alternative assets. Co-Founder and CEO Ryan Williams launched Cadre in 2014. Its technology-driven platform enables investors to benefit from greater transparency, actionable information, lower fees, and more flexibility. Collectively, the Cadre team brings decades of experience from leading investment",
+    "url": "https://a16z.com/companies/cadre/",
+    "website": "https://cadre.com/",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2024/10/logo_0018000001M65c9-20230417213642.svg",
+    "focus_areas": [
+     "Fintech"
+    ],
+    "first_funded": "2017-05-31 00:00:00"
+   },
+   {
     "slug": "a16z:california-forever",
     "name": "California Forever",
     "tier": "a16z",
@@ -1380,6 +1410,22 @@
      "Seed"
     ],
     "first_funded": "2022-03-10 00:00:00"
+   },
+   {
+    "slug": "a16z:canal",
+    "name": "Canal",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Canal is a distributed commerce platform that facilitates the retail or purchase of any product online. Canal is engaged in building a curated network of brands that are ready to unlock novel revenue streams wherein it reaches consumers at the point of purchase intent while shopping instead of post-purchase.",
+    "url": "https://a16z.com/companies/canal/",
+    "website": "https://shopcanal.com/",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2024/10/logo_0011E00001o9Qtg-20230417213417.svg",
+    "focus_areas": [
+     "Consumer",
+     "Seed"
+    ],
+    "first_funded": "2021-03-08 00:00:00"
    },
    {
     "slug": "a16z:cape",
@@ -2572,6 +2618,22 @@
      "Frontier"
     ],
     "first_funded": "2022-04-27 00:00:00"
+   },
+   {
+    "slug": "a16z:divvy-homes",
+    "name": "Divvy Homes",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Divvy Homes is a tech-enabled real estate platform that facilitates rent-to-own home purchases. Its platform selects any home on the market and buys it for the renter who in turn makes down payments and gets a jump start on owning a house, enabling customers to close the housing affordability gap.",
+    "url": "https://a16z.com/companies/divvy-homes/",
+    "website": "https://divvyhomes.com",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2023/09/logo_0018000001bv3QH-20230417220625.svg",
+    "focus_areas": [
+     "Consumer",
+     "Fintech"
+    ],
+    "first_funded": "2018-06-04 00:00:00"
    },
    {
     "slug": "a16z:donotpay",
@@ -4429,6 +4491,22 @@
     "first_funded": "2026-01-22 00:00:00"
    },
    {
+    "slug": "a16z:tempus-ex",
+    "name": "Infinite Athlete",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Born out of the idea that the world can do better in all aspects of sports and live events – the fan, the game, and the athlete experience – Infinite Athlete’s mission is to create a single technological foundation across all major sports, upon which innovative sports technology and media products can be built. This foundation will combine and connect sports data from all sources, which will creat",
+    "url": "https://a16z.com/companies/tempus-ex/",
+    "website": "https://infiniteathlete.ai/",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2024/03/logo_0011E00001j8a09QAA-20240306172202.svg",
+    "focus_areas": [
+     "Consumer",
+     "CLF"
+    ],
+    "first_funded": "2019-10-15 00:00:00"
+   },
+   {
     "slug": "a16z:infinite-machine-inc",
     "name": "Infinite Machine",
     "tier": "a16z",
@@ -6283,6 +6361,22 @@
     "first_funded": "2026-06-25 00:00:00"
    },
    {
+    "slug": "a16z:neuralmagic",
+    "name": "Neural Magic",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Neural Magic's 'No-Hardware AI' uses software to execute deep learning workloads at scale. Founded by a team from MIT CSAIL, Neural Magic is unlocking the power of CPUs to deliver state-of-the-art ML performance. Neural Magic machine learning engine enables ML applications to be run in new places, on new kinds of workloads.",
+    "url": "https://a16z.com/companies/neuralmagic/",
+    "website": "https://neuralmagic.com",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2024/10/logo_0018000001YNZzy-20230420184157.svg",
+    "focus_areas": [
+     "Enterprise",
+     "Infra"
+    ],
+    "first_funded": "2018-02-26 00:00:00"
+   },
+   {
     "slug": "a16z:nexthop",
     "name": "Nexthop",
     "tier": "a16z",
@@ -6946,6 +7040,21 @@
     "first_funded": "2021-05-28 00:00:00"
    },
    {
+    "slug": "a16z:phaze",
+    "name": "Phaze",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Phaze builds remote desktop software that lets teams and AI agents access and operate workstations, with support for demanding 3D and CAD applications.",
+    "url": "https://a16z.com/companies/phaze/",
+    "website": "https://phaze.app/",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/11/logo_001Up00000ENK62IAH-20261103234152.svg",
+    "focus_areas": [
+     "Infra"
+    ],
+    "first_funded": "2026-11-04 00:00:00"
+   },
+   {
     "slug": "a16z:phota-labs",
     "name": "Phota Labs",
     "tier": "a16z",
@@ -7546,6 +7655,22 @@
     "first_funded": "2021-09-08 00:00:00"
    },
    {
+    "slug": "a16z:rapidapi",
+    "name": "RapidAPI",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Developers in enterprises and startups building software connect to multiple APIs and systems. Each of these APIs has a different set of standard and a different update process - making the connection to those APIs difficult. RapidAPI is a unified hub that lets developers easily connect and leverage those APIs. Used by over 10,000 companies including eBay, SAP and more, RapidAPI helps developers c",
+    "url": "https://a16z.com/companies/rapidapi/",
+    "website": "https://rapidapi.com",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2023/09/logo_0018000001QQeTk-20230418020552.svg",
+    "focus_areas": [
+     "Enterprise",
+     "Seed"
+    ],
+    "first_funded": "2016-08-15 00:00:00"
+   },
+   {
     "slug": "a16z:rappi",
     "name": "Rappi",
     "tier": "a16z",
@@ -7720,6 +7845,21 @@
     "first_funded": "2025-09-02 00:00:00"
    },
    {
+    "slug": "a16z:rewatch",
+    "name": "Rewatch",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Using advanced AI, Rewatch automatically records, transcribes, summarizes, and shares meetings. With an intuitive video hub for ongoing collaboration or asynchronous follow-up videos, Rewatch serves as the central system of record for all knowledge in forward-thinking organizations.",
+    "url": "https://a16z.com/companies/rewatch/",
+    "website": "https://rewatch.com",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2023/09/logo_0011E00001nUq3Y-20230418020545.svg",
+    "focus_areas": [
+     "Enterprise"
+    ],
+    "first_funded": "2021-03-26 00:00:00"
+   },
+   {
     "slug": "a16z:rezo-therapeutics",
     "name": "Rezo Therapeutics",
     "tier": "a16z",
@@ -7841,6 +7981,22 @@
      "American Dynamism"
     ],
     "first_funded": "2023-04-20 00:00:00"
+   },
+   {
+    "slug": "a16z:rome-therapeutics",
+    "name": "ROME Therapeutics",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Rome Therapeutics is developing novel therapies for cancer and autoimmune diseases by illuminating the role of the dark genome in human health and disease.",
+    "url": "https://a16z.com/companies/rome-therapeutics/",
+    "website": "https://rometx.com/home/",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2023/09/logo_0011E00001oBT28-20230418020504.svg",
+    "focus_areas": [
+     "Bio + Health",
+     "Growth"
+    ],
+    "first_funded": "2021-08-11 00:00:00"
    },
    {
     "slug": "a16z:royal",
@@ -8849,6 +9005,21 @@
     "first_funded": "2019-10-04 00:00:00"
    },
    {
+    "slug": "a16z:superhuman",
+    "name": "Superhuman",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Superhuman is a software platform that weaves social insights into a workflow. The platform supports Gmail shortcuts and more allowing its users to snooze a conversation at any time so they focus on what matters, and enjoy a more productive inbox.",
+    "url": "https://a16z.com/companies/superhuman/",
+    "website": "https://superhuman.com/",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2024/10/logo_00180000019AXS4-20230418063448.svg",
+    "focus_areas": [
+     "Enterprise"
+    ],
+    "first_funded": "2019-05-14 00:00:00"
+   },
+   {
     "slug": "a16z:supermove",
     "name": "Supermove",
     "tier": "a16z",
@@ -9203,6 +9374,22 @@
      "Bio + Health"
     ],
     "first_funded": "2022-03-18 00:00:00"
+   },
+   {
+    "slug": "a16z:the-coterie",
+    "name": "The Coterie",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Our mission is to use technology to build innovative financial products and revolutionize access for a new generation of builders and investors. Our first set of products include unlocking illiquid equity through lending, tax planning through trusts, and asset diversification through investments in SPVs. All our products are delivered digitally, which allows for a better user experience, better ma",
+    "url": "https://a16z.com/companies/the-coterie/",
+    "website": "https://www.thecoterie.co/",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2024/10/logo_0011E00001opN5s-20230418070707.svg",
+    "focus_areas": [
+     "Fintech",
+     "Seed"
+    ],
+    "first_funded": "2021-06-08 00:00:00"
    },
    {
     "slug": "a16z:haa",
@@ -10296,6 +10483,21 @@
     "first_funded": "2021-07-27 00:00:00"
    },
    {
+    "slug": "a16z:yubico",
+    "name": "Yubico",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Yubico sets new global standards for simple and secure access to computers, mobile devices, servers, and internet accounts.\r\n\r\nThe company's core invention, the YubiKey, delivers strong hardware protection, with a simple touch, across any number of IT systems and online services. The YubiHSM, Yubico's ultra-portable hardware security module, protects sensitive data stored in servers.\r\n\r\nYubico is ",
+    "url": "https://a16z.com/companies/yubico/",
+    "website": "https://www.yubico.com/",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2023/09/logo_00180000011i0pV-20230418003741.svg",
+    "focus_areas": [
+     "Enterprise"
+    ],
+    "first_funded": "2017-09-22 00:00:00"
+   },
+   {
     "slug": "a16z:yuga-labs-bayc",
     "name": "Yuga Labs (BAYC)",
     "tier": "a16z",
@@ -10438,7 +10640,6 @@
    "accolade",
    "actifio",
    "actioniq",
-   "aerodome",
    "affirm",
    "airbnb",
    "akita software",
@@ -10468,9 +10669,7 @@
    "bromium",
    "bump",
    "buzzfeed",
-   "cadre",
    "camp4 therapeutics",
-   "canal",
    "capital xyz",
    "cardiogram",
    "caviar",
@@ -10483,7 +10682,6 @@
    "clipboard",
    "clover network",
    "coinbase",
-   "coterie",
    "counsel health",
    "cumulus networks",
    "cursor",
@@ -10492,7 +10690,6 @@
    "delphix",
    "digitalocean",
    "dishpatch",
-   "divvy homes",
    "dollar shave club",
    "earn com",
    "eqrx",
@@ -10521,7 +10718,6 @@
    "icracked",
    "idrx",
    "imgur",
-   "infinite athlete",
    "instacart",
    "instagram",
    "instart",
@@ -10550,7 +10746,6 @@
    "metronome",
    "morta security",
    "nautilus biotechnology",
-   "neural magic",
    "nicira networks",
    "oculus vr",
    "okta",
@@ -10579,7 +10774,6 @@
    "proven com",
    "quantopian",
    "rabbit",
-   "rapidapi",
    "ready player me",
    "red hot",
    "reddit",
@@ -10588,14 +10782,12 @@
    "regrello",
    "replicate",
    "resourcely",
-   "rewatch",
    "ribbon health",
    "rigetti",
    "rival",
    "robinhood",
    "roblox",
    "rockmelt",
-   "rome therapeutics",
    "rtfkt",
    "rune",
    "samsara",
@@ -10618,7 +10810,6 @@
    "stainless",
    "standard nuclear",
    "standard treasury",
-   "superhuman",
    "swell",
    "swiftype",
    "tabular",
@@ -10642,6 +10833,7 @@
    "unifyid",
    "urban engines",
    "usermind",
+   "variadic",
    "viki",
    "walker and company brands",
    "waveforms",
@@ -10650,14 +10842,13 @@
    "wiz",
    "world",
    "xai",
-   "yubico",
    "zencoder",
    "zulily",
    "zynga"
   ]
  },
  "speedrun": {
-  "fetched_at": "2026-12-03T12:20:21Z",
+  "fetched_at": "2026-12-04T18:47:15Z",
   "companies": [
    {
     "slug": "speedrun:abliteration",
@@ -11610,7 +11801,7 @@
   ]
  },
  "investments": {
-  "fetched_at": "2026-12-03T12:20:21Z",
+  "fetched_at": "2026-12-04T18:47:15Z",
   "companies": [
    {
     "slug": "a16z:0x",

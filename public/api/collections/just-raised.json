@@ -6,7 +6,7 @@
   "group": "signals",
   "url": "https://nickadesina.github.io/justraised",
   "companies": 7,
-  "roles": 603,
+  "roles": 600,
   "portfolio_members": 7,
   "members": [
    {
@@ -16,7 +16,7 @@
     "url": "https://speedrun-talent-network.com/companies/town",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 16,
+    "open_roles": 20,
     "location": "San Francisco, California",
     "blurb": "Everyone gets a Townie: an AI assistant that keeps a wiki on how you work, then manages your inbox, drafts your morning briefing, and works through your todo list.",
     "stage": "series-a",
@@ -30,7 +30,8 @@
      "design",
      "engineering",
      "marketing",
-     "operations"
+     "operations",
+     "other"
     ],
     "cities": [
      "New York",
@@ -45,7 +46,7 @@
     "url": "https://speedrun-talent-network.com/companies/fal",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 50,
+    "open_roles": 52,
     "location": "San Francisco, California",
     "blurb": "One API for image and video generation models, plus GPUs to deploy and fine-tune your own. Canva, Shopify and Quora build on it.",
     "stage": "series-a",
@@ -131,7 +132,7 @@
     "url": "https://speedrun-talent-network.com/companies/stuut",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 23,
+    "open_roles": 21,
     "location": "San Francisco, California",
     "blurb": "Agentic AI for accounts receivable: runs collections outreach, payment matching, and dispute resolution across the order-to-cash cycle. Partnered with Fiserv on enterprise receivables.",
     "stage": "seed",
@@ -148,7 +149,6 @@
      "sales"
     ],
     "cities": [
-     "Dublin",
      "London",
      "New York",
      "San Francisco",
@@ -163,7 +163,7 @@
     "url": "https://speedrun-talent-network.com/companies/mariana-minerals",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 97,
+    "open_roles": 94,
     "location": "Moab, Utah",
     "blurb": "Software-first minerals company that develops and operates its own copper, lithium and nickel projects, supplying the metals energy, AI and defense depend on.",
     "stage": "series-a",
@@ -195,7 +195,7 @@
     "url": "https://speedrun-talent-network.com/companies/harvey",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 376,
+    "open_roles": 372,
     "location": "San Francisco, California",
     "blurb": "AI agents that execute legal work end-to-end: contract analysis, due diligence, compliance, and litigation, for law firms and corporate legal teams.",
     "stage": "growth",
