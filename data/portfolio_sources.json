@@ -1,6 +1,6 @@
 {
  "portfolio": {
-  "fetched_at": "2026-12-04T18:47:15Z",
+  "fetched_at": "2026-12-05T18:39:22Z",
   "companies": [
    {
     "slug": "a16z:pangram",
@@ -10848,7 +10848,7 @@
   ]
  },
  "speedrun": {
-  "fetched_at": "2026-12-04T18:47:15Z",
+  "fetched_at": "2026-12-05T18:39:22Z",
   "companies": [
    {
     "slug": "speedrun:abliteration",
@@ -11801,7 +11801,7 @@
   ]
  },
  "investments": {
-  "fetched_at": "2026-12-04T18:47:15Z",
+  "fetched_at": "2026-12-05T18:39:22Z",
   "companies": [
    {
     "slug": "a16z:0x",
