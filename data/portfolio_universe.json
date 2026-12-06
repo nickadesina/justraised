@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-05T18:39:22Z",
+ "fetched_at": "2026-12-06T18:34:43Z",
  "source_fetched_at": {
-  "portfolio": "2026-12-05T18:39:22Z",
-  "speedrun": "2026-12-05T18:39:22Z",
-  "investments": "2026-12-05T18:39:22Z"
+  "portfolio": "2026-12-06T18:34:43Z",
+  "speedrun": "2026-12-06T18:34:43Z",
+  "investments": "2026-12-06T18:34:43Z"
  },
- "on_network": 365,
- "off_network": 1072,
+ "on_network": 364,
+ "off_network": 1073,
  "companies": [
   {
    "slug": "abridge",
@@ -1738,47 +1738,6 @@
     "a16z:bounce"
    ],
    "website": "https://bounce.com/"
-  },
-  {
-   "slug": "braintrust-data",
-   "name": "Braintrust",
-   "url": "https://speedrun-talent-network.com/companies/braintrust-data",
-   "tier": "a16z",
-   "cohort": null,
-   "open_roles": 37,
-   "location": "San Francisco, California",
-   "industries": [
-    "AI"
-   ],
-   "blurb": "AI observability platform for teams shipping agents: trace production traffic, run evals, and catch regressions before they reach users.",
-   "logo": "https://www.braintrust.dev/icon180.png?v=2",
-   "stage": "growth",
-   "remote_policy": null,
-   "functions": [
-    "design",
-    "engineering",
-    "marketing",
-    "operations",
-    "sales"
-   ],
-   "cities": [
-    "Austin",
-    "Chicago",
-    "Denver",
-    "London",
-    "New York",
-    "San Francisco"
-   ],
-   "investors": [
-    "Andreessen Horowitz",
-    "Greylock Partners"
-   ],
-   "on_network": true,
-   "also": [
-    "a16z:braintrust-data",
-    "a16z:braintrust"
-   ],
-   "website": "https://www.braintrust.dev/"
   },
   {
    "slug": "brief",
@@ -3993,7 +3952,7 @@
    "url": "https://speedrun-talent-network.com/companies/first-person-labs",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 5,
+   "open_roles": 4,
    "location": "Palo Alto, CA",
    "industries": [
     "AI",
@@ -4005,7 +3964,7 @@
    "remote_policy": null,
    "functions": [
     "engineering",
-    "marketing",
+    "product",
     "research"
    ],
    "cities": [
@@ -4898,7 +4857,7 @@
    "url": "https://speedrun-talent-network.com/companies/harvey",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 367,
+   "open_roles": 366,
    "location": "San Francisco, California",
    "industries": [
     "AI"
@@ -5260,7 +5219,7 @@
    "url": "https://speedrun-talent-network.com/companies/hippocratic-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 50,
+   "open_roles": 48,
    "location": "Menlo Park, California",
    "industries": [
     "AI",
@@ -6725,7 +6684,7 @@
    "url": "https://speedrun-talent-network.com/companies/lio",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 31,
+   "open_roles": 30,
    "location": "Munich, Germany",
    "industries": [
     "AI"
@@ -7537,7 +7496,7 @@
    "url": "https://speedrun-talent-network.com/companies/mixpanel",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 36,
+   "open_roles": 35,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise"
@@ -9789,7 +9748,7 @@
    "url": "https://speedrun-talent-network.com/companies/roblox",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 257,
+   "open_roles": 259,
    "location": "San Mateo, CA",
    "industries": [
     "Games",
@@ -9811,6 +9770,7 @@
    ],
    "cities": [
     "Amsterdam",
+    "Ashburn",
     "Chicago",
     "Gurugram",
     "San Mateo",
@@ -10300,7 +10260,7 @@
    "url": "https://speedrun-talent-network.com/companies/shield-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 703,
+   "open_roles": 702,
    "location": "San Diego, California",
    "industries": [
     "American Dynamism",
@@ -10515,7 +10475,7 @@
    "url": "https://speedrun-talent-network.com/companies/slingshot-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 6,
+   "open_roles": 5,
    "location": "New York, New York",
    "industries": [
     "AI",
@@ -13888,6 +13848,25 @@
     "Frontier"
    ],
    "first_funded": "2023-10-04 00:00:00"
+  },
+  {
+   "slug": "a16z:braintrust-data",
+   "name": "Braintrust",
+   "tier": "a16z",
+   "on_network": false,
+   "location": null,
+   "blurb": null,
+   "url": "https://a16z.com/companies/braintrust-data/",
+   "website": "https://www.braintrust.dev/",
+   "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/04/logo_0018b00002YcK2wAAF-20260406210450.svg",
+   "focus_areas": [
+    "Infra"
+   ],
+   "first_funded": "2024-02-27 00:00:00",
+   "also": [
+    "braintrust-data",
+    "a16z:braintrust"
+   ]
   },
   {
    "slug": "a16z:branch-international",

@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-05T18:39:22Z",
- "listed_total": 978,
- "portfolio_total": 365,
+ "fetched_at": "2026-12-06T18:34:43Z",
+ "listed_total": 964,
+ "portfolio_total": 364,
  "tiers": {
-  "a16z": 317,
-  "market": 613,
+  "a16z": 316,
+  "market": 600,
   "speedrun": 48
  },
  "companies": [
@@ -1506,41 +1506,6 @@
    "investors": [
     "Andreessen Horowitz",
     "General Catalyst"
-   ]
-  },
-  {
-   "slug": "braintrust-data",
-   "name": "Braintrust",
-   "url": "https://speedrun-talent-network.com/companies/braintrust-data",
-   "tier": "a16z",
-   "cohort": null,
-   "open_roles": 37,
-   "location": "San Francisco, California",
-   "industries": [
-    "AI"
-   ],
-   "blurb": "AI observability platform for teams shipping agents: trace production traffic, run evals, and catch regressions before they reach users.",
-   "logo": "https://www.braintrust.dev/icon180.png?v=2",
-   "stage": "growth",
-   "remote_policy": null,
-   "functions": [
-    "design",
-    "engineering",
-    "marketing",
-    "operations",
-    "sales"
-   ],
-   "cities": [
-    "Austin",
-    "Chicago",
-    "Denver",
-    "London",
-    "New York",
-    "San Francisco"
-   ],
-   "investors": [
-    "Andreessen Horowitz",
-    "Greylock Partners"
    ]
   },
   {
@@ -3474,7 +3439,7 @@
    "url": "https://speedrun-talent-network.com/companies/first-person-labs",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 5,
+   "open_roles": 4,
    "location": "Palo Alto, CA",
    "industries": [
     "AI",
@@ -3486,7 +3451,7 @@
    "remote_policy": null,
    "functions": [
     "engineering",
-    "marketing",
+    "product",
     "research"
    ],
    "cities": [
@@ -4257,7 +4222,7 @@
    "url": "https://speedrun-talent-network.com/companies/harvey",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 367,
+   "open_roles": 366,
    "location": "San Francisco, California",
    "industries": [
     "AI"
@@ -4570,7 +4535,7 @@
    "url": "https://speedrun-talent-network.com/companies/hippocratic-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 50,
+   "open_roles": 48,
    "location": "Menlo Park, California",
    "industries": [
     "AI",
@@ -5843,7 +5808,7 @@
    "url": "https://speedrun-talent-network.com/companies/lio",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 31,
+   "open_roles": 30,
    "location": "Munich, Germany",
    "industries": [
     "AI"
@@ -6546,7 +6511,7 @@
    "url": "https://speedrun-talent-network.com/companies/mixpanel",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 36,
+   "open_roles": 35,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise"
@@ -8509,7 +8474,7 @@
    "url": "https://speedrun-talent-network.com/companies/roblox",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 257,
+   "open_roles": 259,
    "location": "San Mateo, CA",
    "industries": [
     "Games",
@@ -8531,6 +8496,7 @@
    ],
    "cities": [
     "Amsterdam",
+    "Ashburn",
     "Chicago",
     "Gurugram",
     "San Mateo",
@@ -8970,7 +8936,7 @@
    "url": "https://speedrun-talent-network.com/companies/shield-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 703,
+   "open_roles": 702,
    "location": "San Diego, California",
    "industries": [
     "American Dynamism",
@@ -9164,7 +9130,7 @@
    "url": "https://speedrun-talent-network.com/companies/slingshot-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 6,
+   "open_roles": 5,
    "location": "New York, New York",
    "industries": [
     "AI",
