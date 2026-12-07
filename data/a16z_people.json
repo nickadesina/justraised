@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T18:34:44Z",
+ "fetched_at": "2026-12-07T23:38:40Z",
  "people": [
   {
    "slug": "abhishek-sinha",
@@ -344,6 +344,11 @@
   {
    "slug": "julie-klapstein",
    "name": "Julie Klapstein",
+   "role": "Special Advisors"
+  },
+  {
+   "slug": "julie-sunderland",
+   "name": "Julie Sunderland",
    "role": "Special Advisors"
   },
   {
