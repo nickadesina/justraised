@@ -6,7 +6,7 @@
   "group": "signals",
   "url": "https://nickadesina.github.io/justraised",
   "companies": 7,
-  "roles": 586,
+  "roles": 572,
   "portfolio_members": 7,
   "members": [
    {
@@ -16,7 +16,7 @@
     "url": "https://speedrun-talent-network.com/companies/town",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 20,
+    "open_roles": 18,
     "location": "San Francisco, California",
     "blurb": "Everyone gets a Townie: an AI assistant that keeps a wiki on how you work, then manages your inbox, drafts your morning briefing, and works through your todo list.",
     "stage": "series-a",
@@ -41,12 +41,40 @@
    },
    {
     "rank": 2,
+    "name": "Adaptive",
+    "slug": "adaptive",
+    "url": "https://speedrun-talent-network.com/companies/adaptive",
+    "tier": "a16z",
+    "cohort": null,
+    "open_roles": 7,
+    "location": "New York, New York",
+    "blurb": "AI agents that run construction accounting: job costing, AP, billing, WIP, and compliance, kept current as field updates roll in. Built for $5M-$1B builders.",
+    "stage": "series-a",
+    "remote_policy": "onsite-leaning",
+    "investors": [
+     "Andreessen Horowitz"
+    ],
+    "functions": [
+     "engineering",
+     "operations",
+     "product",
+     "sales"
+    ],
+    "cities": [
+     "Boston",
+     "New York",
+     "New York or Boston"
+    ],
+    "logo": "https://www.google.com/s2/favicons?domain=adaptive.build&sz=128"
+   },
+   {
+    "rank": 3,
     "name": "Fal",
     "slug": "fal",
     "url": "https://speedrun-talent-network.com/companies/fal",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 53,
+    "open_roles": 54,
     "location": "San Francisco, California",
     "blurb": "One API for image and video generation models, plus GPUs to deploy and fine-tune your own. Canva, Shopify and Quora build on it.",
     "stage": "series-a",
@@ -71,7 +99,7 @@
     "logo": "https://cdn.prod.website-files.com/6a72ef21c470312422dea9b3/6adae13a030770b54ecc8783_fal-icon-favicon.png"
    },
    {
-    "rank": 3,
+    "rank": 4,
     "name": "Armadin",
     "slug": "armadin",
     "url": "https://speedrun-talent-network.com/companies/armadin",
@@ -98,34 +126,6 @@
     "logo": "https://pbs.twimg.com/profile_images/2031294777694760962/jmspnYnW_400x400.png"
    },
    {
-    "rank": 4,
-    "name": "Adaptive",
-    "slug": "adaptive",
-    "url": "https://speedrun-talent-network.com/companies/adaptive",
-    "tier": "a16z",
-    "cohort": null,
-    "open_roles": 8,
-    "location": "New York, New York",
-    "blurb": "AI agents that run construction accounting: job costing, AP, billing, WIP, and compliance, kept current as field updates roll in. Built for $5M-$1B builders.",
-    "stage": "series-a",
-    "remote_policy": "onsite-leaning",
-    "investors": [
-     "Andreessen Horowitz"
-    ],
-    "functions": [
-     "engineering",
-     "operations",
-     "product",
-     "sales"
-    ],
-    "cities": [
-     "Boston",
-     "New York",
-     "New York or Boston"
-    ],
-    "logo": "https://www.google.com/s2/favicons?domain=adaptive.build&sz=128"
-   },
-   {
     "rank": 5,
     "name": "Stuut",
     "slug": "stuut",
@@ -144,7 +144,6 @@
     "functions": [
      "engineering",
      "marketing",
-     "other",
      "sales"
     ],
     "cities": [
@@ -162,7 +161,7 @@
     "url": "https://speedrun-talent-network.com/companies/mariana-minerals",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 94,
+    "open_roles": 92,
     "location": "Moab, Utah",
     "blurb": "Software-first minerals company that develops and operates its own copper, lithium and nickel projects, supplying the metals energy, AI and defense depend on.",
     "stage": "series-a",
@@ -194,7 +193,7 @@
     "url": "https://speedrun-talent-network.com/companies/harvey",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 357,
+    "open_roles": 347,
     "location": "San Francisco, California",
     "blurb": "AI agents that execute legal work end-to-end: contract analysis, due diligence, compliance, and litigation, for law firms and corporate legal teams.",
     "stage": "growth",

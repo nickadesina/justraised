@@ -1,7 +1,82 @@
 {
  "portfolio": {
-  "fetched_at": "2026-12-08T21:47:57Z",
+  "fetched_at": "2026-12-10T00:39:03Z",
   "companies": [
+   {
+    "slug": "a16z:kaon",
+    "name": "Kaon",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Kaon builds neural interfaces to decipher the neural code and transcend the limits of the physical body.",
+    "url": "https://a16z.com/companies/kaon/",
+    "website": "https://kaon.bio/",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/12/logo_0018b00002UFsiWAAT-20261208170738.svg",
+    "focus_areas": [
+     "Bio + Health"
+    ],
+    "first_funded": "2026-12-09 00:00:00"
+   },
+   {
+    "slug": "a16z:valkai",
+    "name": "Valkai",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Valkai builds AI agents for pharmaceutical, biotech, and medical device companies, connecting internal data and industry sources to automate research, regulatory, quality, and commercial workflows.",
+    "url": "https://a16z.com/companies/valkai/",
+    "website": "https://valkai.com",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/11/logo_001Uh0000115pqQIAQ-20261102212148.svg",
+    "focus_areas": [
+     "Growth"
+    ],
+    "first_funded": "2026-12-09 00:00:00"
+   },
+   {
+    "slug": "a16z:world-mechanics",
+    "name": "World Mechanics",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "World Mechanics develops interpretability methods for physical AI, helping teams understand how models perceive the world, diagnose failures, and improve systems before deployment.",
+    "url": "https://a16z.com/companies/world-mechanics/",
+    "website": "https://worldmechanics.ai",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/12/logo_001Uh00001D2Fe6IAF-20261208171340.svg",
+    "focus_areas": [
+     "Infra"
+    ],
+    "first_funded": "2026-12-09 00:00:00"
+   },
+   {
+    "slug": "a16z:concept",
+    "name": "Concept",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Concept builds Operator, an AI agent that learns a company’s goals and workflows, identifies work that needs attention, and completes it across connected business tools.",
+    "url": "https://a16z.com/companies/concept/",
+    "website": "https://www.concept.dev/",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/12/logo_0018b000026I6sWAAS-20261209142351.svg",
+    "focus_areas": [
+     "Enterprise"
+    ],
+    "first_funded": "2026-12-08 00:00:00"
+   },
+   {
+    "slug": "a16z:formal",
+    "name": "Formal",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Formal builds network security software that helps companies control employee and AI agent access to databases, APIs, and cloud infrastructure, enforce permissions, and audit activity.",
+    "url": "https://a16z.com/companies/formal/",
+    "website": "https://formal.ai/",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/10/logo_0018b00002QnE0hAAF-20261012222141.svg",
+    "focus_areas": [
+     "Infra"
+    ],
+    "first_funded": "2026-12-08 00:00:00"
+   },
    {
     "slug": "a16z:pangram",
     "name": "Pangram",
@@ -106,21 +181,6 @@
      "American Dynamism"
     ],
     "first_funded": "2026-11-17 00:00:00"
-   },
-   {
-    "slug": "a16z:general-translation",
-    "name": "General Translation",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": "General Translation provides AI-powered localization software that helps developers translate apps, websites, and documentation, using shared product context and glossaries to keep translations consistent.",
-    "url": "https://a16z.com/companies/general-translation/",
-    "website": "https://generaltranslation.com",
-    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/11/logo_001Up00000S7c6rIAB-20261109235457.svg",
-    "focus_areas": [
-     "Infra"
-    ],
-    "first_funded": "2026-11-10 00:00:00"
    },
    {
     "slug": "a16z:hopin",
@@ -3857,6 +3917,21 @@
      "Bio + Health"
     ],
     "first_funded": "2026-10-06 00:00:00"
+   },
+   {
+    "slug": "a16z:general-translation",
+    "name": "General Translation",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "General Translation provides AI-powered localization software that helps developers translate apps, websites, and documentation, using shared product context and glossaries to keep translations consistent.",
+    "url": "https://a16z.com/companies/general-translation/",
+    "website": "https://generaltranslation.com",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/11/logo_001Up00000S7c6rIAB-20261109235457.svg",
+    "focus_areas": [
+     "Infra"
+    ],
+    "first_funded": "2026-11-10 00:00:00"
    },
    {
     "slug": "a16z:genesis-therapeutics",
@@ -10722,6 +10797,7 @@
    "instagram",
    "instart",
    "intrinsic",
+   "isomorphic",
    "isovalent",
    "jopwell",
    "julep",
@@ -10848,7 +10924,7 @@
   ]
  },
  "speedrun": {
-  "fetched_at": "2026-12-08T21:47:57Z",
+  "fetched_at": "2026-12-10T00:39:03Z",
   "companies": [
    {
     "slug": "speedrun:abliteration",
@@ -11801,7 +11877,7 @@
   ]
  },
  "investments": {
-  "fetched_at": "2026-12-08T21:47:57Z",
+  "fetched_at": "2026-12-10T00:39:03Z",
   "companies": [
    {
     "slug": "a16z:0x",
