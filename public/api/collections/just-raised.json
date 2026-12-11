@@ -74,7 +74,7 @@
     "url": "https://speedrun-talent-network.com/companies/fal",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 54,
+    "open_roles": 55,
     "location": "San Francisco, California",
     "blurb": "One API for image and video generation models, plus GPUs to deploy and fine-tune your own. Canva, Shopify and Quora build on it.",
     "stage": "series-a",
@@ -100,39 +100,12 @@
    },
    {
     "rank": 4,
-    "name": "Armadin",
-    "slug": "armadin",
-    "url": "https://speedrun-talent-network.com/companies/armadin",
-    "tier": "a16z",
-    "cohort": null,
-    "open_roles": 33,
-    "location": "Palo Alto, CA",
-    "blurb": "Offensive security run by AI agents: specialized agents probe a company's systems and test whether weaknesses chain into real attack paths. Founded by Mandiant founder Kevin Mandia.",
-    "stage": "series-a",
-    "remote_policy": "hybrid-friendly",
-    "investors": [],
-    "functions": [
-     "engineering",
-     "operations",
-     "other",
-     "research",
-     "sales"
-    ],
-    "cities": [
-     "Palo Alto",
-     "United Kingdom",
-     "Washington"
-    ],
-    "logo": "https://pbs.twimg.com/profile_images/2031294777694760962/jmspnYnW_400x400.png"
-   },
-   {
-    "rank": 5,
     "name": "Stuut",
     "slug": "stuut",
     "url": "https://speedrun-talent-network.com/companies/stuut",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 21,
+    "open_roles": 20,
     "location": "San Francisco, California",
     "blurb": "Agentic AI for accounts receivable: runs collections outreach, payment matching, and dispute resolution across the order-to-cash cycle. Partnered with Fiserv on enterprise receivables.",
     "stage": "seed",
@@ -155,13 +128,40 @@
     "logo": "https://cdn.prod.website-files.com/6a071561c8d2a321a5d0a044/6a07419e7826e9c19b955997_stuut-webclip.png"
    },
    {
+    "rank": 5,
+    "name": "Armadin",
+    "slug": "armadin",
+    "url": "https://speedrun-talent-network.com/companies/armadin",
+    "tier": "a16z",
+    "cohort": null,
+    "open_roles": 34,
+    "location": "Palo Alto, CA",
+    "blurb": "Offensive security run by AI agents: specialized agents probe a company's systems and test whether weaknesses chain into real attack paths. Founded by Mandiant founder Kevin Mandia.",
+    "stage": "series-a",
+    "remote_policy": "hybrid-friendly",
+    "investors": [],
+    "functions": [
+     "engineering",
+     "operations",
+     "other",
+     "research",
+     "sales"
+    ],
+    "cities": [
+     "Palo Alto",
+     "United Kingdom",
+     "Washington"
+    ],
+    "logo": "https://pbs.twimg.com/profile_images/2031294777694760962/jmspnYnW_400x400.png"
+   },
+   {
     "rank": 6,
     "name": "Mariana Minerals",
     "slug": "mariana-minerals",
     "url": "https://speedrun-talent-network.com/companies/mariana-minerals",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 92,
+    "open_roles": 95,
     "location": "Moab, Utah",
     "blurb": "Software-first minerals company that develops and operates its own copper, lithium and nickel projects, supplying the metals energy, AI and defense depend on.",
     "stage": "series-a",
@@ -193,7 +193,7 @@
     "url": "https://speedrun-talent-network.com/companies/harvey",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 347,
+    "open_roles": 343,
     "location": "San Francisco, California",
     "blurb": "AI agents that execute legal work end-to-end: contract analysis, due diligence, compliance, and litigation, for law firms and corporate legal teams.",
     "stage": "growth",
@@ -221,6 +221,7 @@
      "Boston",
      "Chicago",
      "Dallas",
+     "Dubai",
      "Dublin",
      "Germany",
      "London",
@@ -237,8 +238,7 @@
      "Sydney",
      "São Paulo",
      "Tokyo",
-     "Toronto",
-     "Washington DC"
+     "Toronto"
     ],
     "logo": "https://www.harvey.ai/icons/brand-favicon.png"
    }
