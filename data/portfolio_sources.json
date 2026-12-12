@@ -1,6 +1,6 @@
 {
  "portfolio": {
-  "fetched_at": "2026-12-11T03:04:47Z",
+  "fetched_at": "2026-12-12T03:04:31Z",
   "companies": [
    {
     "slug": "a16z:tacit-labs-inc",
@@ -10939,7 +10939,7 @@
   ]
  },
  "speedrun": {
-  "fetched_at": "2026-12-11T03:04:47Z",
+  "fetched_at": "2026-12-12T03:04:31Z",
   "companies": [
    {
     "slug": "speedrun:abliteration",
@@ -11892,7 +11892,7 @@
   ]
  },
  "investments": {
-  "fetched_at": "2026-12-11T03:04:47Z",
+  "fetched_at": "2026-12-12T03:04:31Z",
   "companies": [
    {
     "slug": "a16z:0x",
