@@ -1,6 +1,6 @@
 {
  "portfolio": {
-  "fetched_at": "2026-12-12T03:04:31Z",
+  "fetched_at": "2026-12-13T01:51:13Z",
   "companies": [
    {
     "slug": "a16z:tacit-labs-inc",
@@ -10939,7 +10939,7 @@
   ]
  },
  "speedrun": {
-  "fetched_at": "2026-12-12T03:04:31Z",
+  "fetched_at": "2026-12-13T01:51:13Z",
   "companies": [
    {
     "slug": "speedrun:abliteration",
@@ -11848,7 +11848,7 @@
     "on_network": false,
     "cohort": "SR007",
     "location": "San Francisco, California",
-    "blurb": "The AI patient advocate for chronic conditions",
+    "blurb": "The AI-native psychiatric practice.",
     "url": "https://speedrun.a16z.com/companies/vene-health",
     "website": null,
     "logo": "https://cdn.a16zspeedrun.com/platform/companies/b57185d5-2c04-4b9d-88a7-5f7c0b81d430/logos/Vene_social_media_avatar_darkmode.jpeg"
@@ -11892,7 +11892,7 @@
   ]
  },
  "investments": {
-  "fetched_at": "2026-12-12T03:04:31Z",
+  "fetched_at": "2026-12-13T01:51:13Z",
   "companies": [
    {
     "slug": "a16z:0x",

@@ -69,37 +69,6 @@
    },
    {
     "rank": 3,
-    "name": "Fal",
-    "slug": "fal",
-    "url": "https://speedrun-talent-network.com/companies/fal",
-    "tier": "a16z",
-    "cohort": null,
-    "open_roles": 55,
-    "location": "San Francisco, California",
-    "blurb": "One API for image and video generation models, plus GPUs to deploy and fine-tune your own. Canva, Shopify and Quora build on it.",
-    "stage": "series-a",
-    "remote_policy": "onsite-leaning",
-    "investors": [],
-    "functions": [
-     "design",
-     "engineering",
-     "marketing",
-     "operations",
-     "other",
-     "sales"
-    ],
-    "cities": [
-     "Global",
-     "India",
-     "SF Office",
-     "San Francisco",
-     "Turkey",
-     "United States"
-    ],
-    "logo": "https://cdn.prod.website-files.com/6a72ef21c470312422dea9b3/6adae13a030770b54ecc8783_fal-icon-favicon.png"
-   },
-   {
-    "rank": 4,
     "name": "Armadin",
     "slug": "armadin",
     "url": "https://speedrun-talent-network.com/companies/armadin",
@@ -124,6 +93,37 @@
      "Washington"
     ],
     "logo": "https://pbs.twimg.com/profile_images/2031294777694760962/jmspnYnW_400x400.png"
+   },
+   {
+    "rank": 4,
+    "name": "Fal",
+    "slug": "fal",
+    "url": "https://speedrun-talent-network.com/companies/fal",
+    "tier": "a16z",
+    "cohort": null,
+    "open_roles": 57,
+    "location": "San Francisco, California",
+    "blurb": "One API for image and video generation models, plus GPUs to deploy and fine-tune your own. Canva, Shopify and Quora build on it.",
+    "stage": "series-a",
+    "remote_policy": "onsite-leaning",
+    "investors": [],
+    "functions": [
+     "design",
+     "engineering",
+     "marketing",
+     "operations",
+     "other",
+     "sales"
+    ],
+    "cities": [
+     "Global",
+     "India",
+     "SF Office",
+     "San Francisco",
+     "Turkey",
+     "United States"
+    ],
+    "logo": "https://cdn.prod.website-files.com/6a72ef21c470312422dea9b3/6adae13a030770b54ecc8783_fal-icon-favicon.png"
    },
    {
     "rank": 5,
@@ -162,7 +162,7 @@
     "url": "https://speedrun-talent-network.com/companies/mariana-minerals",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 97,
+    "open_roles": 98,
     "location": "Moab, Utah",
     "blurb": "Software-first minerals company that develops and operates its own copper, lithium and nickel projects, supplying the metals energy, AI and defense depend on.",
     "stage": "series-a",
@@ -194,7 +194,7 @@
     "url": "https://speedrun-talent-network.com/companies/harvey",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 340,
+    "open_roles": 337,
     "location": "San Francisco, California",
     "blurb": "AI agents that execute legal work end-to-end: contract analysis, due diligence, compliance, and litigation, for law firms and corporate legal teams.",
     "stage": "growth",
