@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-13T01:51:13Z",
- "listed_total": 886,
+ "fetched_at": "2026-12-14T01:37:02Z",
+ "listed_total": 885,
  "portfolio_total": 361,
  "tiers": {
   "a16z": 314,
-  "market": 525,
+  "market": 524,
   "speedrun": 47
  },
  "companies": [
@@ -520,7 +520,7 @@
    "url": "https://speedrun-talent-network.com/companies/anduril-industries",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 2635,
+   "open_roles": 2634,
    "location": "Costa Mesa, California",
    "industries": [
     "American Dynamism",
@@ -636,7 +636,7 @@
    "url": "https://speedrun-talent-network.com/companies/apex-space",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 137,
+   "open_roles": 139,
    "location": "Los Angeles, CA",
    "industries": [
     "American Dynamism"
@@ -2421,7 +2421,7 @@
    "url": "https://speedrun-talent-network.com/companies/darwin",
    "tier": "speedrun",
    "cohort": "SR004",
-   "open_roles": 1,
+   "open_roles": 6,
    "location": "San Francisco, California",
    "industries": [
     "AI Agents",
@@ -2433,10 +2433,11 @@
    "stage": "seed",
    "remote_policy": "onsite-leaning",
    "functions": [
-    "engineering"
+    "engineering",
+    "sales"
    ],
    "cities": [
-    "Palo Alto"
+    "San Francisco"
    ],
    "investors": []
   },
@@ -2826,7 +2827,7 @@
    "url": "https://speedrun-talent-network.com/companies/elevenlabs",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 84,
+   "open_roles": 83,
    "location": "New York, New York",
    "industries": [
     "Consumer"
@@ -2861,7 +2862,6 @@
     "San Francisco",
     "Saudi Arabia",
     "Singapore",
-    "Spain",
     "Sweden",
     "UAE",
     "United Kingdom",
@@ -2881,7 +2881,7 @@
    "url": "https://speedrun-talent-network.com/companies/eliseai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 116,
+   "open_roles": 118,
    "location": "New York, New York",
    "industries": [
     "AI",
@@ -2982,7 +2982,7 @@
    ],
    "blurb": "Dedicated point-to-point data links through space built with free-space laser optics. Customers lease or own multi-Tbps backhaul capacity that bypasses subsea landing stations.",
    "logo": "https://profiles.speedrun-talent-network.com/logo?d=endeavornetworks.com",
-   "stage": null,
+   "stage": "series-a",
    "remote_policy": null,
    "functions": [
     "engineering",
@@ -3207,6 +3207,7 @@
     "engineering",
     "marketing",
     "operations",
+    "other",
     "product",
     "research",
     "sales"
@@ -4198,7 +4199,7 @@
    "url": "https://speedrun-talent-network.com/companies/harvey",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 337,
+   "open_roles": 334,
    "location": "San Francisco, California",
    "industries": [
     "AI"
@@ -5997,7 +5998,7 @@
    "url": "https://speedrun-talent-network.com/companies/mariana-minerals",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 98,
+   "open_roles": 97,
    "location": "Moab, Utah",
    "industries": [
     "Industrials",
@@ -6314,7 +6315,7 @@
    "url": "https://speedrun-talent-network.com/companies/mind-robotics",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 37,
+   "open_roles": 36,
    "location": "Palo Alto, California",
    "industries": [
     "AI"
@@ -6714,7 +6715,7 @@
    "url": "https://speedrun-talent-network.com/companies/mysten-labs",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 6,
+   "open_roles": 5,
    "location": "United States",
    "industries": [
     "Crypto/Web3"
@@ -6725,8 +6726,7 @@
    "remote_policy": "remote-first",
    "functions": [
     "design",
-    "engineering",
-    "operations"
+    "engineering"
    ],
    "cities": [
     "Athens Office",
@@ -8849,7 +8849,7 @@
    "url": "https://speedrun-talent-network.com/companies/shield-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 706,
+   "open_roles": 707,
    "location": "San Diego, California",
    "industries": [
     "American Dynamism",
@@ -10734,7 +10734,7 @@
    "url": "https://speedrun-talent-network.com/companies/vals-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 8,
+   "open_roles": 7,
    "location": "San Francisco, CA",
    "industries": [
     "AI",
@@ -10747,7 +10747,6 @@
    "functions": [
     "engineering",
     "marketing",
-    "other",
     "research",
     "sales"
    ],
