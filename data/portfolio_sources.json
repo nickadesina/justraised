@@ -1,6 +1,6 @@
 {
  "portfolio": {
-  "fetched_at": "2026-12-14T01:37:02Z",
+  "fetched_at": "2026-12-15T07:23:54Z",
   "companies": [
    {
     "slug": "a16z:tacit-labs-inc",
@@ -10939,7 +10939,7 @@
   ]
  },
  "speedrun": {
-  "fetched_at": "2026-12-14T01:37:02Z",
+  "fetched_at": "2026-12-15T07:23:54Z",
   "companies": [
    {
     "slug": "speedrun:abliteration",
@@ -11188,7 +11188,7 @@
     "on_network": false,
     "cohort": "SR007",
     "location": "San Francisco, California",
-    "blurb": "Industry-specific benchmarks and evals for robotics.",
+    "blurb": "Robots for your industrial workflows.",
     "url": "https://speedrun.a16z.com/companies/coop",
     "website": null,
     "logo": "https://cdn.a16zspeedrun.com/platform/companies/10111311-1a20-4a69-8a45-9ace15bad189/logos/cropped.png"
@@ -11892,7 +11892,7 @@
   ]
  },
  "investments": {
-  "fetched_at": "2026-12-14T01:37:02Z",
+  "fetched_at": "2026-12-15T07:23:54Z",
   "companies": [
    {
     "slug": "a16z:0x",
