@@ -6,7 +6,7 @@
   "group": "signals",
   "url": "https://nickadesina.github.io/justraised",
   "companies": 7,
-  "roles": 571,
+  "roles": 570,
   "portfolio_members": 7,
   "members": [
    {
@@ -69,32 +69,6 @@
    },
    {
     "rank": 3,
-    "name": "Armadin",
-    "slug": "armadin",
-    "url": "https://speedrun-talent-network.com/companies/armadin",
-    "tier": "a16z",
-    "cohort": null,
-    "open_roles": 32,
-    "location": "Palo Alto, CA",
-    "blurb": "Offensive security run by AI agents: specialized agents probe a company's systems and test whether weaknesses chain into real attack paths. Founded by Mandiant founder Kevin Mandia.",
-    "stage": "series-a",
-    "remote_policy": "hybrid-friendly",
-    "investors": [],
-    "functions": [
-     "engineering",
-     "operations",
-     "other",
-     "research",
-     "sales"
-    ],
-    "cities": [
-     "Palo Alto",
-     "Washington"
-    ],
-    "logo": "https://pbs.twimg.com/profile_images/2031294777694760962/jmspnYnW_400x400.png"
-   },
-   {
-    "rank": 4,
     "name": "Fal",
     "slug": "fal",
     "url": "https://speedrun-talent-network.com/companies/fal",
@@ -117,12 +91,37 @@
     "cities": [
      "Global",
      "India",
-     "SF Office",
      "San Francisco",
      "Turkey",
      "United States"
     ],
     "logo": "https://cdn.prod.website-files.com/6a72ef21c470312422dea9b3/6adae13a030770b54ecc8783_fal-icon-favicon.png"
+   },
+   {
+    "rank": 4,
+    "name": "Armadin",
+    "slug": "armadin",
+    "url": "https://speedrun-talent-network.com/companies/armadin",
+    "tier": "a16z",
+    "cohort": null,
+    "open_roles": 34,
+    "location": "Palo Alto, CA",
+    "blurb": "Offensive security run by AI agents: specialized agents probe a company's systems and test whether weaknesses chain into real attack paths. Founded by Mandiant founder Kevin Mandia.",
+    "stage": "series-a",
+    "remote_policy": "hybrid-friendly",
+    "investors": [],
+    "functions": [
+     "engineering",
+     "operations",
+     "other",
+     "research",
+     "sales"
+    ],
+    "cities": [
+     "Palo Alto",
+     "Washington"
+    ],
+    "logo": "https://pbs.twimg.com/profile_images/2031294777694760962/jmspnYnW_400x400.png"
    },
    {
     "rank": 5,
@@ -194,7 +193,7 @@
     "url": "https://speedrun-talent-network.com/companies/harvey",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 342,
+    "open_roles": 339,
     "location": "San Francisco, California",
     "blurb": "AI agents that execute legal work end-to-end: contract analysis, due diligence, compliance, and litigation, for law firms and corporate legal teams.",
     "stage": "growth",
