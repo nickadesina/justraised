@@ -1,7 +1,22 @@
 {
  "portfolio": {
-  "fetched_at": "2026-12-15T07:23:54Z",
+  "fetched_at": "2026-12-16T04:40:10Z",
   "companies": [
+   {
+    "slug": "a16z:manifest",
+    "name": "Manifest",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Manifest builds evaluation infrastructure that helps AI labs and engineering teams create reusable benchmarks, run experiments at scale, and measure the performance of AI models and agents.",
+    "url": "https://a16z.com/companies/manifest/",
+    "website": "https://manifest.sh/",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/12/logo_001Uh000018ndzDIAQ-20261215161031.svg",
+    "focus_areas": [
+     "Infra"
+    ],
+    "first_funded": "2026-12-15 00:00:00"
+   },
    {
     "slug": "a16z:tacit-labs-inc",
     "name": "Tacit Labs Inc",
@@ -3006,7 +3021,7 @@
    },
    {
     "slug": "a16z:end-game",
-    "name": "End Game",
+    "name": "ENDGAME",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -8661,23 +8676,6 @@
     "first_funded": "2024-08-28 00:00:00"
    },
    {
-    "slug": "a16z:smartcar",
-    "name": "Smartcar",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": "https://a16z.com/companies/smartcar/",
-    "website": "https://smartcar.com",
-    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2023/09/logo_0018000001FqqXg-20230418063559.svg",
-    "focus_areas": [
-     "Enterprise",
-     "American Dynamism",
-     "Seed"
-    ],
-    "first_funded": "2014-12-19 00:00:00"
-   },
-   {
     "slug": "a16z:snackpass",
     "name": "Snackpass",
     "tier": "a16z",
@@ -10894,6 +10892,7 @@
    "skout",
    "skype",
    "slack",
+   "smartcar",
    "socialcam",
    "soylent",
    "spacexsi",
@@ -10939,7 +10938,7 @@
   ]
  },
  "speedrun": {
-  "fetched_at": "2026-12-15T07:23:54Z",
+  "fetched_at": "2026-12-16T04:40:10Z",
   "companies": [
    {
     "slug": "speedrun:abliteration",
@@ -11892,7 +11891,7 @@
   ]
  },
  "investments": {
-  "fetched_at": "2026-12-15T07:23:54Z",
+  "fetched_at": "2026-12-16T04:40:10Z",
   "companies": [
    {
     "slug": "a16z:0x",
