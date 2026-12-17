@@ -1,6 +1,6 @@
 {
  "portfolio": {
-  "fetched_at": "2026-12-16T19:48:28Z",
+  "fetched_at": "2026-12-17T16:19:04Z",
   "companies": [
    {
     "slug": "a16z:manifest",
@@ -181,36 +181,6 @@
      "Enterprise"
     ],
     "first_funded": "2026-11-18 00:00:00"
-   },
-   {
-    "slug": "a16z:first-person-labs",
-    "name": "First Person Labs",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": "First Person Labs is an applied AI research lab building portable, user-owned models that help AI understand individuals while keeping people in control of their personal information.",
-    "url": "https://a16z.com/companies/first-person-labs/",
-    "website": "https://fpl.company",
-    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/11/logo_001Uh00000rFYNtIAO-20261117031837.svg",
-    "focus_areas": [
-     "Infra"
-    ],
-    "first_funded": "2026-11-17 00:00:00"
-   },
-   {
-    "slug": "a16z:valkryn",
-    "name": "Valkryn",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": "Valkryn builds test and evaluation infrastructure that helps defense organizations measure and compare the performance of robotic and autonomous systems under realistic combat conditions.",
-    "url": "https://a16z.com/companies/valkryn/",
-    "website": "https://valkryn.co",
-    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/11/logo_001Uh00000qIY25IAG-20261117214550.svg",
-    "focus_areas": [
-     "American Dynamism"
-    ],
-    "first_funded": "2026-11-17 00:00:00"
    },
    {
     "slug": "a16z:hopin",
@@ -3466,6 +3436,21 @@
      "Frontier"
     ],
     "first_funded": "2021-08-04 00:00:00"
+   },
+   {
+    "slug": "a16z:first-person-labs",
+    "name": "First Person Labs",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "First Person Labs is an applied AI research lab building portable, user-owned models that help AI understand individuals while keeping people in control of their personal information.",
+    "url": "https://a16z.com/companies/first-person-labs/",
+    "website": "https://fpl.company",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/11/logo_001Uh00000rFYNtIAO-20261117031837.svg",
+    "focus_areas": [
+     "Infra"
+    ],
+    "first_funded": "2026-11-17 00:00:00"
    },
    {
     "slug": "a16z:fivetran",
@@ -10064,6 +10049,21 @@
     "first_funded": "2021-12-22 00:00:00"
    },
    {
+    "slug": "a16z:valkryn",
+    "name": "Valkryn",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Valkryn builds test and evaluation infrastructure that helps defense organizations measure and compare the performance of robotic and autonomous systems under realistic combat conditions.",
+    "url": "https://a16z.com/companies/valkryn/",
+    "website": "https://valkryn.co",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/11/logo_001Uh00000qIY25IAG-20261117214550.svg",
+    "focus_areas": [
+     "American Dynamism"
+    ],
+    "first_funded": "2026-11-17 00:00:00"
+   },
+   {
     "slug": "a16z:valon",
     "name": "Valon",
     "tier": "a16z",
@@ -10924,7 +10924,7 @@
   ]
  },
  "speedrun": {
-  "fetched_at": "2026-12-16T19:48:28Z",
+  "fetched_at": "2026-12-17T16:19:04Z",
   "companies": [
    {
     "slug": "speedrun:abliteration",
@@ -11317,7 +11317,7 @@
     "on_network": false,
     "cohort": "SR007",
     "location": "San Francisco, California",
-    "blurb": "Memory system that recommends automations as you work",
+    "blurb": "Benchmarking AI on its ability to autonomously run real businesses end to end.",
     "url": "https://speedrun.a16z.com/companies/infragrid",
     "website": null,
     "logo": "https://cdn.a16zspeedrun.com/platform/companies/57888799-e959-46a9-809a-4fb5dce56afe/logos/cropped.png"
@@ -11877,7 +11877,7 @@
   ]
  },
  "investments": {
-  "fetched_at": "2026-12-16T19:48:28Z",
+  "fetched_at": "2026-12-17T16:19:04Z",
   "companies": [
    {
     "slug": "a16z:0x",
