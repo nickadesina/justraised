@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-17T16:19:04Z",
+ "fetched_at": "2026-12-18T16:05:14Z",
  "source_fetched_at": {
-  "portfolio": "2026-12-17T16:19:04Z",
-  "speedrun": "2026-12-17T16:19:04Z",
-  "investments": "2026-12-17T16:19:04Z"
+  "portfolio": "2026-12-18T16:05:14Z",
+  "speedrun": "2026-12-18T16:05:14Z",
+  "investments": "2026-12-18T16:05:14Z"
  },
- "on_network": 355,
- "off_network": 1082,
+ "on_network": 354,
+ "off_network": 994,
  "companies": [
   {
    "slug": "abridge",
@@ -14,7 +14,7 @@
    "url": "https://speedrun-talent-network.com/companies/abridge",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 35,
+   "open_roles": 36,
    "location": "San Francisco, California",
    "industries": [
     "Bio Health"
@@ -98,7 +98,7 @@
    "url": "https://speedrun-talent-network.com/companies/adaptive-security",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 11,
+   "open_roles": 12,
    "location": "New York, New York",
    "industries": [
     "Enterprise"
@@ -110,6 +110,7 @@
    "functions": [
     "engineering",
     "operations",
+    "product",
     "sales"
    ],
    "cities": [
@@ -258,7 +259,7 @@
    "url": "https://speedrun-talent-network.com/companies/airgarage",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 29,
+   "open_roles": 27,
    "location": "Philadelphia, Pennsylvania",
    "industries": [
     "Consumer"
@@ -276,13 +277,11 @@
     "Austin",
     "Boston",
     "Charleston",
-    "Charlottesville",
     "Chicago",
     "Dayton",
     "Denver",
     "Des Moines",
     "Detroit",
-    "Fort Lauderdale",
     "Grand Rapids",
     "Lancaster",
     "Los Angeles",
@@ -316,7 +315,7 @@
    "url": "https://speedrun-talent-network.com/companies/akasa",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 9,
+   "open_roles": 10,
    "location": "San Francisco, California",
    "industries": [
     "Bio Health"
@@ -328,7 +327,8 @@
    "functions": [
     "engineering",
     "other",
-    "product"
+    "product",
+    "research"
    ],
    "cities": [
     "San Francisco",
@@ -486,7 +486,7 @@
    "url": "https://speedrun-talent-network.com/companies/ambience-healthcare",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 19,
+   "open_roles": 18,
    "location": "San Francisco, California",
    "industries": [
     "Bio Health"
@@ -604,7 +604,7 @@
    "url": "https://speedrun-talent-network.com/companies/anduril-industries",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 2629,
+   "open_roles": 2631,
    "location": "Costa Mesa, California",
    "industries": [
     "American Dynamism",
@@ -673,6 +673,7 @@
     "Sydney",
     "Tacoma",
     "Taipei",
+    "Tokyo",
     "Tustin",
     "Victorville",
     "Waltham",
@@ -773,7 +774,7 @@
    "url": "https://speedrun-talent-network.com/companies/apollo-graphql",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 8,
+   "open_roles": 9,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise"
@@ -783,12 +784,13 @@
    "stage": "growth",
    "remote_policy": "remote-first",
    "functions": [
+    "design",
     "engineering",
     "operations",
     "sales"
    ],
    "cities": [
-    "US time zones",
+    "US and Canada time zones",
     "United Kingdom",
     "United States",
     "United States or Canada"
@@ -807,7 +809,7 @@
    "url": "https://speedrun-talent-network.com/companies/applied-intuition",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 244,
+   "open_roles": 243,
    "location": "Sunnyvale, California",
    "industries": [
     "American Dynamism",
@@ -1003,7 +1005,7 @@
    "url": "https://speedrun-talent-network.com/companies/asimov",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 9,
+   "open_roles": 11,
    "location": "Boston, Massachusetts",
    "industries": [
     "Bio Health"
@@ -1035,7 +1037,7 @@
    "url": "https://speedrun-talent-network.com/companies/astranis",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 160,
+   "open_roles": 148,
    "location": "San Francisco, California",
    "industries": [
     "American Dynamism",
@@ -1106,7 +1108,7 @@
    "url": "https://speedrun-talent-network.com/companies/ava-labs",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 10,
+   "open_roles": 11,
    "location": "New York, New York",
    "industries": [
     "Crypto/Web3"
@@ -1235,7 +1237,7 @@
    "url": "https://speedrun-talent-network.com/companies/base-power-company",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 209,
+   "open_roles": 211,
    "location": "Austin, Texas",
    "industries": [
     "Industrials",
@@ -1434,7 +1436,8 @@
     "Pryzm"
    ],
    "also": [
-    "a16z:pryzm"
+    "a16z:pryzm",
+    "a16z:belisar"
    ],
    "website": "https://belisar.com/"
   },
@@ -1488,7 +1491,7 @@
    "url": "https://speedrun-talent-network.com/companies/bereal",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 21,
+   "open_roles": 20,
    "location": "Paris, France",
    "industries": [
     "Consumer"
@@ -1501,7 +1504,6 @@
     "design",
     "engineering",
     "marketing",
-    "operations",
     "other",
     "product"
    ],
@@ -1518,7 +1520,7 @@
    "url": "https://speedrun-talent-network.com/companies/black-forest-labs",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 14,
+   "open_roles": 15,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise"
@@ -1586,7 +1588,7 @@
    "url": "https://speedrun-talent-network.com/companies/bold",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 5,
+   "open_roles": 4,
    "location": "Los Angeles, California",
    "industries": [
     "Bio Health"
@@ -1615,7 +1617,7 @@
    "url": "https://speedrun-talent-network.com/companies/boltz",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 12,
+   "open_roles": 11,
    "location": "London, UK",
    "industries": [
     "AI",
@@ -1841,7 +1843,7 @@
    "url": "https://speedrun-talent-network.com/companies/cape",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 27,
+   "open_roles": 29,
    "location": "New York, New York",
    "industries": [
     "Security",
@@ -1885,7 +1887,7 @@
    "url": "https://speedrun-talent-network.com/companies/carta",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 63,
+   "open_roles": 62,
    "location": "San Francisco, California",
    "industries": [
     "Fintech"
@@ -1931,7 +1933,7 @@
    "url": "https://speedrun-talent-network.com/companies/cartography-biosciences",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 2,
+   "open_roles": 3,
    "location": "South San Francisco, California",
    "industries": [
     "Bio Health"
@@ -2048,7 +2050,7 @@
    "url": "https://speedrun-talent-network.com/companies/charthop",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 2,
+   "open_roles": 1,
    "location": "New York, New York",
    "industries": [
     "Enterprise"
@@ -2058,8 +2060,7 @@
    "stage": "growth",
    "remote_policy": "remote-first",
    "functions": [
-    "engineering",
-    "other"
+    "engineering"
    ],
    "cities": [
     "United States"
@@ -2174,7 +2175,7 @@
    "url": "https://speedrun-talent-network.com/companies/clerk",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 2,
+   "open_roles": 1,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise"
@@ -2184,7 +2185,6 @@
    "stage": "growth",
    "remote_policy": "remote-first",
    "functions": [
-    "design",
     "engineering"
    ],
    "cities": [
@@ -2389,7 +2389,7 @@
    "url": "https://speedrun-talent-network.com/companies/cognition-technologies",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 176,
+   "open_roles": 182,
    "location": "San Francisco, CA",
    "industries": [
     "AI",
@@ -2611,7 +2611,7 @@
    "url": "https://speedrun-talent-network.com/companies/counsel-health",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 6,
+   "open_roles": 7,
    "location": "New York, New York",
    "industries": [
     "AI",
@@ -2737,6 +2737,7 @@
    "remote_policy": "remote-first",
    "functions": [
     "engineering",
+    "marketing",
     "operations",
     "other",
     "sales"
@@ -2813,39 +2814,12 @@
    "on_network": true
   },
   {
-   "slug": "daylight-energy",
-   "name": "Daylight Energy",
-   "url": "https://speedrun-talent-network.com/companies/daylight-energy",
-   "tier": "a16z",
-   "cohort": null,
-   "open_roles": 5,
-   "location": "New York, New York",
-   "industries": [
-    "Crypto/Web3"
-   ],
-   "blurb": "Solar and battery backup for homes at $0 upfront, with a lower monthly rate than the utility and 24/7 outage protection.",
-   "logo": "https://godaylight.com/apple-touch-icon.png",
-   "stage": "growth",
-   "remote_policy": "onsite-leaning",
-   "functions": [
-    "design",
-    "engineering",
-    "other",
-    "sales"
-   ],
-   "cities": [
-    "New York"
-   ],
-   "investors": [],
-   "on_network": true
-  },
-  {
    "slug": "decagon",
    "name": "Decagon",
    "url": "https://speedrun-talent-network.com/companies/decagon",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 90,
+   "open_roles": 89,
    "location": "San Francisco, California",
    "industries": [
     "AI",
@@ -3054,7 +3028,11 @@
    "investors": [],
    "on_network": true,
    "also": [
-    "a16z:dream-technologies"
+    "a16z:dream-technologies",
+    "a16z:dream"
+   ],
+   "aliases": [
+    "Dream"
    ]
   },
   {
@@ -3091,7 +3069,7 @@
    "url": "https://speedrun-talent-network.com/companies/earnin",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 31,
+   "open_roles": 30,
    "location": "Palo Alto, California",
    "industries": [
     "Fintech"
@@ -3164,7 +3142,7 @@
    "url": "https://speedrun-talent-network.com/companies/eka-robotics",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 13,
+   "open_roles": 14,
    "location": "Cambridge, MA",
    "industries": [
     "Robotics",
@@ -3252,7 +3230,7 @@
    "url": "https://speedrun-talent-network.com/companies/elevenlabs",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 90,
+   "open_roles": 92,
    "location": "New York, New York",
    "industries": [
     "Consumer"
@@ -3516,7 +3494,7 @@
    "url": "https://speedrun-talent-network.com/companies/envoy",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 23,
+   "open_roles": 24,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise"
@@ -3622,7 +3600,7 @@
    "url": "https://speedrun-talent-network.com/companies/everlaw",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 36,
+   "open_roles": 35,
    "location": "Oakland, California",
    "industries": [
     "Enterprise"
@@ -3705,7 +3683,7 @@
    "url": "https://speedrun-talent-network.com/companies/exowatt",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 11,
+   "open_roles": 9,
    "location": "Miami, FL",
    "industries": [
     "American Dynamism"
@@ -3849,7 +3827,7 @@
    "url": "https://speedrun-talent-network.com/companies/figma",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 155,
+   "open_roles": 156,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise"
@@ -3982,7 +3960,7 @@
    "url": "https://speedrun-talent-network.com/companies/flexport",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 229,
+   "open_roles": 230,
    "location": "San Francisco, California",
    "industries": [
     "American Dynamism",
@@ -4007,7 +3985,6 @@
     "Atlanta",
     "Atlanta Warehouse",
     "Atlanta Warehouse; Chicago Warehouse; Dallas Warehouse; Phillipsburg Warehouse; San Bernardino Warehouse",
-    "Atlanta Warehouse; Dallas Warehouse; Miami",
     "Bangkok",
     "Barcelona",
     "Beijing",
@@ -4015,7 +3992,6 @@
     "Canada",
     "Chennai",
     "Chicago",
-    "Chicago Warehouse; Phillipsburg Warehouse",
     "Dallas",
     "Dallas Warehouse",
     "Denver",
@@ -4153,7 +4129,7 @@
    "url": "https://speedrun-talent-network.com/companies/flora",
    "tier": "speedrun",
    "cohort": "SR004",
-   "open_roles": 5,
+   "open_roles": 4,
    "location": "New York City, New York",
    "industries": [
     "Media / Entertainment / Creator Economy",
@@ -4165,8 +4141,7 @@
    "remote_policy": "onsite-leaning",
    "functions": [
     "design",
-    "marketing",
-    "operations"
+    "marketing"
    ],
    "cities": [
     "New York"
@@ -4223,7 +4198,7 @@
    "url": "https://speedrun-talent-network.com/companies/forgepoint",
    "tier": "speedrun",
    "cohort": "SR005",
-   "open_roles": 11,
+   "open_roles": 10,
    "location": "San Francisco, California",
    "industries": [
     "AI Agents",
@@ -4251,7 +4226,7 @@
    "url": "https://speedrun-talent-network.com/companies/forward-networks",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 25,
+   "open_roles": 24,
    "location": "Santa Clara, California",
    "industries": [
     "Enterprise"
@@ -4276,7 +4251,6 @@
     "IL / MN / MI/KS",
     "MD/DC/VA",
     "Maryland",
-    "Pennsylvania",
     "Santa Clara",
     "UK",
     "USA East",
@@ -4296,7 +4270,7 @@
    "url": "https://speedrun-talent-network.com/companies/freenome",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 26,
+   "open_roles": 28,
    "location": "Brisbane, California",
    "industries": [
     "Bio Health"
@@ -4617,7 +4591,7 @@
    "url": "https://speedrun-talent-network.com/companies/gooddata-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 10,
+   "open_roles": 9,
    "location": "Prague, Czech Republic",
    "industries": [
     "AI"
@@ -4629,12 +4603,10 @@
    "functions": [
     "engineering",
     "other",
-    "product",
-    "sales"
+    "product"
    ],
    "cities": [
-    "Prague",
-    "San Francisco"
+    "Prague"
    ],
    "investors": [
     "Andreessen Horowitz"
@@ -4690,7 +4662,7 @@
    "url": "https://speedrun-talent-network.com/companies/hadrian",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 198,
+   "open_roles": 193,
    "location": "Los Angeles, California",
    "industries": [
     "American Dynamism",
@@ -4791,7 +4763,7 @@
    "url": "https://speedrun-talent-network.com/companies/harvey",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 331,
+   "open_roles": 320,
    "location": "San Francisco, California",
    "industries": [
     "AI"
@@ -4854,7 +4826,7 @@
    "url": "https://speedrun-talent-network.com/companies/headway",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 71,
+   "open_roles": 74,
    "location": "New York City Area",
    "industries": [
     "Bio Health"
@@ -5154,7 +5126,7 @@
    "url": "https://speedrun-talent-network.com/companies/hippocratic-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 53,
+   "open_roles": 54,
    "location": "Menlo Park, California",
    "industries": [
     "AI",
@@ -5336,7 +5308,7 @@
    "url": "https://speedrun-talent-network.com/companies/illumio",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 91,
+   "open_roles": 92,
    "location": "Sunnyvale, California",
    "industries": [
     "Enterprise"
@@ -5357,7 +5329,6 @@
    ],
    "cities": [
     "Canada",
-    "Colombia",
     "Denmark",
     "Dubai",
     "Florida",
@@ -5377,6 +5348,7 @@
     "Spain",
     "Sunnyvale",
     "Sweden",
+    "Switzerland",
     "Sydney",
     "Texas",
     "Tokyo",
@@ -5692,7 +5664,7 @@
    "url": "https://speedrun-talent-network.com/companies/insitro",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 16,
+   "open_roles": 17,
    "location": "South San Francisco, California",
    "industries": [
     "Bio Health"
@@ -5918,7 +5890,7 @@
    "url": "https://speedrun-talent-network.com/companies/kaizen-labs",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 22,
+   "open_roles": 27,
    "location": "New York, New York",
    "industries": [
     "American Dynamism"
@@ -6168,7 +6140,7 @@
    "url": "https://speedrun-talent-network.com/companies/kodex",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 5,
+   "open_roles": 1,
    "location": "Massachusetts",
    "industries": [
     "American Dynamism"
@@ -6178,14 +6150,9 @@
    "stage": "series-a",
    "remote_policy": "remote-first",
    "functions": [
-    "engineering",
-    "operations"
+    "engineering"
    ],
    "cities": [
-    "Ireland",
-    "Singapore",
-    "Sydney",
-    "US -  EST only",
     "United States"
    ],
    "investors": [
@@ -6241,7 +6208,7 @@
    "url": "https://speedrun-talent-network.com/companies/kong",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 132,
+   "open_roles": 131,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise"
@@ -6491,7 +6458,7 @@
    "url": "https://speedrun-talent-network.com/companies/lightspark",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 7,
+   "open_roles": 6,
    "location": "Los Angeles, California",
    "industries": [
     "Fintech"
@@ -6732,7 +6699,7 @@
    "url": "https://speedrun-talent-network.com/companies/lyft",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 144,
+   "open_roles": 147,
    "location": "San Francisco, CA",
    "industries": [
     "Consumer"
@@ -6764,6 +6731,7 @@
     "San Francisco",
     "Seattle",
     "Toronto",
+    "U.S. Anywhere",
     "Washington"
    ],
    "investors": [],
@@ -6828,7 +6796,7 @@
    "url": "https://speedrun-talent-network.com/companies/mariana-minerals",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 95,
+   "open_roles": 96,
    "location": "Moab, Utah",
    "industries": [
     "Industrials",
@@ -7027,7 +6995,7 @@
    "url": "https://speedrun-talent-network.com/companies/mercury-technologies",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 65,
+   "open_roles": 62,
    "location": "San Francisco, CA",
    "industries": [
     "Fintech"
@@ -7127,7 +7095,7 @@
    "url": "https://speedrun-talent-network.com/companies/method-security",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 15,
+   "open_roles": 16,
    "location": "New York, New York",
    "industries": [
     "American Dynamism"
@@ -7709,7 +7677,7 @@
    "url": "https://speedrun-talent-network.com/companies/nash",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 24,
+   "open_roles": 25,
    "location": "San Francisco, California",
    "industries": [
     "Consumer"
@@ -7811,7 +7779,7 @@
    "url": "https://speedrun-talent-network.com/companies/netlify",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 4,
+   "open_roles": 3,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise"
@@ -7936,7 +7904,7 @@
    "url": "https://speedrun-talent-network.com/companies/odyssey",
    "tier": "a16z",
    "cohort": "GF1",
-   "open_roles": 3,
+   "open_roles": 4,
    "location": "New York, New York",
    "industries": [
     "American Dynamism"
@@ -7947,7 +7915,8 @@
    "remote_policy": "hybrid-friendly",
    "functions": [
     "engineering",
-    "operations"
+    "operations",
+    "other"
    ],
    "cities": [
     "New York",
@@ -8002,7 +7971,7 @@
    "url": "https://speedrun-talent-network.com/companies/omada-health",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 28,
+   "open_roles": 29,
    "location": "San Francisco, CA",
    "industries": [
     "Bio Health"
@@ -8088,7 +8057,7 @@
    "url": "https://speedrun-talent-network.com/companies/opengov",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 74,
+   "open_roles": 75,
    "location": "Chicago, Illinois",
    "industries": [
     "American Dynamism",
@@ -8124,7 +8093,7 @@
    "url": "https://speedrun-talent-network.com/companies/openrouter",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 30,
+   "open_roles": 29,
    "location": "New York, New York",
    "industries": [
     "AI",
@@ -8396,7 +8365,7 @@
    "url": "https://speedrun-talent-network.com/companies/pave",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 16,
+   "open_roles": 22,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise",
@@ -8463,7 +8432,7 @@
    "url": "https://speedrun-talent-network.com/companies/pearl-health",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 8,
+   "open_roles": 7,
    "location": "New York, New York",
    "industries": [
     "Bio Health"
@@ -8479,7 +8448,6 @@
     "sales"
    ],
    "cities": [
-    "California",
     "Florida",
     "New York",
     "Seattle"
@@ -8631,7 +8599,7 @@
    "url": "https://speedrun-talent-network.com/companies/pindrop",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 20,
+   "open_roles": 17,
    "location": "Atlanta, GA",
    "industries": [
     "Security",
@@ -8847,7 +8815,6 @@
     "Clark County",
     "Dallas",
     "Denver County",
-    "Detroit",
     "Escambia County",
     "Jackson",
     "Manchester",
@@ -8856,6 +8823,7 @@
     "Nashua",
     "Nashville",
     "New York",
+    "Oakland County",
     "Oklahoma City",
     "Salt Lake City",
     "San Francisco County - San Francisco",
@@ -8931,7 +8899,8 @@
     "Preference Model Labs"
    ],
    "also": [
-    "a16z:preference-model-labs"
+    "a16z:preference-model-labs",
+    "a16z:preference-model"
    ],
    "website": "https://preferencemodel.com"
   },
@@ -9100,7 +9069,7 @@
    "url": "https://speedrun-talent-network.com/companies/prosper-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 15,
+   "open_roles": 18,
    "location": "New York, New York",
    "industries": [
     "AI"
@@ -9112,6 +9081,7 @@
    "functions": [
     "engineering",
     "operations",
+    "other",
     "product",
     "sales"
    ],
@@ -9342,7 +9312,7 @@
    "url": "https://speedrun-talent-network.com/companies/replit",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 34,
+   "open_roles": 33,
    "location": "Foster City, California",
    "industries": [
     "AI",
@@ -9465,7 +9435,6 @@
    "cities": [
     "Berkeley",
     "Fremont",
-    "US or UK Locations",
     "United States"
    ],
    "investors": [],
@@ -9512,7 +9481,7 @@
    "url": "https://speedrun-talent-network.com/companies/rillet",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 43,
+   "open_roles": 48,
    "location": "San Francisco, California",
    "industries": [
     "Fintech",
@@ -9579,7 +9548,7 @@
    "url": "https://speedrun-talent-network.com/companies/roblox",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 255,
+   "open_roles": 253,
    "location": "San Mateo, CA",
    "industries": [
     "Games",
@@ -9618,7 +9587,7 @@
    "url": "https://speedrun-talent-network.com/companies/rune-technologies",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 21,
+   "open_roles": 22,
    "location": "Arlington, Virginia",
    "industries": [
     "AI",
@@ -9655,7 +9624,7 @@
    "url": "https://speedrun-talent-network.com/companies/runware",
    "tier": "speedrun",
    "cohort": "SR001",
-   "open_roles": 34,
+   "open_roles": 36,
    "location": "London",
    "industries": [
     "AI Infra"
@@ -9694,7 +9663,7 @@
    "url": "https://speedrun-talent-network.com/companies/salient",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 13,
+   "open_roles": 14,
    "location": "San Francisco, California",
    "industries": [
     "Fintech"
@@ -9778,7 +9747,7 @@
    "url": "https://speedrun-talent-network.com/companies/saronic-technologies",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 318,
+   "open_roles": 322,
    "location": "Austin, Texas",
    "industries": [
     "AI",
@@ -9914,7 +9883,7 @@
    "url": "https://speedrun-talent-network.com/companies/sentilink",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 56,
+   "open_roles": 53,
    "location": "San Francisco, California",
    "industries": [
     "Fintech"
@@ -10023,7 +9992,7 @@
    "url": "https://speedrun-talent-network.com/companies/setpoint-io",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 8,
+   "open_roles": 7,
    "location": "New York, New York",
    "industries": [
     "Enterprise"
@@ -10090,7 +10059,7 @@
    "url": "https://speedrun-talent-network.com/companies/shield-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 741,
+   "open_roles": 729,
    "location": "San Diego, California",
    "industries": [
     "American Dynamism",
@@ -10215,7 +10184,7 @@
    "url": "https://speedrun-talent-network.com/companies/skydio",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 193,
+   "open_roles": 194,
    "location": "San Mateo, California",
    "industries": [
     "AI",
@@ -10403,7 +10372,7 @@
    "url": "https://speedrun-talent-network.com/companies/socket-dev",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 24,
+   "open_roles": 25,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise"
@@ -10567,7 +10536,7 @@
    "url": "https://speedrun-talent-network.com/companies/sourcegraph",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 9,
+   "open_roles": 8,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise"
@@ -10748,7 +10717,6 @@
     "Dallas",
     "Elmhurst",
     "Fredericksburg",
-    "Gainesville",
     "Hayward",
     "Helotes",
     "Hollywood",
@@ -10762,6 +10730,7 @@
     "Long Beach",
     "Louisville",
     "Melbourne",
+    "Mexico City",
     "Montgomery",
     "New Orleans",
     "Northbrook",
@@ -10773,6 +10742,7 @@
     "Philadelphia",
     "Richmond",
     "Rochester",
+    "Royal Oak",
     "San Antonio",
     "San Clemente",
     "San Diego",
@@ -10911,7 +10881,7 @@
    "url": "https://speedrun-talent-network.com/companies/standard-nuclear",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 20,
+   "open_roles": 19,
    "location": "United States",
    "industries": [],
    "blurb": "Standard Nuclear",
@@ -10926,8 +10896,7 @@
    ],
    "cities": [
     "Idaho Falls",
-    "Oak Ridge",
-    "Richland"
+    "Oak Ridge"
    ],
    "investors": [],
    "on_network": true
@@ -10961,7 +10930,6 @@
     "Bangalore",
     "Boston",
     "India",
-    "London",
     "San Francisco",
     "Sao Paulo",
     "Singapore",
@@ -11008,7 +10976,7 @@
    "url": "https://speedrun-talent-network.com/companies/stuut",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 23,
+   "open_roles": 24,
    "location": "San Francisco, California",
    "industries": [
     "AI",
@@ -11028,7 +10996,8 @@
    "cities": [
     "London",
     "New York",
-    "San Francisco"
+    "San Francisco",
+    "United States of America"
    ],
    "investors": [
     "Andreessen Horowitz",
@@ -11056,6 +11025,7 @@
    "stage": "growth",
    "remote_policy": "onsite-leaning",
    "functions": [
+    "design",
     "engineering",
     "marketing",
     "operations",
@@ -11196,7 +11166,7 @@
    "url": "https://speedrun-talent-network.com/companies/tako",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 14,
+   "open_roles": 15,
    "location": "São Paulo, Brazil",
    "industries": [
     "Enterprise"
@@ -11209,6 +11179,7 @@
     "engineering",
     "operations",
     "other",
+    "product",
     "sales"
    ],
    "cities": [
@@ -11229,7 +11200,7 @@
    "url": "https://speedrun-talent-network.com/companies/talkiatry",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 179,
+   "open_roles": 185,
    "location": "New York, New York",
    "industries": [
     "Bio Health",
@@ -11262,6 +11233,8 @@
     "Colorado",
     "Connecticut",
     "Delaware",
+    "Detroit",
+    "Edison",
     "Florence",
     "Florida",
     "Georgia",
@@ -11277,6 +11250,7 @@
     "Los Angeles",
     "Louisiana",
     "Maine",
+    "Manhattan",
     "Maryland",
     "Massachusetts",
     "Michigan",
@@ -11296,7 +11270,9 @@
     "Oklahoma",
     "Oregon",
     "Pennsylvania",
+    "Portland",
     "Rhode Island",
+    "Salt Lake City",
     "San Antonio",
     "Seattle",
     "South Carolina",
@@ -11327,7 +11303,7 @@
    "url": "https://speedrun-talent-network.com/companies/talos",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 20,
+   "open_roles": 19,
    "location": "New York, New York",
    "industries": [
     "Crypto/Web3"
@@ -11369,7 +11345,7 @@
    "url": "https://speedrun-talent-network.com/companies/tanium",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 69,
+   "open_roles": 67,
    "location": "Kirkland, Washington",
    "industries": [
     "Enterprise"
@@ -11447,7 +11423,7 @@
    "url": "https://speedrun-talent-network.com/companies/temporal-technologies",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 101,
+   "open_roles": 102,
    "location": "Bellevue, Washington",
    "industries": [
     "Enterprise",
@@ -11471,6 +11447,7 @@
     "Bengaluru",
     "Berlin",
     "Chicago",
+    "Dallas",
     "Germany",
     "London",
     "Paris",
@@ -11573,7 +11550,7 @@
    "url": "https://speedrun-talent-network.com/companies/thatch",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 29,
+   "open_roles": 30,
    "location": "San Francisco, CA",
    "industries": [
     "Healthcare",
@@ -11658,7 +11635,7 @@
    "url": "https://speedrun-talent-network.com/companies/thinking-machines-lab",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 57,
+   "open_roles": 55,
    "location": "San Francisco, California",
    "industries": [
     "AI",
@@ -11830,7 +11807,7 @@
    "url": "https://speedrun-talent-network.com/companies/turquoise-health",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 6,
+   "open_roles": 7,
    "location": "San Diego, CA",
    "industries": [
     "Bio Health"
@@ -11861,7 +11838,7 @@
    "url": "https://speedrun-talent-network.com/companies/tutor-intelligence",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 79,
+   "open_roles": 74,
    "location": "Watertown, MA",
    "industries": [
     "AI",
@@ -11978,7 +11955,7 @@
    "url": "https://speedrun-talent-network.com/companies/ultima-genomics",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 21,
+   "open_roles": 22,
    "location": "Fremont, California",
    "industries": [
     "AI",
@@ -12013,7 +11990,7 @@
    "url": "https://speedrun-talent-network.com/companies/unconventional-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 26,
+   "open_roles": 25,
    "location": "Mountain View, CA",
    "industries": [
     "AI",
@@ -12047,7 +12024,7 @@
    "url": "https://speedrun-talent-network.com/companies/uniswap",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 7,
+   "open_roles": 6,
    "location": "New York, New York",
    "industries": [
     "Crypto/Web3"
@@ -12085,7 +12062,7 @@
    "url": "https://speedrun-talent-network.com/companies/unitedmasters",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 18,
+   "open_roles": 17,
    "location": "San Francisco, California",
    "industries": [
     "Consumer"
@@ -12145,7 +12122,8 @@
     "UNLIMITED"
    ],
    "also": [
-    "a16z:unlimited-industries"
+    "a16z:unlimited-industries",
+    "a16z:unlimited"
    ],
    "website": "https://www.unlimitedindustries.com/"
   },
@@ -12353,7 +12331,7 @@
    "url": "https://speedrun-talent-network.com/companies/vesta",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 9,
+   "open_roles": 8,
    "location": "San Francisco, California",
    "industries": [
     "Fintech"
@@ -12420,7 +12398,7 @@
    "url": "https://speedrun-talent-network.com/companies/volta",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 51,
+   "open_roles": 55,
    "location": "Palo Alto, California",
    "industries": [
     "AI"
@@ -12447,6 +12425,7 @@
     "Norway",
     "Norway - Hybrid",
     "Palo Alto",
+    "US - New York Hybrid",
     "United Kingdom",
     "United States"
    ],
@@ -12541,7 +12520,7 @@
    "url": "https://speedrun-talent-network.com/companies/wonderschool",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 44,
+   "open_roles": 47,
    "location": "San Francisco, California",
    "industries": [
     "Consumer"
@@ -12562,10 +12541,13 @@
     "Appleton",
     "Cedarburg",
     "Clintonville",
+    "Florence",
     "Fond du Lac",
+    "Fort Thomas",
     "Gallup",
     "Green Bay",
     "Leland",
+    "Louisville",
     "Manitowoc",
     "Mequon",
     "North Carolina",
@@ -12733,7 +12715,7 @@
    "url": "https://speedrun-talent-network.com/companies/yuzu-health",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 10,
+   "open_roles": 11,
    "location": "New York, New York",
    "industries": [
     "Bio Health"
@@ -12797,7 +12779,7 @@
    "url": "https://speedrun-talent-network.com/companies/zipline",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 276,
+   "open_roles": 277,
    "location": "South San Francisco, CA",
    "industries": [
     "American Dynamism",
@@ -13531,6 +13513,9 @@
    "first_funded": "2026-05-06 00:00:00",
    "aliases": [
     "Ethos"
+   ],
+   "also": [
+    "a16z:begun"
    ]
   },
   {
@@ -14654,7 +14639,10 @@
    "focus_areas": [
     "Infra"
    ],
-   "first_funded": "2026-10-01 00:00:00"
+   "first_funded": "2026-10-01 00:00:00",
+   "also": [
+    "a16z:doxxnet"
+   ]
   },
   {
    "slug": "a16z:dwolla",
@@ -20641,16 +20629,6 @@
    "website": null
   },
   {
-   "slug": "a16z:admin",
-   "name": "Admin",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:aerofs",
    "name": "AeroFS",
    "tier": "a16z",
@@ -20673,26 +20651,6 @@
   {
    "slug": "a16z:airbrite",
    "name": "Airbrite",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:airbuds",
-   "name": "Airbuds",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:airmart",
-   "name": "Airmart",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -20741,16 +20699,6 @@
    "website": null
   },
   {
-   "slug": "a16z:almostapps",
-   "name": "AlmostApps",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:aloft",
    "name": "Aloft",
    "tier": "a16z",
@@ -20791,16 +20739,6 @@
    "website": null
   },
   {
-   "slug": "a16z:ambiguous-ai",
-   "name": "Ambiguous AI",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:amp-fund",
    "name": "AMP Fund",
    "tier": "a16z",
@@ -20831,16 +20769,6 @@
    "website": null
   },
   {
-   "slug": "a16z:anchr",
-   "name": "Anchr",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:angstroms",
    "name": "Angstroms",
    "tier": "a16z",
@@ -20853,16 +20781,6 @@
   {
    "slug": "a16z:anki",
    "name": "Anki",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:antihero-studios",
-   "name": "Antihero Studios",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -20961,16 +20879,6 @@
    "website": null
   },
   {
-   "slug": "a16z:arxlight",
-   "name": "Arxlight",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:asseta",
    "name": "Asseta",
    "tier": "a16z",
@@ -21031,28 +20939,8 @@
    "website": null
   },
   {
-   "slug": "a16z:axon",
-   "name": "Axon",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:balanced",
    "name": "Balanced",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:balsa",
-   "name": "Balsa",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -21073,16 +20961,6 @@
   {
    "slug": "a16z:basebuild",
    "name": "Basebuild",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:bash-gg",
-   "name": "bash.gg",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -21171,16 +21049,6 @@
    "website": null
   },
   {
-   "slug": "a16z:blank",
-   "name": "Blank",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:blend-labs",
    "name": "Blend Labs",
    "tier": "a16z",
@@ -21241,16 +21109,6 @@
    "website": null
   },
   {
-   "slug": "a16z:bluestacks",
-   "name": "Bluestacks",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:boosted-boards",
    "name": "Boosted Boards",
    "tier": "a16z",
@@ -21263,16 +21121,6 @@
   {
    "slug": "a16z:bop-fm",
    "name": "Bop.fm",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:braid-social",
-   "name": "Braid Social",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -21391,16 +21239,6 @@
    "website": null
   },
   {
-   "slug": "a16z:calder",
-   "name": "Calder",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:camp4",
    "name": "Camp4",
    "tier": "a16z",
@@ -21481,16 +21319,6 @@
    "website": null
   },
   {
-   "slug": "a16z:chaima",
-   "name": "Chaima",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:channel42",
    "name": "Channel42",
    "tier": "a16z",
@@ -21561,16 +21389,6 @@
    "website": null
   },
   {
-   "slug": "a16z:clementine",
-   "name": "Clementine",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:clever",
    "name": "Clever",
    "tier": "a16z",
@@ -21601,28 +21419,8 @@
    "website": null
   },
   {
-   "slug": "a16z:closing-theory-studios",
-   "name": "Closing Theory Studios",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:clover-networks",
    "name": "Clover Networks",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:clubs-poker",
-   "name": "Clubs Poker",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -21681,26 +21479,6 @@
    "website": null
   },
   {
-   "slug": "a16z:common-sense-machines",
-   "name": "Common Sense Machines",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:communion",
-   "name": "Communion",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:convey",
    "name": "Convey",
    "tier": "a16z",
@@ -21731,16 +21509,6 @@
    "website": null
   },
   {
-   "slug": "a16z:coverstar",
-   "name": "Coverstar",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:crater-studios",
    "name": "Crater Studios",
    "tier": "a16z",
@@ -21763,16 +21531,6 @@
   {
    "slug": "a16z:crowdery",
    "name": "Crowdery",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:crowdmed",
-   "name": "CrowdMed",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -21813,16 +21571,6 @@
   {
    "slug": "a16z:damora-therapeutics",
    "name": "Damora Therapeutics",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:dare-drop",
-   "name": "Dare Drop",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -21893,16 +21641,6 @@
   {
    "slug": "a16z:dentio",
    "name": "Dentio",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:dial",
-   "name": "Dial",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -22021,28 +21759,8 @@
    "website": null
   },
   {
-   "slug": "a16z:dream-voyage-inc",
-   "name": "Dream Voyage Inc.",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:dreamforge",
    "name": "Dreamforge",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:drill-creative",
-   "name": "Drill Creative",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -22111,16 +21829,6 @@
    "website": null
   },
   {
-   "slug": "a16z:edgar",
-   "name": "Edgar",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:elasticbox",
    "name": "ElasticBox",
    "tier": "a16z",
@@ -22163,26 +21871,6 @@
   {
    "slug": "a16z:elodie",
    "name": "Elodie",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:elsewhere",
-   "name": "Elsewhere",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:enam-inc",
-   "name": "Enam, Inc.",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -22291,16 +21979,6 @@
    "website": null
   },
   {
-   "slug": "a16z:ezra-ai-labs",
-   "name": "Ezra AI Labs",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:fab-com",
    "name": "Fab.com",
    "tier": "a16z",
@@ -22321,8 +21999,18 @@
    "website": null
   },
   {
-   "slug": "a16z:fearn-ai",
-   "name": "Fearn AI",
+   "slug": "a16z:fed10",
+   "name": "Fed10",
+   "tier": "a16z",
+   "on_network": false,
+   "location": null,
+   "blurb": null,
+   "url": null,
+   "website": null
+  },
+  {
+   "slug": "a16z:finpeak-dba-airmart-frevana",
+   "name": "Finpeak (dba Airmart, Frevana)",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -22333,16 +22021,6 @@
   {
    "slug": "a16z:firefly",
    "name": "Firefly",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:first-day-entertainment",
-   "name": "First Day Entertainment",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -22441,16 +22119,6 @@
    "website": null
   },
   {
-   "slug": "a16z:fundamental-research-labs-fka-altera-al",
-   "name": "Fundamental Research Labs (fka Altera.AL)",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:fundersclub",
    "name": "FundersClub",
    "tier": "a16z",
@@ -22471,16 +22139,6 @@
    "website": null
   },
   {
-   "slug": "a16z:future-nostalgia-studios",
-   "name": "Future Nostalgia Studios",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:futurestream-tv",
    "name": "Futurestream.tv",
    "tier": "a16z",
@@ -22493,46 +22151,6 @@
   {
    "slug": "a16z:galxyz",
    "name": "Galxyz",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:gamebeast",
-   "name": "Gamebeast",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:genki-robotics",
-   "name": "Genki Robotics",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:genova-labs",
-   "name": "Genova Labs",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:genre-ai",
-   "name": "Genre.ai",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -22643,16 +22261,6 @@
   {
    "slug": "a16z:gotenna",
    "name": "GoTenna",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:gridsnap",
-   "name": "Gridsnap",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -22811,16 +22419,6 @@
    "website": null
   },
   {
-   "slug": "a16z:heat",
-   "name": "HEAT",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:helix",
    "name": "Helix",
    "tier": "a16z",
@@ -22843,16 +22441,6 @@
   {
    "slug": "a16z:hero-journey-club",
    "name": "Hero Journey Club",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:highfive",
-   "name": "Highfive",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -22913,16 +22501,6 @@
   {
    "slug": "a16z:hum-industries",
    "name": "HUM Industries",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:human-computer",
-   "name": "Human Computer",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -23071,16 +22649,6 @@
    "website": null
   },
   {
-   "slug": "a16z:jawbone",
-   "name": "Jawbone",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:jerpix",
    "name": "Jerpix",
    "tier": "a16z",
@@ -23141,16 +22709,6 @@
    "website": null
   },
   {
-   "slug": "a16z:karyo-studios",
-   "name": "Karyo Studios",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:keep",
    "name": "Keep",
    "tier": "a16z",
@@ -23193,26 +22751,6 @@
   {
    "slug": "a16z:kitchit",
    "name": "Kitchit",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:konona-games",
-   "name": "Konona Games",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:koru",
-   "name": "Koru",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -23311,16 +22849,6 @@
    "website": null
   },
   {
-   "slug": "a16z:legion-studios",
-   "name": "Legion Studios",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:lend",
    "name": "Lend",
    "tier": "a16z",
@@ -23341,28 +22869,8 @@
    "website": null
   },
   {
-   "slug": "a16z:level-headed-games",
-   "name": "Level Headed Games",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:lever",
    "name": "Lever",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:lil-snack",
-   "name": "Lil Snack",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -23383,16 +22891,6 @@
   {
    "slug": "a16z:listia",
    "name": "Listia",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:little-borrowed-dress",
-   "name": "Little Borrowed Dress",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -23443,26 +22941,6 @@
   {
    "slug": "a16z:lockitron",
    "name": "Lockitron",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:locombi",
-   "name": "Locombi",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:loftia",
-   "name": "Loftia",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -23541,16 +23019,6 @@
    "website": null
   },
   {
-   "slug": "a16z:magic-circle-studio",
-   "name": "Magic Circle Studio",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:magic-soup-games",
    "name": "Magic Soup Games",
    "tier": "a16z",
@@ -23581,16 +23049,6 @@
    "website": null
   },
   {
-   "slug": "a16z:manifest-app",
-   "name": "Manifest App",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:marft",
    "name": "Marft",
    "tier": "a16z",
@@ -23603,16 +23061,6 @@
   {
    "slug": "a16z:marley-medical",
    "name": "Marley Medical",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:matchday",
-   "name": "Matchday",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -23821,28 +23269,8 @@
    "website": null
   },
   {
-   "slug": "a16z:model-ai",
-   "name": "Model AI",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:mogul-millennial",
    "name": "Mogul Millennial",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:morado-beauty",
-   "name": "Morado Beauty",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -23931,26 +23359,6 @@
    "website": null
   },
   {
-   "slug": "a16z:neon-commerce",
-   "name": "Neon Commerce",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:neon-wild",
-   "name": "Neon Wild",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:new-preact",
    "name": "New Preact",
    "tier": "a16z",
@@ -23991,16 +23399,6 @@
    "website": null
   },
   {
-   "slug": "a16z:nexus-intelligence",
-   "name": "Nexus Intelligence",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:ng-cashnitra",
    "name": "NG.CashNitra",
    "tier": "a16z",
@@ -24033,16 +23431,6 @@
   {
    "slug": "a16z:nouvou",
    "name": "Nouvou",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:nunuai",
-   "name": "NunuAI",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -24101,38 +23489,8 @@
    "website": null
   },
   {
-   "slug": "a16z:onodrim",
-   "name": "Onodrim",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:open-souls",
-   "name": "Open Souls",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:openbay",
    "name": "Openbay",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:optimizerai",
-   "name": "OptimizerAI",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -24161,28 +23519,8 @@
    "website": null
   },
   {
-   "slug": "a16z:outcome",
-   "name": "Outcome",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:overshoot-ai",
    "name": "overshoot.ai",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:oz-security",
-   "name": "Oz Security",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -24411,28 +23749,18 @@
    "website": null
   },
   {
-   "slug": "a16z:plivo",
-   "name": "Plivo",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:plutus-labs",
-   "name": "Plutus Labs",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:polywork",
    "name": "Polywork",
+   "tier": "a16z",
+   "on_network": false,
+   "location": null,
+   "blurb": null,
+   "url": null,
+   "website": null
+  },
+  {
+   "slug": "a16z:prana-therapies",
+   "name": "Prana Therapies",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -24581,26 +23909,6 @@
    "website": null
   },
   {
-   "slug": "a16z:pullfrog",
-   "name": "Pullfrog",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:quago-technologies-ltd",
-   "name": "Quago Technologies LTD",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:quantifind",
    "name": "Quantifind",
    "tier": "a16z",
@@ -24673,16 +23981,6 @@
   {
    "slug": "a16z:rascal-games",
    "name": "Rascal Games",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:ray-browser",
-   "name": "Ray Browser",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -24833,26 +24131,6 @@
   {
    "slug": "a16z:rooms-xyz",
    "name": "Rooms.xyz",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:rork",
-   "name": "Rork",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:rosebud-ai",
-   "name": "Rosebud AI",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -25041,16 +24319,6 @@
    "website": null
   },
   {
-   "slug": "a16z:signull-labs",
-   "name": "Signull Labs",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:silo",
    "name": "Silo",
    "tier": "a16z",
@@ -25103,16 +24371,6 @@
   {
    "slug": "a16z:sknmuse",
    "name": "SKNMUSE",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:skypunk",
-   "name": "Skypunk",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -25201,16 +24459,6 @@
    "website": null
   },
   {
-   "slug": "a16z:softmax",
-   "name": "Softmax",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:soha-systems",
    "name": "Soha Systems",
    "tier": "a16z",
@@ -25251,16 +24499,6 @@
    "website": null
   },
   {
-   "slug": "a16z:soundmap-gg",
-   "name": "Soundmap.gg",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:sourcery-technologies",
    "name": "Sourcery Technologies",
    "tier": "a16z",
@@ -25273,16 +24511,6 @@
   {
    "slug": "a16z:spacex",
    "name": "SpaceX",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:spark-space-ai",
-   "name": "Spark Space AI",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -25471,16 +24699,6 @@
    "website": null
   },
   {
-   "slug": "a16z:supergaming",
-   "name": "SuperGaming",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:sush",
    "name": "SUSH",
    "tier": "a16z",
@@ -25541,16 +24759,6 @@
    "website": null
   },
   {
-   "slug": "a16z:talofa-games",
-   "name": "Talofa Games",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:tandem",
    "name": "Tandem",
    "tier": "a16z",
@@ -25593,26 +24801,6 @@
   {
    "slug": "a16z:the-atavist",
    "name": "The Atavist",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:the-explanation-company",
-   "name": "The Explanation Company",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:the-possible-company",
-   "name": "The Possible Company",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -25693,16 +24881,6 @@
   {
    "slug": "a16z:tindie",
    "name": "Tindie",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:tiny-comet",
-   "name": "Tiny Comet",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -25811,16 +24989,6 @@
    "website": null
   },
   {
-   "slug": "a16z:tractive",
-   "name": "Tractive",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:tradepost",
    "name": "Tradepost",
    "tier": "a16z",
@@ -25831,48 +24999,8 @@
    "website": null
   },
   {
-   "slug": "a16z:trass-games",
-   "name": "Trass Games",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:trimz-trimz-ai",
-   "name": "Trimz (trimz.ai)",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:trophi-ai",
-   "name": "trophi.ai",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:true-link-financial",
    "name": "True Link Financial",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:trullo",
-   "name": "Trullo",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -25913,6 +25041,16 @@
   {
    "slug": "a16z:tugboat-yards",
    "name": "Tugboat Yards",
+   "tier": "a16z",
+   "on_network": false,
+   "location": null,
+   "blurb": null,
+   "url": null,
+   "website": null
+  },
+  {
+   "slug": "a16z:tunesimo",
+   "name": "Tunesimo",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -26081,16 +25219,6 @@
    "website": null
   },
   {
-   "slug": "a16z:videogame-ai",
-   "name": "videogame.ai",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:vidyard",
    "name": "Vidyard",
    "tier": "a16z",
@@ -26123,16 +25251,6 @@
   {
    "slug": "a16z:visan",
    "name": "Visan",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:voidpet",
-   "name": "Voidpet",
    "tier": "a16z",
    "on_network": false,
    "location": null,
@@ -26373,16 +25491,6 @@
   {
    "slug": "a16z:zentail",
    "name": "Zentail",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:zibra-ai",
-   "name": "Zibra AI",
    "tier": "a16z",
    "on_network": false,
    "location": null,

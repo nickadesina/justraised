@@ -1,6 +1,6 @@
 {
  "portfolio": {
-  "fetched_at": "2026-12-17T16:19:04Z",
+  "fetched_at": "2026-12-18T16:05:14Z",
   "companies": [
    {
     "slug": "a16z:manifest",
@@ -151,36 +151,6 @@
      "Infra"
     ],
     "first_funded": "2026-11-23 00:00:00"
-   },
-   {
-    "slug": "a16z:boltz",
-    "name": "Boltz",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": "Software and infrastructure to make frontier biomolecular AI accessible to more scientists",
-    "url": "https://a16z.com/companies/boltz/",
-    "website": "https://boltz.com",
-    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2025/10/logo_001Up00000BFOuwIAH-20251013181922.svg",
-    "focus_areas": [
-     "Bio + Health"
-    ],
-    "first_funded": "2026-11-18 00:00:00"
-   },
-   {
-    "slug": "a16z:linq",
-    "name": "Linq",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": "Linq provides messaging and voice APIs that let developers connect AI agents with users across Apple Messages for Business, WhatsApp, RCS, SMS, and phone calls.",
-    "url": "https://a16z.com/companies/linq/",
-    "website": "https://linqapp.com/",
-    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/09/logo_0011E00001opl4vQAA-20260925214105.svg",
-    "focus_areas": [
-     "Enterprise"
-    ],
-    "first_funded": "2026-11-18 00:00:00"
    },
    {
     "slug": "a16z:hopin",
@@ -1330,6 +1300,21 @@
      "Bio + Health"
     ],
     "first_funded": "2020-12-18 00:00:00"
+   },
+   {
+    "slug": "a16z:boltz",
+    "name": "Boltz",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Software and infrastructure to make frontier biomolecular AI accessible to more scientists",
+    "url": "https://a16z.com/companies/boltz/",
+    "website": "https://boltz.com",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2025/10/logo_001Up00000BFOuwIAH-20251013181922.svg",
+    "focus_areas": [
+     "Bio + Health"
+    ],
+    "first_funded": "2026-11-18 00:00:00"
    },
    {
     "slug": "a16z:bonfire-studios",
@@ -5337,6 +5322,21 @@
      "Infra"
     ],
     "first_funded": "2019-04-09 00:00:00"
+   },
+   {
+    "slug": "a16z:linq",
+    "name": "Linq",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Linq provides messaging and voice APIs that let developers connect AI agents with users across Apple Messages for Business, WhatsApp, RCS, SMS, and phone calls.",
+    "url": "https://a16z.com/companies/linq/",
+    "website": "https://linqapp.com/",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/09/logo_0011E00001opl4vQAA-20260925214105.svg",
+    "focus_areas": [
+     "Enterprise"
+    ],
+    "first_funded": "2026-11-18 00:00:00"
    },
    {
     "slug": "a16z:asklio",
@@ -10924,7 +10924,7 @@
   ]
  },
  "speedrun": {
-  "fetched_at": "2026-12-17T16:19:04Z",
+  "fetched_at": "2026-12-18T16:05:14Z",
   "companies": [
    {
     "slug": "speedrun:abliteration",
@@ -11877,7 +11877,7 @@
   ]
  },
  "investments": {
-  "fetched_at": "2026-12-17T16:19:04Z",
+  "fetched_at": "2026-12-18T16:05:14Z",
   "companies": [
    {
     "slug": "a16z:0x",
@@ -12080,16 +12080,6 @@
     "website": null
    },
    {
-    "slug": "a16z:admin",
-    "name": "Admin",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:aerodome",
     "name": "Aerodome",
     "tier": "a16z",
@@ -12112,16 +12102,6 @@
    {
     "slug": "a16z:affirm",
     "name": "Affirm",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:aghanim",
-    "name": "Aghanim",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -12180,28 +12160,8 @@
     "website": null
    },
    {
-    "slug": "a16z:airbuds",
-    "name": "Airbuds",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:airgarage",
     "name": "AirGarage",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:airmart",
-    "name": "Airmart",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -12370,16 +12330,6 @@
     "website": null
    },
    {
-    "slug": "a16z:almostapps",
-    "name": "AlmostApps",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:aloft",
     "name": "Aloft",
     "tier": "a16z",
@@ -12490,16 +12440,6 @@
     "website": null
    },
    {
-    "slug": "a16z:ambiguous-ai",
-    "name": "Ambiguous AI",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:amca",
     "name": "Amca",
     "tier": "a16z",
@@ -12570,16 +12510,6 @@
     "website": null
    },
    {
-    "slug": "a16z:anchr",
-    "name": "Anchr",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:anduril",
     "name": "Anduril",
     "tier": "a16z",
@@ -12612,16 +12542,6 @@
    {
     "slug": "a16z:anki",
     "name": "Anki",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:antihero-studios",
-    "name": "Antihero Studios",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -12850,6 +12770,16 @@
     "website": null
    },
    {
+    "slug": "a16z:armadin",
+    "name": "Armadin",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": null,
+    "url": null,
+    "website": null
+   },
+   {
     "slug": "a16z:arpeggi-labs",
     "name": "Arpeggi Labs",
     "tier": "a16z",
@@ -12872,16 +12802,6 @@
    {
     "slug": "a16z:arweave",
     "name": "Arweave",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:arxlight",
-    "name": "Arxlight",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -13060,16 +12980,6 @@
     "website": null
    },
    {
-    "slug": "a16z:axon",
-    "name": "Axon",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:axoni",
     "name": "Axoni",
     "tier": "a16z",
@@ -13140,16 +13050,6 @@
     "website": null
    },
    {
-    "slug": "a16z:balsa",
-    "name": "Balsa",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:barefoot-networks",
     "name": "Barefoot Networks",
     "tier": "a16z",
@@ -13182,16 +13082,6 @@
    {
     "slug": "a16z:basebuild",
     "name": "Basebuild",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:bash-gg",
-    "name": "bash.gg",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -13270,8 +13160,28 @@
     "website": null
    },
    {
+    "slug": "a16z:begun",
+    "name": "Begun",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": null,
+    "url": null,
+    "website": null
+   },
+   {
     "slug": "a16z:believer",
     "name": "Believer",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": null,
+    "url": null,
+    "website": null
+   },
+   {
+    "slug": "a16z:belisar",
+    "name": "Belisar",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -13480,16 +13390,6 @@
     "website": null
    },
    {
-    "slug": "a16z:blank",
-    "name": "Blank",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:blend-labs",
     "name": "Blend Labs",
     "tier": "a16z",
@@ -13552,16 +13452,6 @@
    {
     "slug": "a16z:bluebox",
     "name": "Bluebox",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:bluestacks",
-    "name": "Bluestacks",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -13662,16 +13552,6 @@
    {
     "slug": "a16z:bracket-computing",
     "name": "Bracket Computing",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:braid-social",
-    "name": "Braid Social",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -13862,16 +13742,6 @@
    {
     "slug": "a16z:caffeine",
     "name": "Caffeine",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:calder",
-    "name": "Calder",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -14190,16 +14060,6 @@
     "website": null
    },
    {
-    "slug": "a16z:chaima",
-    "name": "Chaima",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:channel42",
     "name": "Channel42",
     "tier": "a16z",
@@ -14380,16 +14240,6 @@
     "website": null
    },
    {
-    "slug": "a16z:clementine",
-    "name": "Clementine",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:clerk",
     "name": "Clerk",
     "tier": "a16z",
@@ -14450,16 +14300,6 @@
     "website": null
    },
    {
-    "slug": "a16z:closing-theory-studios",
-    "name": "Closing Theory Studios",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:clover-networks",
     "name": "Clover Networks",
     "tier": "a16z",
@@ -14472,16 +14312,6 @@
    {
     "slug": "a16z:clubhouse",
     "name": "Clubhouse",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:clubs-poker",
-    "name": "Clubs Poker",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -14630,26 +14460,6 @@
     "website": null
    },
    {
-    "slug": "a16z:common-sense-machines",
-    "name": "Common Sense Machines",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:communion",
-    "name": "Communion",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:compound",
     "name": "Compound",
     "tier": "a16z",
@@ -14750,16 +14560,6 @@
     "website": null
    },
    {
-    "slug": "a16z:coverstar",
-    "name": "Coverstar",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:cowboy-space-corporation",
     "name": "Cowboy Space Corporation",
     "tier": "a16z",
@@ -14842,16 +14642,6 @@
    {
     "slug": "a16z:crowdery",
     "name": "Crowdery",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:crowdmed",
-    "name": "CrowdMed",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -15022,16 +14812,6 @@
    {
     "slug": "a16z:dapper-labs",
     "name": "Dapper Labs",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:dare-drop",
-    "name": "Dare Drop",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -15280,16 +15060,6 @@
     "website": null
    },
    {
-    "slug": "a16z:dial",
-    "name": "Dial",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:dialpad",
     "name": "Dialpad",
     "tier": "a16z",
@@ -15520,8 +15290,8 @@
     "website": null
    },
    {
-    "slug": "a16z:dream-technologies",
-    "name": "Dream Technologies",
+    "slug": "a16z:doxxnet",
+    "name": "doxxnet",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -15530,8 +15300,8 @@
     "website": null
    },
    {
-    "slug": "a16z:dream-voyage-inc",
-    "name": "Dream Voyage Inc.",
+    "slug": "a16z:dream",
+    "name": "Dream",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -15542,16 +15312,6 @@
    {
     "slug": "a16z:dreamforge",
     "name": "Dreamforge",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:drill-creative",
-    "name": "Drill Creative",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -15720,16 +15480,6 @@
     "website": null
    },
    {
-    "slug": "a16z:edgar",
-    "name": "Edgar",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:eigenlayer",
     "name": "EigenLayer",
     "tier": "a16z",
@@ -15832,26 +15582,6 @@
    {
     "slug": "a16z:elodie",
     "name": "Elodie",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:elsewhere",
-    "name": "Elsewhere",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:enam-inc",
-    "name": "Enam, Inc.",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -16040,16 +15770,6 @@
     "website": null
    },
    {
-    "slug": "a16z:ethos",
-    "name": "Ethos",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:etleap",
     "name": "Etleap",
     "tier": "a16z",
@@ -16150,16 +15870,6 @@
     "website": null
    },
    {
-    "slug": "a16z:ezra-ai-labs",
-    "name": "Ezra AI Labs",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:fab-com",
     "name": "Fab.com",
     "tier": "a16z",
@@ -16250,8 +15960,8 @@
     "website": null
    },
    {
-    "slug": "a16z:fearn-ai",
-    "name": "Fearn AI",
+    "slug": "a16z:fed10",
+    "name": "Fed10",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -16350,6 +16060,16 @@
     "website": null
    },
    {
+    "slug": "a16z:finpeak-dba-airmart-frevana",
+    "name": "Finpeak (dba Airmart, Frevana)",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": null,
+    "url": null,
+    "website": null
+   },
+   {
     "slug": "a16z:firefly",
     "name": "Firefly",
     "tier": "a16z",
@@ -16362,16 +16082,6 @@
    {
     "slug": "a16z:firefly-health",
     "name": "Firefly Health",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:first-day-entertainment",
-    "name": "First Day Entertainment",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -16492,16 +16202,6 @@
    {
     "slug": "a16z:floobits",
     "name": "Floobits",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:flora",
-    "name": "flora",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -16660,6 +16360,16 @@
     "website": null
    },
    {
+    "slug": "a16z:foundry-management",
+    "name": "Foundry Management",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": null,
+    "url": null,
+    "website": null
+   },
+   {
     "slug": "a16z:foursquare",
     "name": "Foursquare",
     "tier": "a16z",
@@ -16740,16 +16450,6 @@
     "website": null
    },
    {
-    "slug": "a16z:fundamental-research-labs-fka-altera-al",
-    "name": "Fundamental Research Labs (fka Altera.AL)",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:fundersclub",
     "name": "FundersClub",
     "tier": "a16z",
@@ -16782,16 +16482,6 @@
    {
     "slug": "a16z:fusion-i-o",
     "name": "Fusion I/O",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:future-nostalgia-studios",
-    "name": "Future Nostalgia Studios",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -16850,16 +16540,6 @@
     "website": null
    },
    {
-    "slug": "a16z:gamebeast",
-    "name": "Gamebeast",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:gamerxsociety",
     "name": "GamerXSociety",
     "tier": "a16z",
@@ -16900,6 +16580,16 @@
     "website": null
    },
    {
+    "slug": "a16z:general-medicine",
+    "name": "General Medicine",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": null,
+    "url": null,
+    "website": null
+   },
+   {
     "slug": "a16z:general-translation",
     "name": "General Translation",
     "tier": "a16z",
@@ -16932,36 +16622,6 @@
    {
     "slug": "a16z:genius",
     "name": "Genius",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:genki-robotics",
-    "name": "Genki Robotics",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:genova-labs",
-    "name": "Genova Labs",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:genre-ai",
-    "name": "Genre.ai",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -17270,16 +16930,6 @@
     "website": null
    },
    {
-    "slug": "a16z:gridsnap",
-    "name": "Gridsnap",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:grounded-plants",
     "name": "Grounded Plants",
     "tier": "a16z",
@@ -17510,16 +17160,6 @@
     "website": null
    },
    {
-    "slug": "a16z:heat",
-    "name": "HEAT",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:hebbia",
     "name": "Hebbia",
     "tier": "a16z",
@@ -17602,16 +17242,6 @@
    {
     "slug": "a16z:hex",
     "name": "Hex",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:highfive",
-    "name": "Highfive",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -17732,16 +17362,6 @@
    {
     "slug": "a16z:hum-industries",
     "name": "HUM Industries",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:human-computer",
-    "name": "Human Computer",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -18190,16 +17810,6 @@
     "website": null
    },
    {
-    "slug": "a16z:jawbone",
-    "name": "Jawbone",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:jeeves",
     "name": "Jeeves",
     "tier": "a16z",
@@ -18320,16 +17930,6 @@
     "website": null
    },
    {
-    "slug": "a16z:kadabra",
-    "name": "Kadabra",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:kaedim",
     "name": "Kaedim",
     "tier": "a16z",
@@ -18382,16 +17982,6 @@
    {
     "slug": "a16z:kamcord",
     "name": "Kamcord",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:karyo-studios",
-    "name": "Karyo Studios",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -18610,26 +18200,6 @@
     "website": null
    },
    {
-    "slug": "a16z:konona-games",
-    "name": "Konona Games",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:koru",
-    "name": "Koru",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:kosen-labs",
     "name": "Kosen Labs",
     "tier": "a16z",
@@ -18820,16 +18390,6 @@
     "website": null
    },
    {
-    "slug": "a16z:legion-studios",
-    "name": "Legion Studios",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:lend",
     "name": "Lend",
     "tier": "a16z",
@@ -18852,16 +18412,6 @@
    {
     "slug": "a16z:leona-health",
     "name": "Leona Health",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:level-headed-games",
-    "name": "Level Headed Games",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -18940,16 +18490,6 @@
     "website": null
    },
    {
-    "slug": "a16z:lil-snack",
-    "name": "Lil Snack",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:lime",
     "name": "Lime",
     "tier": "a16z",
@@ -18962,6 +18502,16 @@
    {
     "slug": "a16z:limitless",
     "name": "Limitless",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": null,
+    "url": null,
+    "website": null
+   },
+   {
+    "slug": "a16z:linq",
+    "name": "Linq",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -18992,16 +18542,6 @@
    {
     "slug": "a16z:listia",
     "name": "Listia",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:little-borrowed-dress",
-    "name": "Little Borrowed Dress",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -19080,28 +18620,8 @@
     "website": null
    },
    {
-    "slug": "a16z:locombi",
-    "name": "Locombi",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:loft",
     "name": "Loft",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:loftia",
-    "name": "Loftia",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -19320,16 +18840,6 @@
     "website": null
    },
    {
-    "slug": "a16z:magic-circle-studio",
-    "name": "Magic Circle Studio",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:magic-leap",
     "name": "Magic Leap",
     "tier": "a16z",
@@ -19400,16 +18910,6 @@
     "website": null
    },
    {
-    "slug": "a16z:manifest-app",
-    "name": "Manifest App",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:manifold",
     "name": "Manifold",
     "tier": "a16z",
@@ -19462,16 +18962,6 @@
    {
     "slug": "a16z:massive-health-inc",
     "name": "Massive Health, Inc.",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:matchday",
-    "name": "Matchday",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -19990,16 +19480,6 @@
     "website": null
    },
    {
-    "slug": "a16z:model-ai",
-    "name": "Model AI",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:modernfi",
     "name": "ModernFi",
     "tier": "a16z",
@@ -20032,16 +19512,6 @@
    {
     "slug": "a16z:moov",
     "name": "Moov",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:morado-beauty",
-    "name": "Morado Beauty",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -20310,26 +19780,6 @@
     "website": null
    },
    {
-    "slug": "a16z:neon-commerce",
-    "name": "Neon Commerce",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:neon-wild",
-    "name": "Neon Wild",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:netlify",
     "name": "Netlify",
     "tier": "a16z",
@@ -20412,26 +19862,6 @@
    {
     "slug": "a16z:nexthop",
     "name": "Nexthop",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:nexus-intelligence",
-    "name": "Nexus Intelligence",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:nexxa-ai",
-    "name": "Nexxa.ai",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -20542,16 +19972,6 @@
    {
     "slug": "a16z:nova-labs",
     "name": "Nova Labs",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:nunuai",
-    "name": "NunuAI",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -20740,16 +20160,6 @@
     "website": null
    },
    {
-    "slug": "a16z:onodrim",
-    "name": "Onodrim",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:onshape",
     "name": "Onshape",
     "tier": "a16z",
@@ -20760,8 +20170,8 @@
     "website": null
    },
    {
-    "slug": "a16z:open-souls",
-    "name": "Open Souls",
+    "slug": "a16z:oorja-bio",
+    "name": "Oorja Bio",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -20782,16 +20192,6 @@
    {
     "slug": "a16z:openbay",
     "name": "Openbay",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:openbazaar",
-    "name": "OpenBazaar",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -20880,16 +20280,6 @@
     "website": null
    },
    {
-    "slug": "a16z:optimizerai",
-    "name": "OptimizerAI",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:optimyze",
     "name": "Optimyze",
     "tier": "a16z",
@@ -20970,16 +20360,6 @@
     "website": null
    },
    {
-    "slug": "a16z:outcome",
-    "name": "Outcome",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:outing",
     "name": "Outing",
     "tier": "a16z",
@@ -21012,16 +20392,6 @@
    {
     "slug": "a16z:overwolf",
     "name": "Overwolf",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:oz-security",
-    "name": "Oz Security",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -21570,28 +20940,8 @@
     "website": null
    },
    {
-    "slug": "a16z:plivo",
-    "name": "Plivo",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:plix",
     "name": "Plix",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:plutus-labs",
-    "name": "Plutus Labs",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -21680,8 +21030,18 @@
     "website": null
    },
    {
-    "slug": "a16z:preference-model-labs",
-    "name": "Preference Model Labs",
+    "slug": "a16z:prana-therapies",
+    "name": "Prana Therapies",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": null,
+    "url": null,
+    "website": null
+   },
+   {
+    "slug": "a16z:preference-model",
+    "name": "Preference Model",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -21940,16 +21300,6 @@
     "website": null
    },
    {
-    "slug": "a16z:pryzm",
-    "name": "Pryzm",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:puddle",
     "name": "Puddle",
     "tier": "a16z",
@@ -21962,16 +21312,6 @@
    {
     "slug": "a16z:pug-ai",
     "name": "Pug.AI",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:pullfrog",
-    "name": "Pullfrog",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -22012,16 +21352,6 @@
    {
     "slug": "a16z:q-bio-inc",
     "name": "Q Bio, Inc.",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:quago-technologies-ltd",
-    "name": "Quago Technologies LTD",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -22212,16 +21542,6 @@
    {
     "slug": "a16z:raspberry-ai",
     "name": "Raspberry AI",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:ray-browser",
-    "name": "Ray Browser",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -22700,26 +22020,6 @@
     "website": null
    },
    {
-    "slug": "a16z:rork",
-    "name": "Rork",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:rosebud-ai",
-    "name": "Rosebud AI",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:royal",
     "name": "Royal",
     "tier": "a16z",
@@ -22792,16 +22092,6 @@
    {
     "slug": "a16z:runta",
     "name": "Runta",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:runware",
-    "name": "Runware",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -23290,16 +22580,6 @@
     "website": null
    },
    {
-    "slug": "a16z:signull-labs",
-    "name": "Signull Labs",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:sigopt",
     "name": "SigOpt",
     "tier": "a16z",
@@ -23442,16 +22722,6 @@
    {
     "slug": "a16z:skype",
     "name": "Skype",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:skypunk",
-    "name": "Skypunk",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -23640,16 +22910,6 @@
     "website": null
    },
    {
-    "slug": "a16z:softmax",
-    "name": "Softmax",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:soha-systems",
     "name": "Soha Systems",
     "tier": "a16z",
@@ -23720,16 +22980,6 @@
     "website": null
    },
    {
-    "slug": "a16z:soundmap-gg",
-    "name": "Soundmap.gg",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:sourcegraph",
     "name": "Sourcegraph",
     "tier": "a16z",
@@ -23790,8 +23040,8 @@
     "website": null
    },
    {
-    "slug": "a16z:spark-space-ai",
-    "name": "Spark Space AI",
+    "slug": "a16z:special",
+    "name": "Special",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -23800,8 +23050,8 @@
     "website": null
    },
    {
-    "slug": "a16z:special",
-    "name": "Special",
+    "slug": "a16z:specter",
+    "name": "Specter",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -24180,16 +23430,6 @@
     "website": null
    },
    {
-    "slug": "a16z:supergaming",
-    "name": "SuperGaming",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:superhuman",
     "name": "Superhuman",
     "tier": "a16z",
@@ -24242,16 +23482,6 @@
    {
     "slug": "a16z:swaybrand-inc",
     "name": "SwayBrand, Inc.",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:sweatpals",
-    "name": "SweatPals",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -24422,16 +23652,6 @@
    {
     "slug": "a16z:tally",
     "name": "Tally",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:talofa-games",
-    "name": "Talofa Games",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -24660,6 +23880,16 @@
     "website": null
    },
    {
+    "slug": "a16z:the-boring-company",
+    "name": "The Boring Company",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": null,
+    "url": null,
+    "website": null
+   },
+   {
     "slug": "a16z:the-coterie",
     "name": "The Coterie",
     "tier": "a16z",
@@ -24670,28 +23900,8 @@
     "website": null
    },
    {
-    "slug": "a16z:the-explanation-company",
-    "name": "The Explanation Company",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:the-horowitz-andreessen-academy-haa",
     "name": "The Horowitz Andreessen Academy (HAA)",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:the-possible-company",
-    "name": "The Possible Company",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -24852,16 +24062,6 @@
    {
     "slug": "a16z:tindie",
     "name": "Tindie",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:tiny-comet",
-    "name": "Tiny Comet",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -25100,16 +24300,6 @@
     "website": null
    },
    {
-    "slug": "a16z:tractive",
-    "name": "Tractive",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:tradeblock",
     "name": "Tradeblock",
     "tier": "a16z",
@@ -25130,38 +24320,8 @@
     "website": null
    },
    {
-    "slug": "a16z:trass-games",
-    "name": "Trass Games",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:treeline",
     "name": "Treeline",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:trimz-trimz-ai",
-    "name": "Trimz (trimz.ai)",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:trophi-ai",
-    "name": "trophi.ai",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -25220,16 +24380,6 @@
     "website": null
    },
    {
-    "slug": "a16z:trullo",
-    "name": "Trullo",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:trunk",
     "name": "Trunk",
     "tier": "a16z",
@@ -25272,6 +24422,16 @@
    {
     "slug": "a16z:tugboat-yards",
     "name": "Tugboat Yards",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": null,
+    "url": null,
+    "website": null
+   },
+   {
+    "slug": "a16z:tunesimo",
+    "name": "Tunesimo",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -25342,6 +24502,16 @@
    {
     "slug": "a16z:txn-solutions",
     "name": "TXN Solutions",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": null,
+    "url": null,
+    "website": null
+   },
+   {
+    "slug": "a16z:typesafe-ai",
+    "name": "TypeSafe AI",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -25480,8 +24650,8 @@
     "website": null
    },
    {
-    "slug": "a16z:unlimited-industries",
-    "name": "Unlimited Industries",
+    "slug": "a16z:unlimited",
+    "name": "UNLIMITED",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -25602,6 +24772,16 @@
    {
     "slug": "a16z:valar-labs",
     "name": "Valar Labs",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": null,
+    "url": null,
+    "website": null
+   },
+   {
+    "slug": "a16z:valkryn",
+    "name": "Valkryn",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -25740,16 +24920,6 @@
     "website": null
    },
    {
-    "slug": "a16z:videogame-ai",
-    "name": "videogame.ai",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
     "slug": "a16z:vidyard",
     "name": "Vidyard",
     "tier": "a16z",
@@ -25822,16 +24992,6 @@
    {
     "slug": "a16z:vitally",
     "name": "Vitally",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:voidpet",
-    "name": "Voidpet",
     "tier": "a16z",
     "on_network": false,
     "location": null,
@@ -26402,16 +25562,6 @@
    {
     "slug": "a16z:zeromark",
     "name": "ZeroMark",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": null,
-    "url": null,
-    "website": null
-   },
-   {
-    "slug": "a16z:zibra-ai",
-    "name": "Zibra AI",
     "tier": "a16z",
     "on_network": false,
     "location": null,
