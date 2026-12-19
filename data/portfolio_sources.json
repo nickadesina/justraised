@@ -1,6 +1,6 @@
 {
  "portfolio": {
-  "fetched_at": "2026-12-18T16:05:14Z",
+  "fetched_at": "2026-12-19T15:23:40Z",
   "companies": [
    {
     "slug": "a16z:manifest",
@@ -731,6 +731,21 @@
      "Seed"
     ],
     "first_funded": "2021-02-12 00:00:00"
+   },
+   {
+    "slug": "a16z:arc-dt",
+    "name": "Arc DT",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Arc helps restaurants automate drive-thru ordering with voice AI and track order accuracy, service times, and average order value across locations.",
+    "url": "https://a16z.com/companies/arc-dt/",
+    "website": "https://arcdt.com/",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/05/logo_001Up00000CSVmjIAH-20260522174228.svg",
+    "focus_areas": [
+     "Enterprise"
+    ],
+    "first_funded": "2026-05-26 00:00:00"
    },
    {
     "slug": "a16z:arcjet",
@@ -2054,6 +2069,21 @@
      "Infra"
     ],
     "first_funded": "2021-12-22 00:00:00"
+   },
+   {
+    "slug": "a16z:convey",
+    "name": "Convey",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Convey builds AI agents that learn from employees’ workflows to automate tasks such as drafting sales proposals, launching ad campaigns, and reconciling invoices.",
+    "url": "https://a16z.com/companies/convey/",
+    "website": "https://convey.dev",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/06/logo_001Uh00000uLho5IAC-20260615143926.svg",
+    "focus_areas": [
+     "Enterprise"
+    ],
+    "first_funded": "2026-06-17 00:00:00"
    },
    {
     "slug": "a16z:conway",
@@ -10924,7 +10954,7 @@
   ]
  },
  "speedrun": {
-  "fetched_at": "2026-12-18T16:05:14Z",
+  "fetched_at": "2026-12-19T15:23:40Z",
   "companies": [
    {
     "slug": "speedrun:abliteration",
@@ -11877,7 +11907,7 @@
   ]
  },
  "investments": {
-  "fetched_at": "2026-12-18T16:05:14Z",
+  "fetched_at": "2026-12-19T15:23:40Z",
   "companies": [
    {
     "slug": "a16z:0x",

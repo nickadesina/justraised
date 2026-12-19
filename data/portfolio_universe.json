@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-18T16:05:14Z",
+ "fetched_at": "2026-12-19T15:23:40Z",
  "source_fetched_at": {
-  "portfolio": "2026-12-18T16:05:14Z",
-  "speedrun": "2026-12-18T16:05:14Z",
-  "investments": "2026-12-18T16:05:14Z"
+  "portfolio": "2026-12-19T15:23:40Z",
+  "speedrun": "2026-12-19T15:23:40Z",
+  "investments": "2026-12-19T15:23:40Z"
  },
- "on_network": 354,
- "off_network": 994,
+ "on_network": 355,
+ "off_network": 993,
  "companies": [
   {
    "slug": "abridge",
@@ -604,7 +604,7 @@
    "url": "https://speedrun-talent-network.com/companies/anduril-industries",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 2631,
+   "open_roles": 2643,
    "location": "Costa Mesa, California",
    "industries": [
     "American Dynamism",
@@ -651,6 +651,7 @@
     "Honolulu",
     "Hudson",
     "Huntsville",
+    "Hurlburt Field",
     "Irvine",
     "Las Vegas",
     "Lexington",
@@ -694,7 +695,7 @@
    "url": "https://speedrun-talent-network.com/companies/anyscale",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 25,
+   "open_roles": 21,
    "location": "San Francisco, California",
    "industries": [
     "AI",
@@ -737,7 +738,7 @@
    "url": "https://speedrun-talent-network.com/companies/apex-space",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 137,
+   "open_roles": 138,
    "location": "Los Angeles, CA",
    "industries": [
     "American Dynamism"
@@ -902,7 +903,7 @@
    "url": "https://speedrun-talent-network.com/companies/arc-boat-company",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 45,
+   "open_roles": 44,
    "location": "Los Angeles, California",
    "industries": [
     "Consumer"
@@ -1037,7 +1038,7 @@
    "url": "https://speedrun-talent-network.com/companies/astranis",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 148,
+   "open_roles": 142,
    "location": "San Francisco, California",
    "industries": [
     "American Dynamism",
@@ -1121,7 +1122,8 @@
     "engineering",
     "marketing",
     "operations",
-    "other"
+    "other",
+    "product"
    ],
    "cities": [
     "Brooklyn",
@@ -1410,7 +1412,7 @@
    "url": "https://speedrun-talent-network.com/companies/belisar",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 4,
+   "open_roles": 5,
    "location": "Boston, Massachusetts",
    "industries": [
     "American Dynamism"
@@ -1447,7 +1449,7 @@
    "url": "https://speedrun-talent-network.com/companies/benchling",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 57,
+   "open_roles": 58,
    "location": "San Francisco, California",
    "industries": [
     "Bio Health"
@@ -1469,6 +1471,7 @@
    "cities": [
     "Boston",
     "Chicago",
+    "Hartford",
     "London",
     "New York",
     "San Francisco",
@@ -1596,7 +1599,7 @@
    "blurb": "Healthy aging for Medicare members: senior-friendly exercise classes that build strength and balance, plus nutrition plans, telehealth, and GLP-1 prescriptions at no cost to eligible members.",
    "logo": "https://agebold.com/apple-touch-icon.png",
    "stage": "series-a",
-   "remote_policy": "remote-first",
+   "remote_policy": "hybrid-friendly",
    "functions": [
     "operations",
     "other"
@@ -1712,6 +1715,47 @@
    "website": "https://bounce.com/"
   },
   {
+   "slug": "braintrust-data",
+   "name": "Braintrust",
+   "url": "https://speedrun-talent-network.com/companies/braintrust-data",
+   "tier": "a16z",
+   "cohort": null,
+   "open_roles": 40,
+   "location": "San Francisco, California",
+   "industries": [
+    "AI"
+   ],
+   "blurb": "AI observability platform for teams shipping agents: trace production traffic, run evals, and catch regressions before they reach users.",
+   "logo": "https://www.braintrust.dev/icon180.png?v=2",
+   "stage": "growth",
+   "remote_policy": null,
+   "functions": [
+    "design",
+    "engineering",
+    "marketing",
+    "operations",
+    "sales"
+   ],
+   "cities": [
+    "Austin",
+    "Chicago",
+    "Denver",
+    "London",
+    "New York",
+    "San Francisco"
+   ],
+   "investors": [
+    "Andreessen Horowitz",
+    "Greylock Partners"
+   ],
+   "on_network": true,
+   "also": [
+    "a16z:braintrust-data",
+    "a16z:braintrust"
+   ],
+   "website": "https://www.braintrust.dev/"
+  },
+  {
    "slug": "brief",
    "name": "Brief",
    "url": "https://speedrun-talent-network.com/companies/brief",
@@ -1771,7 +1815,7 @@
    "url": "https://speedrun-talent-network.com/companies/camber",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 8,
+   "open_roles": 7,
    "location": "New York, New York",
    "industries": [
     "Consumer"
@@ -2354,7 +2398,7 @@
    "url": "https://speedrun-talent-network.com/companies/clutch",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 13,
+   "open_roles": 14,
    "location": "San Francisco, California",
    "industries": [
     "Fintech"
@@ -2389,7 +2433,7 @@
    "url": "https://speedrun-talent-network.com/companies/cognition-technologies",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 182,
+   "open_roles": 181,
    "location": "San Francisco, CA",
    "industries": [
     "AI",
@@ -2620,7 +2664,7 @@
    "blurb": "Chat with an AI medical advisor free, then add a licensed physician to the same thread for a flat fee: symptoms, refills, labs, referrals. Sold direct and as a health plan or employer benefit.",
    "logo": "https://cdn.prod.website-files.com/68dd4bd4ddd2a6818d9fdde6/68efd884732f57c17f5c20f2_fav-256.png",
    "stage": "series-a",
-   "remote_policy": "hybrid-friendly",
+   "remote_policy": "onsite-leaning",
    "functions": [
     "engineering",
     "other"
@@ -2678,7 +2722,7 @@
    "url": "https://speedrun-talent-network.com/companies/cresta",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 58,
+   "open_roles": 59,
    "location": "Sunnyvale, California",
    "industries": [
     "Enterprise"
@@ -2686,7 +2730,7 @@
    "blurb": "The AI operating system for customer experience: AI agents that handle customer conversations, real-time coaching for human contact-center agents, and insight from every interaction.",
    "logo": "https://cdn.prod.website-files.com/67fe49bf21b9f9d5b910d3c9/687226ba77f454c5d9b0e9d2_webclip.png",
    "stage": "growth",
-   "remote_policy": "hybrid-friendly",
+   "remote_policy": "remote-first",
    "functions": [
     "engineering",
     "marketing",
@@ -2761,7 +2805,7 @@
    "url": "https://speedrun-talent-network.com/companies/cx2",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 7,
+   "open_roles": 9,
    "location": "El Segundo, California",
    "industries": [
     "AI",
@@ -2774,6 +2818,7 @@
    "functions": [
     "engineering",
     "operations",
+    "other",
     "sales"
    ],
    "cities": [
@@ -2819,7 +2864,7 @@
    "url": "https://speedrun-talent-network.com/companies/decagon",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 89,
+   "open_roles": 87,
    "location": "San Francisco, California",
    "industries": [
     "AI",
@@ -2876,7 +2921,7 @@
    "blurb": "Descript builds simple and powerful collaborative tools for new media creators.",
    "logo": "https://static-cdn.descript.com/web/icons/apple-touch-icon.png",
    "stage": "growth",
-   "remote_policy": "remote-first",
+   "remote_policy": "hybrid-friendly",
    "functions": [
     "design",
     "engineering",
@@ -2983,8 +3028,7 @@
     "engineering",
     "operations",
     "other",
-    "product",
-    "research"
+    "product"
    ],
    "cities": [
     "New York",
@@ -3027,12 +3071,12 @@
    ],
    "investors": [],
    "on_network": true,
+   "aliases": [
+    "Dream"
+   ],
    "also": [
     "a16z:dream-technologies",
     "a16z:dream"
-   ],
-   "aliases": [
-    "Dream"
    ]
   },
   {
@@ -3069,7 +3113,7 @@
    "url": "https://speedrun-talent-network.com/companies/earnin",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 30,
+   "open_roles": 33,
    "location": "Palo Alto, California",
    "industries": [
     "Fintech"
@@ -3088,7 +3132,6 @@
     "sales"
    ],
    "cities": [
-    "Bangkok",
     "Bengaluru",
     "Mexico City",
     "Mountain View",
@@ -3151,7 +3194,7 @@
    "blurb": "Builds a Vision-Force-Action (VFA) foundation model for robots, built around force, aiming for a single model that generalizes across objects, tasks and environments.",
    "logo": "https://profiles.speedrun-talent-network.com/logo?d=ekarobotics.com",
    "stage": "seed",
-   "remote_policy": null,
+   "remote_policy": "onsite-leaning",
    "functions": [
     "engineering",
     "operations",
@@ -3208,7 +3251,7 @@
    "blurb": "We are now at the dawn of the synthetic biology revolution, which will spawn new applications, markets, and business models, improving human lives in countless ways.",
    "logo": "https://profiles.speedrun-talent-network.com/logo?d=elegenbio.com",
    "stage": null,
-   "remote_policy": null,
+   "remote_policy": "onsite-leaning",
    "functions": [
     "engineering",
     "research"
@@ -3230,7 +3273,7 @@
    "url": "https://speedrun-talent-network.com/companies/elevenlabs",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 92,
+   "open_roles": 87,
    "location": "New York, New York",
    "industries": [
     "Consumer"
@@ -3372,7 +3415,7 @@
    "blurb": "Robot brain for humanoids: world models pretrained on internet-scale video and text, grounded on a humanoid fleet and refined with reinforcement learning in imagination.",
    "logo": "https://embo.com/brand/favicon.png",
    "stage": "series-a",
-   "remote_policy": null,
+   "remote_policy": "onsite-leaning",
    "functions": [
     "engineering",
     "other",
@@ -3403,7 +3446,7 @@
    "blurb": "Dedicated point-to-point data links through space built with free-space laser optics. Customers lease or own multi-Tbps backhaul capacity that bypasses subsea landing stations.",
    "logo": "https://profiles.speedrun-talent-network.com/logo?d=endeavornetworks.com",
    "stage": "series-a",
-   "remote_policy": null,
+   "remote_policy": "onsite-leaning",
    "functions": [
     "engineering",
     "marketing"
@@ -3563,7 +3606,7 @@
    "url": "https://speedrun-talent-network.com/companies/eve",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 15,
+   "open_roles": 16,
    "location": "San Mateo, California",
    "industries": [
     "AI",
@@ -3600,7 +3643,7 @@
    "url": "https://speedrun-talent-network.com/companies/everlaw",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 35,
+   "open_roles": 34,
    "location": "Oakland, California",
    "industries": [
     "Enterprise"
@@ -3683,7 +3726,7 @@
    "url": "https://speedrun-talent-network.com/companies/exowatt",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 9,
+   "open_roles": 10,
    "location": "Miami, FL",
    "industries": [
     "American Dynamism"
@@ -3764,7 +3807,7 @@
    "blurb": "Interactive livestreaming app where the audience plays along: creators face off in live battles and viewers' gifts decide who wins.",
    "logo": "https://cdn.a16zspeedrun.com/platform/companies/e1e4ba49-d159-4eb1-80cc-022a43b60d62/logos/FV2048.png",
    "stage": "seed",
-   "remote_policy": null,
+   "remote_policy": "onsite-leaning",
    "functions": [
     "engineering",
     "marketing",
@@ -3803,7 +3846,7 @@
    "blurb": "We believe that every patient should be able to book appointments without friction.",
    "logo": "https://www.google.com/s2/favicons?domain=ferry.health&sz=128",
    "stage": "series-a",
-   "remote_policy": "onsite-leaning",
+   "remote_policy": "hybrid-friendly",
    "functions": [
     "engineering",
     "operations",
@@ -3827,7 +3870,7 @@
    "url": "https://speedrun-talent-network.com/companies/figma",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 156,
+   "open_roles": 152,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise"
@@ -3906,7 +3949,7 @@
    "blurb": "Applied research lab building Second, a portable, user-owned model of who you are (preferences, relationships, goals) that your AI agents can draw on.",
    "logo": "https://2.computer/apple-touch-icon.png",
    "stage": null,
-   "remote_policy": null,
+   "remote_policy": "onsite-leaning",
    "functions": [
     "engineering",
     "product",
@@ -3960,7 +4003,7 @@
    "url": "https://speedrun-talent-network.com/companies/flexport",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 230,
+   "open_roles": 226,
    "location": "San Francisco, California",
    "industries": [
     "American Dynamism",
@@ -4004,7 +4047,6 @@
     "Hanoi",
     "Ho Chi Minh City",
     "Hong Kong",
-    "Istanbul",
     "Jakarta",
     "Kuala Lumpur",
     "København",
@@ -4090,7 +4132,7 @@
    "blurb": "Makes license plate readers, video cameras, and first-responder drones, plus FlockOS and Investigations Manager software to work the footage, for police, HOAs, schools, and businesses.",
    "logo": "https://cdn.prod.website-files.com/6821cc9ecc966b7f252b372e/69de39fd8544c7e90b3a7f09_256.png",
    "stage": "growth",
-   "remote_policy": "onsite-leaning",
+   "remote_policy": "hybrid-friendly",
    "functions": [
     "engineering",
     "operations",
@@ -4098,10 +4140,10 @@
    ],
    "cities": [
     "Atlanta",
-    "Bushyhead",
     "Cleveland",
     "Denver",
     "Farmington",
+    "Knoxville",
     "San Jose",
     "Selma",
     "United States"
@@ -4226,7 +4268,7 @@
    "url": "https://speedrun-talent-network.com/companies/forward-networks",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 24,
+   "open_roles": 25,
    "location": "Santa Clara, California",
    "industries": [
     "Enterprise"
@@ -4270,7 +4312,7 @@
    "url": "https://speedrun-talent-network.com/companies/freenome",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 28,
+   "open_roles": 29,
    "location": "Brisbane, California",
    "industries": [
     "Bio Health"
@@ -4403,7 +4445,7 @@
    "blurb": "Localization stack for apps, docs and websites: open-source i18n libraries for Next.js, React and Python plus a CLI that translates strings with AI, built for engineering teams.",
    "logo": "https://generaltranslation.com/favicons/apple-touch-icon.png",
    "stage": null,
-   "remote_policy": null,
+   "remote_policy": "onsite-leaning",
    "functions": [
     "engineering",
     "sales"
@@ -4559,7 +4601,7 @@
    "url": "https://speedrun-talent-network.com/companies/glimpse",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 5,
+   "open_roles": 3,
    "location": "New York, New York",
    "industries": [
     "AI"
@@ -4570,7 +4612,6 @@
    "remote_policy": "onsite-leaning",
    "functions": [
     "engineering",
-    "operations",
     "other"
    ],
    "cities": [
@@ -4662,7 +4703,7 @@
    "url": "https://speedrun-talent-network.com/companies/hadrian",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 193,
+   "open_roles": 191,
    "location": "Los Angeles, California",
    "industries": [
     "American Dynamism",
@@ -4711,7 +4752,7 @@
    "url": "https://speedrun-talent-network.com/companies/happyrobot",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 40,
+   "open_roles": 41,
    "location": "San Francisco, California",
    "industries": [
     "AI",
@@ -4763,7 +4804,7 @@
    "url": "https://speedrun-talent-network.com/companies/harvey",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 320,
+   "open_roles": 317,
    "location": "San Francisco, California",
    "industries": [
     "AI"
@@ -4946,7 +4987,7 @@
    "blurb": "Describe an app in chat and get it built with login, database, payments and hosting included. For businesses making internal tools, sites and mobile apps.",
    "logo": "https://hercules.app/apple-touch-icon.png",
    "stage": "seed",
-   "remote_policy": "onsite-leaning",
+   "remote_policy": "hybrid-friendly",
    "functions": [
     "design",
     "engineering",
@@ -4979,7 +5020,7 @@
    "url": "https://speedrun-talent-network.com/companies/heron-power",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 58,
+   "open_roles": 56,
    "location": "Scotts Valley, California",
    "industries": [
     "Energy",
@@ -5059,7 +5100,7 @@
    "blurb": "AI-native growth infra for B2C teams: pulls fragmented data into one place anyone can query, with predictive reads on user behavior and revenue drivers, in minutes instead of months.",
    "logo": "https://cdn.prod.website-files.com/69241c9125ae02b952e6e87e/693ac809507dbe5c12983a6d_Webclip.png",
    "stage": "series-a",
-   "remote_policy": null,
+   "remote_policy": "onsite-leaning",
    "functions": [
     "engineering",
     "marketing",
@@ -5105,7 +5146,7 @@
    "blurb": "Hipcamp is the #1 app to discover and book incredible campsites.",
    "logo": "https://profiles.speedrun-talent-network.com/logo?d=hipcamp.com",
    "stage": null,
-   "remote_policy": null,
+   "remote_policy": "remote-first",
    "functions": [
     "operations",
     "product"
@@ -5126,7 +5167,7 @@
    "url": "https://speedrun-talent-network.com/companies/hippocratic-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 54,
+   "open_roles": 55,
    "location": "Menlo Park, California",
    "industries": [
     "AI",
@@ -5135,7 +5176,7 @@
    "blurb": "Generative AI voice agents that call patients for health systems: scheduling, intake, medication adherence checks, post-discharge follow-up. Escalates to clinicians; does not diagnose or prescribe.",
    "logo": "https://hippocraticai.com/wp-content/uploads/2025/10/logo-icon-padded-agentcard.png",
    "stage": "growth",
-   "remote_policy": "hybrid-friendly",
+   "remote_policy": "onsite-leaning",
    "functions": [
     "engineering",
     "marketing",
@@ -5172,7 +5213,7 @@
    "url": "https://speedrun-talent-network.com/companies/honor",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 11,
+   "open_roles": 12,
    "location": "San Francisco, CA",
    "industries": [
     "Healthcare",
@@ -5181,7 +5222,7 @@
    "blurb": "Home care operator and the technology behind Home Instead: scheduling, caregiver matching, and care coordination software for aging adults living at home.",
    "logo": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/4b/98/584b9894-56c7-9064-6f4d-c4878831cb88/AppIcon-CarePro-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
    "stage": "growth",
-   "remote_policy": "remote-first",
+   "remote_policy": "hybrid-friendly",
    "functions": [
     "engineering",
     "marketing",
@@ -5192,7 +5233,8 @@
    "cities": [
     "Albuquerque",
     "Fort Worth/Arlington",
-    "Position"
+    "Position",
+    "San Mateo"
    ],
    "investors": [],
    "on_network": true,
@@ -5308,7 +5350,7 @@
    "url": "https://speedrun-talent-network.com/companies/illumio",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 92,
+   "open_roles": 94,
    "location": "Sunnyvale, California",
    "industries": [
     "Enterprise"
@@ -5352,6 +5394,8 @@
     "Sydney",
     "Texas",
     "Tokyo",
+    "US EAST",
+    "US WEST",
     "United Kingdom",
     "Washington"
    ],
@@ -5501,7 +5545,7 @@
    "url": "https://speedrun-talent-network.com/companies/inferact",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 37,
+   "open_roles": 38,
    "location": "San Francisco, California",
    "industries": [
     "AI"
@@ -5634,7 +5678,7 @@
    "url": "https://speedrun-talent-network.com/companies/inngest",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 2,
+   "open_roles": 3,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise"
@@ -5890,7 +5934,7 @@
    "url": "https://speedrun-talent-network.com/companies/kaizen-labs",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 27,
+   "open_roles": 30,
    "location": "New York, New York",
    "industries": [
     "American Dynamism"
@@ -6112,7 +6156,6 @@
    "remote_policy": "remote-first",
    "functions": [
     "engineering",
-    "marketing",
     "operations",
     "other",
     "research",
@@ -6170,7 +6213,7 @@
    "url": "https://speedrun-talent-network.com/companies/komodo-health",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 17,
+   "open_roles": 18,
    "location": "San Francisco, California",
    "industries": [
     "Bio Health",
@@ -6248,6 +6291,7 @@
     "Milan",
     "Mumbai",
     "Netherlands",
+    "Nevada",
     "New Delhi",
     "New York",
     "North Carolina",
@@ -6327,7 +6371,7 @@
    "url": "https://speedrun-talent-network.com/companies/labelbox",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 15,
+   "open_roles": 14,
    "location": "San Francisco, California",
    "industries": [
     "American Dynamism",
@@ -6631,7 +6675,7 @@
    "url": "https://speedrun-talent-network.com/companies/luma-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 10,
+   "open_roles": 11,
    "location": "San Francisco Bay Area",
    "industries": [
     "Consumer"
@@ -6699,7 +6743,7 @@
    "url": "https://speedrun-talent-network.com/companies/lyft",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 147,
+   "open_roles": 141,
    "location": "San Francisco, CA",
    "industries": [
     "Consumer"
@@ -6796,7 +6840,7 @@
    "url": "https://speedrun-talent-network.com/companies/mariana-minerals",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 96,
+   "open_roles": 93,
    "location": "Moab, Utah",
    "industries": [
     "Industrials",
@@ -6995,7 +7039,7 @@
    "url": "https://speedrun-talent-network.com/companies/mercury-technologies",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 62,
+   "open_roles": 61,
    "location": "San Francisco, CA",
    "industries": [
     "Fintech"
@@ -7165,7 +7209,7 @@
    "url": "https://speedrun-talent-network.com/companies/mind-robotics",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 38,
+   "open_roles": 34,
    "location": "Palo Alto, California",
    "industries": [
     "AI"
@@ -7184,8 +7228,7 @@
    ],
    "cities": [
     "Normal",
-    "Palo Alto",
-    "San Francisco"
+    "Palo Alto"
    ],
    "investors": [
     "Andreessen Horowitz"
@@ -7425,7 +7468,7 @@
    "url": "https://speedrun-talent-network.com/companies/moment",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 13,
+   "open_roles": 14,
    "location": "New York, New York",
    "industries": [
     "Fintech"
@@ -7677,7 +7720,7 @@
    "url": "https://speedrun-talent-network.com/companies/nash",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 25,
+   "open_roles": 24,
    "location": "San Francisco, California",
    "industries": [
     "Consumer"
@@ -7717,7 +7760,7 @@
    "url": "https://speedrun-talent-network.com/companies/neighbor",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 10,
+   "open_roles": 11,
    "location": "Lehi, Utah",
    "industries": [
     "Consumer"
@@ -7735,7 +7778,8 @@
     "sales"
    ],
    "cities": [
-    "Lehi"
+    "Lehi",
+    "Utah"
    ],
    "investors": [],
    "on_network": true,
@@ -7779,7 +7823,7 @@
    "url": "https://speedrun-talent-network.com/companies/netlify",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 3,
+   "open_roles": 2,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise"
@@ -7790,8 +7834,7 @@
    "remote_policy": "remote-first",
    "functions": [
     "engineering",
-    "marketing",
-    "operations"
+    "marketing"
    ],
    "cities": [],
    "investors": [],
@@ -7867,7 +7910,7 @@
    "url": "https://speedrun-talent-network.com/companies/northwood-space",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 70,
+   "open_roles": 71,
    "location": "Torrance, California",
    "industries": [
     "American Dynamism"
@@ -8057,7 +8100,7 @@
    "url": "https://speedrun-talent-network.com/companies/opengov",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 75,
+   "open_roles": 72,
    "location": "Chicago, Illinois",
    "industries": [
     "American Dynamism",
@@ -8432,7 +8475,7 @@
    "url": "https://speedrun-talent-network.com/companies/pearl-health",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 7,
+   "open_roles": 8,
    "location": "New York, New York",
    "industries": [
     "Bio Health"
@@ -8503,7 +8546,7 @@
    "url": "https://speedrun-talent-network.com/companies/phantom",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 17,
+   "open_roles": 18,
    "location": "New York, New York",
    "industries": [
     "Crypto/Web3"
@@ -8674,7 +8717,7 @@
    "url": "https://speedrun-talent-network.com/companies/plaid",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 133,
+   "open_roles": 129,
    "location": "San Francisco, California",
    "industries": [
     "Fintech"
@@ -8788,7 +8831,7 @@
    "url": "https://speedrun-talent-network.com/companies/pomelo-care",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 69,
+   "open_roles": 72,
    "location": "New York, New York",
    "industries": [
     "Bio Health"
@@ -8809,8 +8852,10 @@
     "Albemarle County",
     "Albuquerque",
     "Allegheny County",
+    "Austin",
     "Bear",
     "Brown County",
+    "California",
     "Charlotte",
     "Clark County",
     "Dallas",
@@ -8826,8 +8871,6 @@
     "Oakland County",
     "Oklahoma City",
     "Salt Lake City",
-    "San Francisco County - San Francisco",
-    "Santa Cruz County",
     "Sedgwick County",
     "South Carolina",
     "United States"
@@ -8947,7 +8990,7 @@
    ],
    "blurb": "Prisms of Reality defines the new paradigm in STEM education. We’re transforming the STEM learning experience from disengagement and intimidation to intuitive sense-making and problem solving.",
    "logo": "https://profiles.speedrun-talent-network.com/logo?d=prismsvr.com",
-   "stage": null,
+   "stage": "seed",
    "remote_policy": null,
    "functions": [
     "design",
@@ -9105,7 +9148,7 @@
    "url": "https://speedrun-talent-network.com/companies/protege",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 22,
+   "open_roles": 23,
    "location": "New York, New York",
    "industries": [
     "AI",
@@ -9143,7 +9186,7 @@
    "url": "https://speedrun-talent-network.com/companies/pylon",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 11,
+   "open_roles": 12,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise"
@@ -9356,7 +9399,7 @@
    "url": "https://speedrun-talent-network.com/companies/resend",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 7,
+   "open_roles": 11,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise",
@@ -9548,7 +9591,7 @@
    "url": "https://speedrun-talent-network.com/companies/roblox",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 253,
+   "open_roles": 258,
    "location": "San Mateo, CA",
    "industries": [
     "Games",
@@ -9587,7 +9630,7 @@
    "url": "https://speedrun-talent-network.com/companies/rune-technologies",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 22,
+   "open_roles": 20,
    "location": "Arlington, Virginia",
    "industries": [
     "AI",
@@ -9600,7 +9643,6 @@
    "functions": [
     "engineering",
     "marketing",
-    "operations",
     "other"
    ],
    "cities": [
@@ -9697,7 +9739,7 @@
    "url": "https://speedrun-talent-network.com/companies/sardine",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 34,
+   "open_roles": 33,
    "location": "Austin, Texas",
    "industries": [
     "Fintech"
@@ -9747,7 +9789,7 @@
    "url": "https://speedrun-talent-network.com/companies/saronic-technologies",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 322,
+   "open_roles": 324,
    "location": "Austin, Texas",
    "industries": [
     "AI",
@@ -10027,7 +10069,7 @@
    "url": "https://speedrun-talent-network.com/companies/sharp-performance",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 7,
+   "open_roles": 8,
    "location": "Carlsbad, CA",
    "industries": [
     "American Dynamism"
@@ -10059,7 +10101,7 @@
    "url": "https://speedrun-talent-network.com/companies/shield-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 729,
+   "open_roles": 728,
    "location": "San Diego, California",
    "industries": [
     "American Dynamism",
@@ -10184,7 +10226,7 @@
    "url": "https://speedrun-talent-network.com/companies/skydio",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 194,
+   "open_roles": 197,
    "location": "San Mateo, California",
    "industries": [
     "AI",
@@ -10336,7 +10378,7 @@
    "url": "https://speedrun-talent-network.com/companies/snaplogic",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 10,
+   "open_roles": 6,
    "location": "San Mateo, California",
    "industries": [
     "Enterprise"
@@ -10347,16 +10389,13 @@
    "remote_policy": "hybrid-friendly",
    "functions": [
     "engineering",
-    "marketing",
     "other",
     "sales"
    ],
    "cities": [
     "Lehi",
     "Midwest",
-    "San Mateo",
     "Thailand",
-    "United Kingdom",
     "United States"
    ],
    "investors": [],
@@ -10687,7 +10726,7 @@
    "url": "https://speedrun-talent-network.com/companies/spoton",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 59,
+   "open_roles": 57,
    "location": "Chicago, Illinois",
    "industries": [
     "Enterprise"
@@ -10713,7 +10752,6 @@
     "Chicago",
     "Chico",
     "Cicero",
-    "Clearwater",
     "Dallas",
     "Elmhurst",
     "Fredericksburg",
@@ -10754,7 +10792,6 @@
     "Springfield",
     "Sugarland",
     "Syracuse",
-    "Tallahassee",
     "Yakima"
    ],
    "investors": [
@@ -10774,7 +10811,7 @@
    "url": "https://speedrun-talent-network.com/companies/sprig",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 8,
+   "open_roles": 7,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise"
@@ -10784,7 +10821,6 @@
    "stage": "growth",
    "remote_policy": "onsite-leaning",
    "functions": [
-    "engineering",
     "operations",
     "other",
     "product"
@@ -10881,7 +10917,7 @@
    "url": "https://speedrun-talent-network.com/companies/standard-nuclear",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 19,
+   "open_roles": 18,
    "location": "United States",
    "industries": [],
    "blurb": "Standard Nuclear",
@@ -10976,7 +11012,7 @@
    "url": "https://speedrun-talent-network.com/companies/stuut",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 24,
+   "open_roles": 23,
    "location": "San Francisco, California",
    "industries": [
     "AI",
@@ -11166,7 +11202,7 @@
    "url": "https://speedrun-talent-network.com/companies/tako",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 15,
+   "open_roles": 13,
    "location": "São Paulo, Brazil",
    "industries": [
     "Enterprise"
@@ -11179,7 +11215,6 @@
     "engineering",
     "operations",
     "other",
-    "product",
     "sales"
    ],
    "cities": [
@@ -11303,7 +11338,7 @@
    "url": "https://speedrun-talent-network.com/companies/talos",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 19,
+   "open_roles": 20,
    "location": "New York, New York",
    "industries": [
     "Crypto/Web3"
@@ -11317,7 +11352,8 @@
     "marketing",
     "operations",
     "other",
-    "product"
+    "product",
+    "sales"
    ],
    "cities": [
     "Cyprus",
@@ -11366,6 +11402,7 @@
    ],
    "cities": [
     "Addison",
+    "Annapolis Junction",
     "Bellevue",
     "Canada",
     "Durham",
@@ -11423,7 +11460,7 @@
    "url": "https://speedrun-talent-network.com/companies/temporal-technologies",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 102,
+   "open_roles": 103,
    "location": "Bellevue, Washington",
    "industries": [
     "Enterprise",
@@ -11471,7 +11508,7 @@
    "url": "https://speedrun-talent-network.com/companies/tenex-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 44,
+   "open_roles": 45,
    "location": "Kansas City, Missouri",
    "industries": [
     "AI",
@@ -11510,7 +11547,7 @@
    "url": "https://speedrun-talent-network.com/companies/tennr",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 28,
+   "open_roles": 29,
    "location": "New York, New York",
    "industries": [
     "Bio Health",
@@ -11635,7 +11672,7 @@
    "url": "https://speedrun-talent-network.com/companies/thinking-machines-lab",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 55,
+   "open_roles": 54,
    "location": "San Francisco, California",
    "industries": [
     "AI",
@@ -11743,7 +11780,7 @@
    "url": "https://speedrun-talent-network.com/companies/treeline",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 11,
+   "open_roles": 12,
    "location": "San Francisco, California",
    "industries": [
     "AI"
@@ -11753,9 +11790,9 @@
    "stage": null,
    "remote_policy": "onsite-leaning",
    "functions": [
-    "engineering",
     "marketing",
     "operations",
+    "other",
     "sales"
    ],
    "cities": [
@@ -11807,7 +11844,7 @@
    "url": "https://speedrun-talent-network.com/companies/turquoise-health",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 7,
+   "open_roles": 8,
    "location": "San Diego, CA",
    "industries": [
     "Bio Health"
@@ -11818,6 +11855,7 @@
    "remote_policy": "remote-first",
    "functions": [
     "design",
+    "other",
     "product",
     "sales"
    ],
@@ -11990,7 +12028,7 @@
    "url": "https://speedrun-talent-network.com/companies/unconventional-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 25,
+   "open_roles": 27,
    "location": "Mountain View, CA",
    "industries": [
     "AI",
@@ -12062,7 +12100,7 @@
    "url": "https://speedrun-talent-network.com/companies/unitedmasters",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 17,
+   "open_roles": 16,
    "location": "San Francisco, California",
    "industries": [
     "Consumer"
@@ -12365,7 +12403,7 @@
    "url": "https://speedrun-talent-network.com/companies/voldex",
    "tier": "a16z",
    "cohort": "GF1",
-   "open_roles": 5,
+   "open_roles": 4,
    "location": "Mexico City, Mexico",
    "industries": [
     "Gaming",
@@ -12376,7 +12414,6 @@
    "stage": "series-a",
    "remote_policy": "remote-first",
    "functions": [
-    "design",
     "other"
    ],
    "cities": [
@@ -12398,7 +12435,7 @@
    "url": "https://speedrun-talent-network.com/companies/volta",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 55,
+   "open_roles": 60,
    "location": "Palo Alto, California",
    "industries": [
     "AI"
@@ -12419,6 +12456,7 @@
     "California",
     "Colorado",
     "Europe",
+    "Ireland - Dublin",
     "London",
     "Madrid - Hybrid",
     "New York",
@@ -12426,7 +12464,9 @@
     "Norway - Hybrid",
     "Palo Alto",
     "US - New York Hybrid",
+    "US - San Francisco Office",
     "United Kingdom",
+    "United Kingdom - London Hybrid",
     "United States"
    ],
    "investors": [],
@@ -12779,7 +12819,7 @@
    "url": "https://speedrun-talent-network.com/companies/zipline",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 277,
+   "open_roles": 263,
    "location": "South San Francisco, CA",
    "industries": [
     "American Dynamism",
@@ -13270,6 +13310,21 @@
    ]
   },
   {
+   "slug": "a16z:arc-dt",
+   "name": "Arc DT",
+   "tier": "a16z",
+   "on_network": false,
+   "location": null,
+   "blurb": "Arc helps restaurants automate drive-thru ordering with voice AI and track order accuracy, service times, and average order value across locations.",
+   "url": "https://a16z.com/companies/arc-dt/",
+   "website": "https://arcdt.com/",
+   "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/05/logo_001Up00000CSVmjIAH-20260522174228.svg",
+   "focus_areas": [
+    "Enterprise"
+   ],
+   "first_funded": "2026-05-26 00:00:00"
+  },
+  {
    "slug": "a16z:arcjet",
    "name": "Arcjet",
    "tier": "a16z",
@@ -13639,25 +13694,6 @@
     "Frontier"
    ],
    "first_funded": "2023-10-04 00:00:00"
-  },
-  {
-   "slug": "a16z:braintrust-data",
-   "name": "Braintrust",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": "https://a16z.com/companies/braintrust-data/",
-   "website": "https://www.braintrust.dev/",
-   "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/04/logo_0018b00002YcK2wAAF-20260406210450.svg",
-   "focus_areas": [
-    "Infra"
-   ],
-   "first_funded": "2024-02-27 00:00:00",
-   "also": [
-    "braintrust-data",
-    "a16z:braintrust"
-   ]
   },
   {
    "slug": "a16z:branch-international",
@@ -14083,6 +14119,21 @@
     "Frontier"
    ],
    "first_funded": "2018-04-06 00:00:00"
+  },
+  {
+   "slug": "a16z:convey",
+   "name": "Convey",
+   "tier": "a16z",
+   "on_network": false,
+   "location": null,
+   "blurb": "Convey builds AI agents that learn from employees’ workflows to automate tasks such as drafting sales proposals, launching ad campaigns, and reconciling invoices.",
+   "url": "https://a16z.com/companies/convey/",
+   "website": "https://convey.dev",
+   "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/06/logo_001Uh00000uLho5IAC-20260615143926.svg",
+   "focus_areas": [
+    "Enterprise"
+   ],
+   "first_funded": "2026-06-17 00:00:00"
   },
   {
    "slug": "a16z:conway",
@@ -20839,16 +20890,6 @@
    "website": null
   },
   {
-   "slug": "a16z:arc-dt",
-   "name": "Arc DT",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
    "slug": "a16z:aria-pharmaceuticals",
    "name": "Aria Pharmaceuticals",
    "tier": "a16z",
@@ -21471,16 +21512,6 @@
   {
    "slug": "a16z:collections-labs",
    "name": "Collections Labs",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": null,
-   "website": null
-  },
-  {
-   "slug": "a16z:convey",
-   "name": "Convey",
    "tier": "a16z",
    "on_network": false,
    "location": null,
