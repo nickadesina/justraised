@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-19T15:23:40Z",
+ "fetched_at": "2026-12-20T15:34:42Z",
  "source_fetched_at": {
-  "portfolio": "2026-12-19T15:23:40Z",
-  "speedrun": "2026-12-19T15:23:40Z",
-  "investments": "2026-12-19T15:23:40Z"
+  "portfolio": "2026-12-20T15:34:42Z",
+  "speedrun": "2026-12-20T15:34:42Z",
+  "investments": "2026-12-20T15:34:42Z"
  },
  "on_network": 355,
  "off_network": 993,
@@ -604,7 +604,7 @@
    "url": "https://speedrun-talent-network.com/companies/anduril-industries",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 2643,
+   "open_roles": 2644,
    "location": "Costa Mesa, California",
    "industries": [
     "American Dynamism",
@@ -3250,7 +3250,7 @@
    ],
    "blurb": "We are now at the dawn of the synthetic biology revolution, which will spawn new applications, markets, and business models, improving human lives in countless ways.",
    "logo": "https://profiles.speedrun-talent-network.com/logo?d=elegenbio.com",
-   "stage": null,
+   "stage": "series-b",
    "remote_policy": "onsite-leaning",
    "functions": [
     "engineering",
@@ -3679,7 +3679,7 @@
    "url": "https://speedrun-talent-network.com/companies/exa",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 73,
+   "open_roles": 70,
    "location": "San Francisco, California",
    "industries": [
     "AI",
@@ -3948,7 +3948,7 @@
    ],
    "blurb": "Applied research lab building Second, a portable, user-owned model of who you are (preferences, relationships, goals) that your AI agents can draw on.",
    "logo": "https://2.computer/apple-touch-icon.png",
-   "stage": null,
+   "stage": "seed",
    "remote_policy": "onsite-leaning",
    "functions": [
     "engineering",
@@ -5350,7 +5350,7 @@
    "url": "https://speedrun-talent-network.com/companies/illumio",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 94,
+   "open_roles": 95,
    "location": "Sunnyvale, California",
    "industries": [
     "Enterprise"
@@ -5377,6 +5377,7 @@
     "France",
     "Germany",
     "HQ - Sunnyvale Office",
+    "Illinois",
     "Italy",
     "London",
     "Melbourne",
@@ -7039,7 +7040,7 @@
    "url": "https://speedrun-talent-network.com/companies/mercury-technologies",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 61,
+   "open_roles": 60,
    "location": "San Francisco, CA",
    "industries": [
     "Fintech"
@@ -9591,7 +9592,7 @@
    "url": "https://speedrun-talent-network.com/companies/roblox",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 258,
+   "open_roles": 257,
    "location": "San Mateo, CA",
    "industries": [
     "Games",
@@ -11672,7 +11673,7 @@
    "url": "https://speedrun-talent-network.com/companies/thinking-machines-lab",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 54,
+   "open_roles": 53,
    "location": "San Francisco, California",
    "industries": [
     "AI",
