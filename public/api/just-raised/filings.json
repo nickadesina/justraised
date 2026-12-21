@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-12-20T15:35:49Z",
-  "run_date": "2026-12-20",
+  "generated_at": "2026-12-21T19:42:43Z",
+  "run_date": "2026-12-21",
   "window_days": 180,
   "half_life_days": 45,
   "formula": "log10(amount + 1) / (open_roles + 1) * 0.5 ^ (days_since_first_sale / 45)",
@@ -9,7 +9,7 @@
   "members": 7,
   "off_network": 4,
   "direct_sales_reported": 11,
-  "spv_companies": 25,
+  "spv_companies": 26,
   "off_network_formula": "log10(amount + 1) * 0.5 ^ (days_since_first_sale / 45); open roles are not tracked",
   "lag_assumption": "Postings follow a raise by one to three months. Assumed, not yet measured."
  },
@@ -22,7 +22,7 @@
    "cohort": null,
    "stage_label": "series a",
    "size_label": "11-50",
-   "score": 0.14249397099730182,
+   "score": 0.14031591544525404,
    "amount": 104364967.0,
    "amount_kind": "sold",
    "amount_sold": 104364967.0,
@@ -32,7 +32,7 @@
    "offering_indefinite": false,
    "date_of_first_sale": "2026-10-07",
    "first_sale_reported": true,
-   "days_since_first_sale": 74,
+   "days_since_first_sale": 75,
    "file_date": "2026-10-22",
    "latest_file_date": "2026-10-22",
    "amendments": 0,
@@ -66,7 +66,7 @@
    "cohort": null,
    "stage_label": "series a",
    "size_label": "11-50",
-   "score": 0.07590089142445451,
+   "score": 0.07474072754653482,
    "amount": 29999975.0,
    "amount_kind": "sold",
    "amount_sold": 29999975.0,
@@ -76,7 +76,7 @@
    "offering_indefinite": false,
    "date_of_first_sale": "2026-07-10",
    "first_sale_reported": true,
-   "days_since_first_sale": 163,
+   "days_since_first_sale": 164,
    "file_date": "2026-10-28",
    "latest_file_date": "2026-10-28",
    "amendments": 0,
@@ -110,7 +110,7 @@
    "cohort": null,
    "stage_label": "series a",
    "size_label": "51-200",
-   "score": 0.06990122041980282,
+   "score": 0.06883276299550135,
    "amount": 1032193939.0,
    "amount_kind": "sold",
    "amount_sold": 1032193939.0,
@@ -120,7 +120,7 @@
    "offering_indefinite": false,
    "date_of_first_sale": "2026-10-28",
    "first_sale_reported": true,
-   "days_since_first_sale": 53,
+   "days_since_first_sale": 54,
    "file_date": "2026-11-12",
    "latest_file_date": "2026-11-12",
    "amendments": 0,
@@ -154,7 +154,7 @@
    "cohort": null,
    "stage_label": null,
    "size_label": null,
-   "score": 0.0691126266317334,
+   "score": 0.06805622305831696,
    "amount": 264999494.0,
    "amount_kind": "sold",
    "amount_sold": 264999494.0,
@@ -164,7 +164,7 @@
    "offering_indefinite": false,
    "date_of_first_sale": "2026-09-30",
    "first_sale_reported": true,
-   "days_since_first_sale": 81,
+   "days_since_first_sale": 82,
    "file_date": "2026-10-15",
    "latest_file_date": "2026-10-15",
    "amendments": 0,
@@ -198,7 +198,7 @@
    "cohort": null,
    "stage_label": "seed",
    "size_label": "11-50",
-   "score": 0.06181227745673324,
+   "score": 0.06086746152412159,
    "amount": 67597673.0,
    "amount_kind": "sold",
    "amount_sold": 67597673.0,
@@ -208,7 +208,7 @@
    "offering_indefinite": false,
    "date_of_first_sale": "2026-09-03",
    "first_sale_reported": true,
-   "days_since_first_sale": 108,
+   "days_since_first_sale": 109,
    "file_date": "2026-09-16",
    "latest_file_date": "2026-09-16",
    "amendments": 0,
@@ -242,7 +242,7 @@
    "cohort": null,
    "stage_label": "series a",
    "size_label": "1-10",
-   "score": 0.008825968452178215,
+   "score": 0.008599576487543293,
    "amount": 310499477.0,
    "amount_kind": "sold",
    "amount_sold": 310499477.0,
@@ -252,7 +252,7 @@
    "offering_indefinite": false,
    "date_of_first_sale": "2026-07-22",
    "first_sale_reported": true,
-   "days_since_first_sale": 151,
+   "days_since_first_sale": 152,
    "file_date": "2026-08-06",
    "latest_file_date": "2026-08-06",
    "amendments": 0,
@@ -273,7 +273,7 @@
    "observed_postings_since_signal": 112,
    "hiring_tracked_since": "2026-11-19",
    "hiring_coverage": "partial",
-   "roles_since_first_sale": 83,
+   "roles_since_first_sale": 84,
    "first_post_since": "2026-07-31",
    "days_to_first_post": 9,
    "rank": 6
@@ -286,7 +286,7 @@
    "cohort": null,
    "stage_label": "growth or late stage",
    "size_label": "501-1,000",
-   "score": 0.0047479349222844915,
+   "score": 0.004704952459920473,
    "amount": 550299446.0,
    "amount_kind": "sold",
    "amount_sold": 550299446.0,
@@ -296,7 +296,7 @@
    "offering_indefinite": true,
    "date_of_first_sale": "2026-08-28",
    "first_sale_reported": true,
-   "days_since_first_sale": 114,
+   "days_since_first_sale": 115,
    "file_date": "2026-09-11",
    "latest_file_date": "2026-09-11",
    "amendments": 0,
@@ -314,10 +314,10 @@
    "match_rung": "pinned",
    "match_confidence": "high",
    "a16z_person": null,
-   "observed_postings_since_signal": 379,
+   "observed_postings_since_signal": 383,
    "hiring_tracked_since": "2026-11-19",
    "hiring_coverage": "partial",
-   "roles_since_first_sale": 236,
+   "roles_since_first_sale": 237,
    "first_post_since": "2026-09-06",
    "days_to_first_post": 9,
    "rank": 7
@@ -340,7 +340,7 @@
    "observed_postings_since_signal": null,
    "hiring_tracked_since": null,
    "hiring_coverage": "unavailable",
-   "score": 1.3094333441231354,
+   "score": 1.2894183319423196,
    "amount": 4999997255.0,
    "amount_kind": "sold",
    "amount_sold": 4999997255.0,
@@ -350,7 +350,7 @@
    "offering_indefinite": false,
    "date_of_first_sale": "2026-08-12",
    "first_sale_reported": true,
-   "days_since_first_sale": 130,
+   "days_since_first_sale": 131,
    "file_date": "2026-08-27",
    "latest_file_date": "2026-08-27",
    "amendments": 0,
@@ -386,7 +386,7 @@
    "observed_postings_since_signal": null,
    "hiring_tracked_since": null,
    "hiring_coverage": "unavailable",
-   "score": 1.059113033688189,
+   "score": 1.0429242292979009,
    "amount": 547000000.0,
    "amount_kind": "sold",
    "amount_sold": 547000000.0,
@@ -396,7 +396,7 @@
    "offering_indefinite": false,
    "date_of_first_sale": "2026-08-05",
    "first_sale_reported": true,
-   "days_since_first_sale": 137,
+   "days_since_first_sale": 138,
    "file_date": "2026-08-18",
    "latest_file_date": "2026-08-18",
    "amendments": 0,
@@ -432,7 +432,7 @@
    "observed_postings_since_signal": null,
    "hiring_tracked_since": null,
    "hiring_coverage": "unavailable",
-   "score": 0.7124071990624201,
+   "score": 0.7015178790134613,
    "amount": 75141086.0,
    "amount_kind": "sold",
    "amount_sold": 75141086.0,
@@ -442,7 +442,7 @@
    "offering_indefinite": false,
    "date_of_first_sale": "2026-07-17",
    "first_sale_reported": true,
-   "days_since_first_sale": 156,
+   "days_since_first_sale": 157,
    "file_date": "2026-10-26",
    "latest_file_date": "2026-10-26",
    "amendments": 0,
@@ -478,7 +478,7 @@
    "observed_postings_since_signal": null,
    "hiring_tracked_since": null,
    "hiring_coverage": "unavailable",
-   "score": 0.5736467477958838,
+   "score": 0.5648784155274637,
    "amount": 24999937.0,
    "amount_kind": "sold",
    "amount_sold": 24999937.0,
@@ -488,7 +488,7 @@
    "offering_indefinite": false,
    "date_of_first_sale": "2026-07-07",
    "first_sale_reported": true,
-   "days_since_first_sale": 166,
+   "days_since_first_sale": 167,
    "file_date": "2026-07-22",
    "latest_file_date": "2026-07-29",
    "amendments": 1,
@@ -510,6 +510,44 @@
   }
  },
  "spv": {
+  "replit": {
+   "slug": "replit",
+   "name": "Replit",
+   "tier": "a16z",
+   "cohort": null,
+   "on_network": true,
+   "has_own_form_d": false,
+   "url": "https://speedrun-talent-network.com/companies/replit",
+   "logo": "https://replit.com/public/icons/favicon-prompt-192-rebrand.png",
+   "blurb": "AI coding agent that builds and deploys apps from a plain-language prompt, no setup or coding required.",
+   "location": "Foster City, California",
+   "stage": "growth",
+   "open_roles": 33,
+   "roles_since_first_spv": 0,
+   "observed_postings_since_signal": 0,
+   "hiring_tracked_since": "2026-12-21",
+   "hiring_coverage": "since_signal",
+   "spvs": 1,
+   "spv_amount_sold": 8915000.0,
+   "sale_status": "historical_first_sale",
+   "latest_first_sale_date": "2026-06-19",
+   "first_spv_file_date": "2026-12-21",
+   "latest_spv_file_date": "2026-12-21",
+   "days_since_latest_spv": 0,
+   "vehicles": [
+    {
+     "name": "Barramundi - Series 42 - Replit",
+     "file_date": "2026-12-21",
+     "date_of_first_sale": "2026-06-19",
+     "amount_sold": 8915000.0,
+     "offering_amount": 22600000.0,
+     "sale_status": "historical_first_sale",
+     "is_amendment": false,
+     "filing_url": "https://www.sec.gov/Archives/edgar/data/2142348/000214234826000003/0002142348-26-000003-index.htm"
+    }
+   ],
+   "rank": 1
+  },
   "syzygy": {
    "slug": "syzygy",
    "name": "Syzygy",
@@ -533,7 +571,7 @@
    "latest_first_sale_date": null,
    "first_spv_file_date": "2026-12-16",
    "latest_spv_file_date": "2026-12-16",
-   "days_since_latest_spv": 4,
+   "days_since_latest_spv": 5,
    "vehicles": [
     {
      "name": "Syzygy Global Managed Futures Fund, L.P.",
@@ -566,7 +604,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2170134/000217013426000001/0002170134-26-000001-index.htm"
     }
    ],
-   "rank": 1
+   "rank": 2
   },
   "a16z:revolut": {
    "slug": "a16z:revolut",
@@ -591,7 +629,7 @@
    "latest_first_sale_date": "2026-11-30",
    "first_spv_file_date": "2026-12-15",
    "latest_spv_file_date": "2026-12-15",
-   "days_since_latest_spv": 5,
+   "days_since_latest_spv": 6,
    "vehicles": [
     {
      "name": "SIP SPV GB Revolut, L.P.",
@@ -604,7 +642,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2165944/000101297526001170/0001012975-26-001170-index.htm"
     }
    ],
-   "rank": 2
+   "rank": 3
   },
   "kalshi": {
    "slug": "kalshi",
@@ -629,7 +667,7 @@
    "latest_first_sale_date": "2026-07-01",
    "first_spv_file_date": "2026-07-16",
    "latest_spv_file_date": "2026-12-14",
-   "days_since_latest_spv": 6,
+   "days_since_latest_spv": 7,
    "vehicles": [
     {
      "name": "Arbor Kalshi, a series of Cedar Legacy Master LLC",
@@ -702,7 +740,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2145204/000214520426000001/0002145204-26-000001-index.htm"
     }
    ],
-   "rank": 3
+   "rank": 4
   },
   "zipline": {
    "slug": "zipline",
@@ -716,7 +754,7 @@
    "blurb": "Autonomous drones that deliver blood, medicine, and retail orders by parachute drop; past 1 million deliveries across Africa and the US.",
    "location": "South San Francisco, CA",
    "stage": "growth",
-   "open_roles": 263,
+   "open_roles": 258,
    "roles_since_first_spv": 45,
    "observed_postings_since_signal": 50,
    "hiring_tracked_since": "2026-11-19",
@@ -727,7 +765,7 @@
    "latest_first_sale_date": "2026-12-11",
    "first_spv_file_date": "2026-11-04",
    "latest_spv_file_date": "2026-12-11",
-   "days_since_latest_spv": 9,
+   "days_since_latest_spv": 10,
    "vehicles": [
     {
      "name": "Zipline-2, a series of Jason's Syndicate, LLC",
@@ -760,7 +798,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2163573/000216357326000001/0002163573-26-000001-index.htm"
     }
    ],
-   "rank": 4
+   "rank": 5
   },
   "uniswap": {
    "slug": "uniswap",
@@ -785,7 +823,7 @@
    "latest_first_sale_date": "2021-07-21",
    "first_spv_file_date": "2026-12-08",
    "latest_spv_file_date": "2026-12-08",
-   "days_since_latest_spv": 12,
+   "days_since_latest_spv": 13,
    "vehicles": [
     {
      "name": "Bitwise Uniswap (UNI) Fund",
@@ -798,7 +836,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/1877267/000187726726000001/0001877267-26-000001-index.htm"
     }
    ],
-   "rank": 5
+   "rank": 6
   },
   "a16z:amca": {
    "slug": "a16z:amca",
@@ -823,7 +861,7 @@
    "latest_first_sale_date": "2026-10-02",
    "first_spv_file_date": "2026-10-01",
    "latest_spv_file_date": "2026-12-04",
-   "days_since_latest_spv": 16,
+   "days_since_latest_spv": 17,
    "vehicles": [
     {
      "name": "Caffeinated Capital Amca SPV II, LLC",
@@ -836,7 +874,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2156010/000215601026000002/0002156010-26-000002-index.htm"
     }
    ],
-   "rank": 6
+   "rank": 7
   },
   "a16z:tessera-labs": {
    "slug": "a16z:tessera-labs",
@@ -861,7 +899,7 @@
    "latest_first_sale_date": "2026-10-14",
    "first_spv_file_date": "2026-12-03",
    "latest_spv_file_date": "2026-12-03",
-   "days_since_latest_spv": 17,
+   "days_since_latest_spv": 18,
    "vehicles": [
     {
      "name": "Volantis Tessera LLC",
@@ -874,7 +912,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2160881/000216088126000002/0002160881-26-000002-index.htm"
     }
    ],
-   "rank": 7
+   "rank": 8
   },
   "shield-ai": {
    "slug": "shield-ai",
@@ -888,8 +926,8 @@
    "blurb": "Builds Hivemind, an AI pilot that flies drones and jets through GPS and comms jamming, plus its own V-BAT drone and X-BAT, an AI-piloted VTOL fighter jet, for the US and its allies.",
    "location": "San Diego, California",
    "stage": "growth",
-   "open_roles": 728,
-   "roles_since_first_spv": 727,
+   "open_roles": 727,
+   "roles_since_first_spv": 726,
    "observed_postings_since_signal": 900,
    "hiring_tracked_since": "2026-11-19",
    "hiring_coverage": "partial",
@@ -899,7 +937,7 @@
    "latest_first_sale_date": "2026-07-14",
    "first_spv_file_date": "2026-07-02",
    "latest_spv_file_date": "2026-11-24",
-   "days_since_latest_spv": 26,
+   "days_since_latest_spv": 27,
    "vehicles": [
     {
      "name": "AGP INVICTA SHIELD AI I LLC",
@@ -972,7 +1010,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2133767/000213376726000002/0002133767-26-000002-index.htm"
     }
    ],
-   "rank": 8
+   "rank": 9
   },
   "applied-intuition": {
    "slug": "applied-intuition",
@@ -986,8 +1024,8 @@
    "blurb": "Autonomy software for vehicles and heavy machines: simulation and test tools, a vehicle OS and a self-driving stack, built for automotive, trucking, defense, mining and agriculture.",
    "location": "Sunnyvale, California",
    "stage": "growth",
-   "open_roles": 243,
-   "roles_since_first_spv": 46,
+   "open_roles": 241,
+   "roles_since_first_spv": 44,
    "observed_postings_since_signal": 52,
    "hiring_tracked_since": "2026-11-19",
    "hiring_coverage": "partial",
@@ -997,7 +1035,7 @@
    "latest_first_sale_date": null,
    "first_spv_file_date": "2026-11-10",
    "latest_spv_file_date": "2026-11-12",
-   "days_since_latest_spv": 38,
+   "days_since_latest_spv": 39,
    "vehicles": [
     {
      "name": "HDV-NP Applied Intuition, a Series of 1988 Master, LP",
@@ -1020,7 +1058,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2164458/000216445826000001/0002164458-26-000001-index.htm"
     }
    ],
-   "rank": 9
+   "rank": 10
   },
   "a16z:openai": {
    "slug": "a16z:openai",
@@ -1045,7 +1083,7 @@
    "latest_first_sale_date": "2023-12-25",
    "first_spv_file_date": "2026-11-12",
    "latest_spv_file_date": "2026-11-12",
-   "days_since_latest_spv": 38,
+   "days_since_latest_spv": 39,
    "vehicles": [
     {
      "name": "OPENAI SPV",
@@ -1058,7 +1096,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2155110/000215511026000001/0002155110-26-000001-index.htm"
     }
    ],
-   "rank": 10
+   "rank": 11
   },
   "anduril-industries": {
    "slug": "anduril-industries",
@@ -1072,9 +1110,9 @@
    "blurb": "Builds autonomous defense systems for the US and its allies: Lattice software, Fury and Roadrunner aircraft, Ghost drones, Barracuda missiles and Dive-XL undersea vehicles.",
    "location": "Costa Mesa, California",
    "stage": "growth",
-   "open_roles": 2644,
-   "roles_since_first_spv": 2051,
-   "observed_postings_since_signal": 2784,
+   "open_roles": 2642,
+   "roles_since_first_spv": 2052,
+   "observed_postings_since_signal": 2796,
    "hiring_tracked_since": "2026-11-19",
    "hiring_coverage": "partial",
    "spvs": 6,
@@ -1083,7 +1121,7 @@
    "latest_first_sale_date": "2026-10-16",
    "first_spv_file_date": "2026-07-09",
    "latest_spv_file_date": "2026-11-10",
-   "days_since_latest_spv": 40,
+   "days_since_latest_spv": 41,
    "vehicles": [
     {
      "name": "Greenbird Intelligence Fund, LLC, Series ZC - Anduril",
@@ -1146,7 +1184,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2133842/000213384226000001/0002133842-26-000001-index.htm"
     }
    ],
-   "rank": 11
+   "rank": 12
   },
   "sourcerer-ai": {
    "slug": "sourcerer-ai",
@@ -1171,7 +1209,7 @@
    "latest_first_sale_date": "2026-10-15",
    "first_spv_file_date": "2026-10-16",
    "latest_spv_file_date": "2026-10-16",
-   "days_since_latest_spv": 65,
+   "days_since_latest_spv": 66,
    "vehicles": [
     {
      "name": "Sourcerer-2, a series of Jason's Syndicate, LLC",
@@ -1184,7 +1222,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2160424/000216042426000001/0002160424-26-000001-index.htm"
     }
    ],
-   "rank": 12
+   "rank": 13
   },
   "astro-mechanica": {
    "slug": "astro-mechanica",
@@ -1209,7 +1247,7 @@
    "latest_first_sale_date": "2026-09-10",
    "first_spv_file_date": "2026-10-14",
    "latest_spv_file_date": "2026-10-14",
-   "days_since_latest_spv": 67,
+   "days_since_latest_spv": 68,
    "vehicles": [
     {
      "name": "Voyager SPV - Astro Mechanica 2026, LP",
@@ -1222,7 +1260,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2160264/000216026426000001/0002160264-26-000001-index.htm"
     }
    ],
-   "rank": 13
+   "rank": 14
   },
   "ornn": {
    "slug": "ornn",
@@ -1247,7 +1285,7 @@
    "latest_first_sale_date": null,
    "first_spv_file_date": "2026-10-07",
    "latest_spv_file_date": "2026-10-07",
-   "days_since_latest_spv": 74,
+   "days_since_latest_spv": 75,
    "vehicles": [
     {
      "name": "021T Capital SPV Ornn, L.P.",
@@ -1260,7 +1298,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2158838/000215883826000002/0002158838-26-000002-index.htm"
     }
    ],
-   "rank": 14
+   "rank": 15
   },
   "apex-space": {
    "slug": "apex-space",
@@ -1285,7 +1323,7 @@
    "latest_first_sale_date": null,
    "first_spv_file_date": "2026-09-21",
    "latest_spv_file_date": "2026-09-28",
-   "days_since_latest_spv": 83,
+   "days_since_latest_spv": 84,
    "vehicles": [
     {
      "name": "AUGUREY VENTURES QP FUND - SERIES APEX SPACE B",
@@ -1358,7 +1396,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2156281/000215628126000001/0002156281-26-000001-index.htm"
     }
    ],
-   "rank": 15
+   "rank": 16
   },
   "gimlet-labs": {
    "slug": "gimlet-labs",
@@ -1383,7 +1421,7 @@
    "latest_first_sale_date": null,
    "first_spv_file_date": "2026-09-22",
    "latest_spv_file_date": "2026-09-22",
-   "days_since_latest_spv": 89,
+   "days_since_latest_spv": 90,
    "vehicles": [
     {
      "name": "ABH Gimlet, a Series of A Master Series, LLC",
@@ -1396,7 +1434,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2156487/000215648726000001/0002156487-26-000001-index.htm"
     }
    ],
-   "rank": 16
+   "rank": 17
   },
   "a16z:databricks": {
    "slug": "a16z:databricks",
@@ -1421,7 +1459,7 @@
    "latest_first_sale_date": "2026-08-11",
    "first_spv_file_date": "2026-07-13",
    "latest_spv_file_date": "2026-09-18",
-   "days_since_latest_spv": 93,
+   "days_since_latest_spv": 94,
    "vehicles": [
     {
      "name": "HII Databricks-01, a Series of HII Databricks LLC",
@@ -1454,7 +1492,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2091400/000209140026000001/0002091400-26-000001-index.htm"
     }
    ],
-   "rank": 17
+   "rank": 18
   },
   "a16z:plai-labs": {
    "slug": "a16z:plai-labs",
@@ -1479,7 +1517,7 @@
    "latest_first_sale_date": "2026-09-16",
    "first_spv_file_date": "2026-09-18",
    "latest_spv_file_date": "2026-09-18",
-   "days_since_latest_spv": 93,
+   "days_since_latest_spv": 94,
    "vehicles": [
     {
      "name": "PLAI SPV F&F a Series of CGF2021 LLC",
@@ -1492,7 +1530,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2143969/000214396926000001/0002143969-26-000001-index.htm"
     }
    ],
-   "rank": 18
+   "rank": 19
   },
   "hadrian": {
    "slug": "hadrian",
@@ -1506,8 +1544,8 @@
    "blurb": "Builds automated factories that make precision parts for aerospace and defense, run on its own Opus factory software. Sells parts, dedicated production cells, or whole factories as a service.",
    "location": "Los Angeles, California",
    "stage": "series-b",
-   "open_roles": 191,
-   "roles_since_first_spv": 146,
+   "open_roles": 189,
+   "roles_since_first_spv": 144,
    "observed_postings_since_signal": 171,
    "hiring_tracked_since": "2026-11-19",
    "hiring_coverage": "partial",
@@ -1517,7 +1555,7 @@
    "latest_first_sale_date": "2026-07-27",
    "first_spv_file_date": "2026-09-17",
    "latest_spv_file_date": "2026-09-17",
-   "days_since_latest_spv": 94,
+   "days_since_latest_spv": 95,
    "vehicles": [
     {
      "name": "WCM Partners X, LLC - Series X5, Hadrian Automation",
@@ -1530,7 +1568,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2151832/000215183226000001/0002151832-26-000001-index.htm"
     }
    ],
-   "rank": 19
+   "rank": 20
   },
   "abridge": {
    "slug": "abridge",
@@ -1544,8 +1582,8 @@
    "blurb": "Ambient AI clinical documentation: records the clinician-patient conversation and drafts the note, coding detail, and patient summary. Used at Kaiser Permanente, Duke Health, and Johns Hopkins.",
    "location": "San Francisco, California",
    "stage": "growth",
-   "open_roles": 36,
-   "roles_since_first_spv": 32,
+   "open_roles": 35,
+   "roles_since_first_spv": 31,
    "observed_postings_since_signal": 43,
    "hiring_tracked_since": "2026-11-19",
    "hiring_coverage": "partial",
@@ -1555,7 +1593,7 @@
    "latest_first_sale_date": "2026-07-21",
    "first_spv_file_date": "2026-09-11",
    "latest_spv_file_date": "2026-09-11",
-   "days_since_latest_spv": 100,
+   "days_since_latest_spv": 101,
    "vehicles": [
     {
      "name": "Dominari Master SPV LLC, Series XXXI Abridge",
@@ -1568,7 +1606,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2147411/000214741126000001/0002147411-26-000001-index.htm"
     }
    ],
-   "rank": 20
+   "rank": 21
   },
   "a16z:alpine-bio": {
    "slug": "a16z:alpine-bio",
@@ -1593,7 +1631,7 @@
    "latest_first_sale_date": "2026-08-03",
    "first_spv_file_date": "2026-08-18",
    "latest_spv_file_date": "2026-08-18",
-   "days_since_latest_spv": 124,
+   "days_since_latest_spv": 125,
    "vehicles": [
     {
      "name": "G8 Alpine Bio SPV II, LLC",
@@ -1606,7 +1644,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2143904/000214390426000001/0002143904-26-000001-index.htm"
     }
    ],
-   "rank": 21
+   "rank": 22
   },
   "chronospace": {
    "slug": "chronospace",
@@ -1631,7 +1669,7 @@
    "latest_first_sale_date": "2026-08-10",
    "first_spv_file_date": "2026-08-13",
    "latest_spv_file_date": "2026-08-13",
-   "days_since_latest_spv": 129,
+   "days_since_latest_spv": 130,
    "vehicles": [
     {
      "name": "Brown Angel Group ChronoSpace a Series of CGF2021 LLC",
@@ -1644,7 +1682,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2148766/000214876626000001/0002148766-26-000001-index.htm"
     }
    ],
-   "rank": 22
+   "rank": 23
   },
   "exowatt": {
    "slug": "exowatt",
@@ -1669,7 +1707,7 @@
    "latest_first_sale_date": null,
    "first_spv_file_date": "2026-08-12",
    "latest_spv_file_date": "2026-08-12",
-   "days_since_latest_spv": 130,
+   "days_since_latest_spv": 131,
    "vehicles": [
     {
      "name": "BBV Exowatt SPV III LLC",
@@ -1682,7 +1720,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2142133/000214213326000001/0002142133-26-000001-index.htm"
     }
    ],
-   "rank": 23
+   "rank": 24
   },
   "elevenlabs": {
    "slug": "elevenlabs",
@@ -1696,9 +1734,9 @@
    "blurb": "AI voice models for text to speech, dubbing, voice cloning, and real-time conversational agents, used by creators, publishers, and developers through its app and API.",
    "location": "New York, New York",
    "stage": "series-a",
-   "open_roles": 87,
-   "roles_since_first_spv": 81,
-   "observed_postings_since_signal": 147,
+   "open_roles": 82,
+   "roles_since_first_spv": 76,
+   "observed_postings_since_signal": 148,
    "hiring_tracked_since": "2026-11-19",
    "hiring_coverage": "partial",
    "spvs": 1,
@@ -1707,7 +1745,7 @@
    "latest_first_sale_date": null,
    "first_spv_file_date": "2026-07-23",
    "latest_spv_file_date": "2026-07-23",
-   "days_since_latest_spv": 150,
+   "days_since_latest_spv": 151,
    "vehicles": [
     {
      "name": "AGC ElevenLabs I, a Series of AGC Parallax Fund I LLC",
@@ -1720,7 +1758,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2145940/000214594026000001/0002145940-26-000001-index.htm"
     }
    ],
-   "rank": 24
+   "rank": 25
   },
   "kaizen-labs": {
    "slug": "kaizen-labs",
@@ -1745,7 +1783,7 @@
    "latest_first_sale_date": null,
    "first_spv_file_date": "2026-07-20",
    "latest_spv_file_date": "2026-07-20",
-   "days_since_latest_spv": 153,
+   "days_since_latest_spv": 154,
    "vehicles": [
     {
      "name": "Kaizen SPV TL A Series of V360 Holdings LLC",
@@ -1758,7 +1796,7 @@
      "filing_url": "https://www.sec.gov/Archives/edgar/data/2145272/000214527226000001/0002145272-26-000001-index.htm"
     }
    ],
-   "rank": 25
+   "rank": 26
   }
  }
 }

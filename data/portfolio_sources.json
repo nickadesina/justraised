@@ -1,6 +1,6 @@
 {
  "portfolio": {
-  "fetched_at": "2026-12-20T15:34:42Z",
+  "fetched_at": "2026-12-21T19:41:32Z",
   "companies": [
    {
     "slug": "a16z:manifest",
@@ -10732,7 +10732,7 @@
     "blurb": "Shared medical record platform providing full patient context at the point of care",
     "url": "https://a16z.com/companies/zus-health/",
     "website": "https://zushealth.com/",
-    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2024/10/logo_0011E00001lhgcG-20230418003709.svg",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/12/logo_0011E00001lhgcGQAQ-20261220204113.svg",
     "focus_areas": [
      "Bio + Health"
     ],
@@ -10954,7 +10954,7 @@
   ]
  },
  "speedrun": {
-  "fetched_at": "2026-12-20T15:34:42Z",
+  "fetched_at": "2026-12-21T19:41:32Z",
   "companies": [
    {
     "slug": "speedrun:abliteration",
@@ -11503,7 +11503,7 @@
     "on_network": false,
     "cohort": "SR007",
     "location": "San Francisco, California",
-    "blurb": "The AI-native platform that runs legal for startups.",
+    "blurb": "Your legal function. Run for you.",
     "url": "https://speedrun.a16z.com/companies/onegc",
     "website": null,
     "logo": "https://cdn.a16zspeedrun.com/platform/companies/13c27fc8-1cf0-4fc6-9902-76a799f8bfe3/logos/cropped.png"
@@ -11907,7 +11907,7 @@
   ]
  },
  "investments": {
-  "fetched_at": "2026-12-20T15:34:42Z",
+  "fetched_at": "2026-12-21T19:41:32Z",
   "companies": [
    {
     "slug": "a16z:0x",
