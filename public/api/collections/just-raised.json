@@ -5,9 +5,9 @@
   "description": "Portfolio companies reporting a sale of securities with a first sale in the last 180 days, ranked by cash per open role",
   "group": "signals",
   "url": "https://nickadesina.github.io/justraised",
-  "companies": 7,
-  "roles": 546,
-  "portfolio_members": 7,
+  "companies": 9,
+  "roles": 683,
+  "portfolio_members": 9,
   "members": [
    {
     "rank": 1,
@@ -41,6 +41,45 @@
    },
    {
     "rank": 2,
+    "name": "Exa",
+    "slug": "exa",
+    "url": "https://speedrun-talent-network.com/companies/exa",
+    "tier": "a16z",
+    "cohort": null,
+    "open_roles": 68,
+    "location": "San Francisco, California",
+    "blurb": "Search API built for AI agents: real-time web search, crawling, and deep research from one endpoint.",
+    "stage": "growth",
+    "remote_policy": "onsite-leaning",
+    "investors": [
+     "Andreessen Horowitz",
+     "Lightspeed"
+    ],
+    "functions": [
+     "design",
+     "engineering",
+     "marketing",
+     "operations",
+     "other",
+     "product",
+     "research",
+     "sales"
+    ],
+    "cities": [
+     "India",
+     "London",
+     "New York",
+     "New York / San Francisco",
+     "San Francisco",
+     "San Francisco / New York",
+     "Singapore",
+     "Sydney",
+     "Zurich"
+    ],
+    "logo": "https://app.ashbyhq.com/api/images/org-theme-logo/528e5060-c438-49f0-a3b6-ba1f0417bbd6/a872c1ea-8c84-4d88-abb0-3366a3c1b3b5/142124b6-e130-4cf6-8b8c-113a4ef6ed88.png"
+   },
+   {
+    "rank": 3,
     "name": "Adaptive",
     "slug": "adaptive",
     "url": "https://speedrun-talent-network.com/companies/adaptive",
@@ -68,13 +107,13 @@
     "logo": "https://www.google.com/s2/favicons?domain=adaptive.build&sz=128"
    },
    {
-    "rank": 3,
+    "rank": 4,
     "name": "Fal",
     "slug": "fal",
     "url": "https://speedrun-talent-network.com/companies/fal",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 56,
+    "open_roles": 54,
     "location": "San Francisco, California",
     "blurb": "One API for image and video generation models, plus GPUs to deploy and fine-tune your own. Canva, Shopify and Quora build on it.",
     "stage": "series-a",
@@ -98,7 +137,7 @@
     "logo": "https://cdn.prod.website-files.com/6a72ef21c470312422dea9b3/6adae13a030770b54ecc8783_fal-icon-favicon.png"
    },
    {
-    "rank": 4,
+    "rank": 5,
     "name": "Armadin",
     "slug": "armadin",
     "url": "https://speedrun-talent-network.com/companies/armadin",
@@ -124,13 +163,13 @@
     "logo": "https://pbs.twimg.com/profile_images/2031294777694760962/jmspnYnW_400x400.png"
    },
    {
-    "rank": 5,
+    "rank": 6,
     "name": "Stuut",
     "slug": "stuut",
     "url": "https://speedrun-talent-network.com/companies/stuut",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 23,
+    "open_roles": 25,
     "location": "San Francisco, California",
     "blurb": "Agentic AI for accounts receivable: runs collections outreach, payment matching, and dispute resolution across the order-to-cash cycle. Partnered with Fiserv on enterprise receivables.",
     "stage": "seed",
@@ -155,7 +194,42 @@
     "logo": "https://cdn.prod.website-files.com/6a071561c8d2a321a5d0a044/6a07419e7826e9c19b955997_stuut-webclip.png"
    },
    {
-    "rank": 6,
+    "rank": 7,
+    "name": "Tutor Intelligence",
+    "slug": "tutor-intelligence",
+    "url": "https://speedrun-talent-network.com/companies/tutor-intelligence",
+    "tier": "a16z",
+    "cohort": null,
+    "open_roles": 67,
+    "location": "Watertown, MA",
+    "blurb": "Robot workers that palletize, depalletize and pick cases and items in factories and warehouses, running on Tutor's own foundation models and billed by the hour.",
+    "stage": "series-a",
+    "remote_policy": null,
+    "investors": [],
+    "functions": [
+     "design",
+     "engineering",
+     "marketing",
+     "operations",
+     "other",
+     "research",
+     "sales"
+    ],
+    "cities": [
+     "Allentown",
+     "Atlanta",
+     "Chicago",
+     "Dallas–Fort Worth",
+     "Detroit",
+     "Los Angeles",
+     "Philadelphia",
+     "San Francisco",
+     "Watertown"
+    ],
+    "logo": "https://cdn.prod.website-files.com/68fa203de60162c631624d70/690be9731d2cafe911366204_Webclip.png"
+   },
+   {
+    "rank": 8,
     "name": "Mariana Minerals",
     "slug": "mariana-minerals",
     "url": "https://speedrun-talent-network.com/companies/mariana-minerals",
@@ -187,13 +261,13 @@
     "logo": "https://framerusercontent.com/images/CEv70Ucnu5OXCMODAwycSPVFNWM.png"
    },
    {
-    "rank": 7,
+    "rank": 9,
     "name": "Harvey",
     "slug": "harvey",
     "url": "https://speedrun-talent-network.com/companies/harvey",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 315,
+    "open_roles": 317,
     "location": "San Francisco, California",
     "blurb": "AI agents that execute legal work end-to-end: contract analysis, due diligence, compliance, and litigation, for law firms and corporate legal teams.",
     "stage": "growth",
@@ -238,12 +312,13 @@
      "Sydney",
      "São Paulo",
      "Tokyo",
-     "Toronto"
+     "Toronto",
+     "Washington DC"
     ],
     "logo": "https://www.harvey.ai/icons/brand-favicon.png"
    }
   ],
-  "members_total": 7,
+  "members_total": 9,
   "page": 0,
   "page_size": 100,
   "total_pages": 1
