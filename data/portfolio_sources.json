@@ -1,6 +1,6 @@
 {
  "portfolio": {
-  "fetched_at": "2026-12-23T17:03:39Z",
+  "fetched_at": "2026-12-24T17:04:12Z",
   "companies": [
    {
     "slug": "a16z:manifest",
@@ -10954,7 +10954,7 @@
   ]
  },
  "speedrun": {
-  "fetched_at": "2026-12-23T17:03:39Z",
+  "fetched_at": "2026-12-24T17:04:12Z",
   "companies": [
    {
     "slug": "speedrun:abliteration",
@@ -11907,7 +11907,7 @@
   ]
  },
  "investments": {
-  "fetched_at": "2026-12-23T17:03:39Z",
+  "fetched_at": "2026-12-24T17:04:12Z",
   "companies": [
    {
     "slug": "a16z:0x",
