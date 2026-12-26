@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-25T17:06:11Z",
+ "fetched_at": "2026-12-26T16:03:11Z",
  "source_fetched_at": {
-  "portfolio": "2026-12-25T17:06:11Z",
-  "speedrun": "2026-12-25T17:06:11Z",
-  "investments": "2026-12-25T17:06:11Z"
+  "portfolio": "2026-12-26T16:03:11Z",
+  "speedrun": "2026-12-26T16:03:11Z",
+  "investments": "2026-12-26T16:03:11Z"
  },
- "on_network": 355,
- "off_network": 993,
+ "on_network": 354,
+ "off_network": 994,
  "companies": [
   {
    "slug": "abridge",
@@ -1710,47 +1710,6 @@
     "a16z:bounce"
    ],
    "website": "https://bounce.com/"
-  },
-  {
-   "slug": "braintrust-data",
-   "name": "Braintrust",
-   "url": "https://speedrun-talent-network.com/companies/braintrust-data",
-   "tier": "a16z",
-   "cohort": null,
-   "open_roles": 41,
-   "location": "San Francisco, California",
-   "industries": [
-    "AI"
-   ],
-   "blurb": "AI observability platform for teams shipping agents: trace production traffic, run evals, and catch regressions before they reach users.",
-   "logo": "https://www.braintrust.dev/icon180.png?v=2",
-   "stage": "growth",
-   "remote_policy": null,
-   "functions": [
-    "design",
-    "engineering",
-    "marketing",
-    "operations",
-    "sales"
-   ],
-   "cities": [
-    "Austin",
-    "Chicago",
-    "Denver",
-    "London",
-    "New York",
-    "San Francisco"
-   ],
-   "investors": [
-    "Andreessen Horowitz",
-    "Greylock Partners"
-   ],
-   "on_network": true,
-   "also": [
-    "a16z:braintrust-data",
-    "a16z:braintrust"
-   ],
-   "website": "https://www.braintrust.dev/"
   },
   {
    "slug": "brief",
@@ -4000,7 +3959,7 @@
    "url": "https://speedrun-talent-network.com/companies/flexport",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 231,
+   "open_roles": 232,
    "location": "San Francisco, California",
    "industries": [
     "American Dynamism",
@@ -7425,7 +7384,7 @@
    "url": "https://speedrun-talent-network.com/companies/modernfi",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 9,
+   "open_roles": 8,
    "location": "New York, New York",
    "industries": [
     "Fintech"
@@ -9572,7 +9531,7 @@
    "url": "https://speedrun-talent-network.com/companies/roblox",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 255,
+   "open_roles": 254,
    "location": "San Mateo, CA",
    "industries": [
     "Games",
@@ -13670,6 +13629,25 @@
     "Frontier"
    ],
    "first_funded": "2023-10-04 00:00:00"
+  },
+  {
+   "slug": "a16z:braintrust-data",
+   "name": "Braintrust",
+   "tier": "a16z",
+   "on_network": false,
+   "location": null,
+   "blurb": null,
+   "url": "https://a16z.com/companies/braintrust-data/",
+   "website": "https://www.braintrust.dev/",
+   "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/04/logo_0018b00002YcK2wAAF-20260406210450.svg",
+   "focus_areas": [
+    "Infra"
+   ],
+   "first_funded": "2024-02-27 00:00:00",
+   "also": [
+    "braintrust-data",
+    "a16z:braintrust"
+   ]
   },
   {
    "slug": "a16z:branch-international",
