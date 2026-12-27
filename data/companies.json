@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-26T16:03:11Z",
- "listed_total": 865,
- "portfolio_total": 354,
+ "fetched_at": "2026-12-27T16:49:47Z",
+ "listed_total": 859,
+ "portfolio_total": 355,
  "tiers": {
-  "a16z": 307,
-  "market": 511,
+  "a16z": 308,
+  "market": 504,
   "speedrun": 47
  },
  "companies": [
@@ -516,7 +516,7 @@
    "url": "https://speedrun-talent-network.com/companies/anduril-industries",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 2649,
+   "open_roles": 2646,
    "location": "Costa Mesa, California",
    "industries": [
     "American Dynamism",
@@ -1258,7 +1258,7 @@
    "url": "https://speedrun-talent-network.com/companies/benchling",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 56,
+   "open_roles": 54,
    "location": "San Francisco, California",
    "industries": [
     "Bio Health"
@@ -1485,6 +1485,41 @@
    "investors": [
     "Andreessen Horowitz",
     "General Catalyst"
+   ]
+  },
+  {
+   "slug": "braintrust-data",
+   "name": "Braintrust",
+   "url": "https://speedrun-talent-network.com/companies/braintrust-data",
+   "tier": "a16z",
+   "cohort": null,
+   "open_roles": 41,
+   "location": "San Francisco, California",
+   "industries": [
+    "AI"
+   ],
+   "blurb": "AI observability platform for teams shipping agents: trace production traffic, run evals, and catch regressions before they reach users.",
+   "logo": "https://www.braintrust.dev/icon180.png?v=2",
+   "stage": "growth",
+   "remote_policy": null,
+   "functions": [
+    "design",
+    "engineering",
+    "marketing",
+    "operations",
+    "sales"
+   ],
+   "cities": [
+    "Austin",
+    "Chicago",
+    "Denver",
+    "London",
+    "New York",
+    "San Francisco"
+   ],
+   "investors": [
+    "Andreessen Horowitz",
+    "Greylock Partners"
    ]
   },
   {
@@ -3666,7 +3701,7 @@
    "url": "https://speedrun-talent-network.com/companies/forward-networks",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 25,
+   "open_roles": 27,
    "location": "Santa Clara, California",
    "industries": [
     "Enterprise"
@@ -3691,7 +3726,9 @@
     "MD/DC/VA",
     "Maryland",
     "Santa Clara",
+    "Tokyo",
     "UK",
+    "UK/Ireland",
     "USA East",
     "United States",
     "Virginia"
@@ -8735,7 +8772,7 @@
    "url": "https://speedrun-talent-network.com/companies/shield-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 726,
+   "open_roles": 727,
    "location": "San Diego, California",
    "industries": [
     "American Dynamism",
