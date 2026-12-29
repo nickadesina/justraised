@@ -6,7 +6,7 @@
   "group": "signals",
   "url": "https://nickadesina.github.io/justraised",
   "companies": 9,
-  "roles": 690,
+  "roles": 688,
   "portfolio_members": 9,
   "members": [
    {
@@ -143,7 +143,7 @@
     "url": "https://speedrun-talent-network.com/companies/armadin",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 36,
+    "open_roles": 33,
     "location": "Palo Alto, CA",
     "blurb": "Offensive security run by AI agents: specialized agents probe a company's systems and test whether weaknesses chain into real attack paths. Founded by Mandiant founder Kevin Mandia.",
     "stage": "series-a",
@@ -151,7 +151,6 @@
     "investors": [],
     "functions": [
      "engineering",
-     "operations",
      "other",
      "research",
      "sales"
@@ -237,7 +236,7 @@
     "url": "https://speedrun-talent-network.com/companies/mariana-minerals",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 92,
+    "open_roles": 94,
     "location": "Moab, Utah",
     "blurb": "Software-first minerals company that develops and operates its own copper, lithium and nickel projects, supplying the metals energy, AI and defense depend on.",
     "stage": "series-a",
@@ -270,7 +269,7 @@
     "url": "https://speedrun-talent-network.com/companies/harvey",
     "tier": "a16z",
     "cohort": null,
-    "open_roles": 325,
+    "open_roles": 324,
     "location": "San Francisco, California",
     "blurb": "AI agents that execute legal work end-to-end: contract analysis, due diligence, compliance, and litigation, for law firms and corporate legal teams.",
     "stage": "growth",
