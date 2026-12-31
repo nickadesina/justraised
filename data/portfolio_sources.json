@@ -1,6 +1,6 @@
 {
  "portfolio": {
-  "fetched_at": "2026-12-30T20:06:26Z",
+  "fetched_at": "2026-12-31T17:43:38Z",
   "companies": [
    {
     "slug": "a16z:manifest",
@@ -121,21 +121,6 @@
      "Consumer"
     ],
     "first_funded": "2026-12-03 00:00:00"
-   },
-   {
-    "slug": "a16z:pure",
-    "name": "Pure",
-    "tier": "a16z",
-    "on_network": false,
-    "location": null,
-    "blurb": "Pure is a marketplace for buying and selling precious metals and rare coins, with live bids and offers, item authentication, and insured shipping.",
-    "url": "https://a16z.com/companies/pure/",
-    "website": "https://collectpure.com",
-    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/10/logo_0018b00002SF2ACAA1-20261015204130.svg",
-    "focus_areas": [
-     "Consumer"
-    ],
-    "first_funded": "2026-12-01 00:00:00"
    },
    {
     "slug": "a16z:hopin",
@@ -7638,6 +7623,21 @@
     "first_funded": "2024-03-01 00:00:00"
    },
    {
+    "slug": "a16z:pure",
+    "name": "Pure",
+    "tier": "a16z",
+    "on_network": false,
+    "location": null,
+    "blurb": "Pure is a marketplace for buying and selling precious metals and rare coins, with live bids and offers, item authentication, and insured shipping.",
+    "url": "https://a16z.com/companies/pure/",
+    "website": "https://collectpure.com",
+    "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/10/logo_0018b00002SF2ACAA1-20261015204130.svg",
+    "focus_areas": [
+     "Consumer"
+    ],
+    "first_funded": "2026-12-01 00:00:00"
+   },
+   {
     "slug": "a16z:pylon",
     "name": "Pylon",
     "tier": "a16z",
@@ -10954,7 +10954,7 @@
   ]
  },
  "speedrun": {
-  "fetched_at": "2026-12-30T20:06:26Z",
+  "fetched_at": "2026-12-31T17:43:38Z",
   "companies": [
    {
     "slug": "speedrun:abliteration",
@@ -11907,7 +11907,7 @@
   ]
  },
  "investments": {
-  "fetched_at": "2026-12-30T20:06:26Z",
+  "fetched_at": "2026-12-31T17:43:38Z",
   "companies": [
    {
     "slug": "a16z:0x",

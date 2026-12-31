@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-30T20:06:26Z",
- "listed_total": 853,
- "portfolio_total": 354,
+ "fetched_at": "2026-12-31T17:43:38Z",
+ "listed_total": 850,
+ "portfolio_total": 352,
  "tiers": {
-  "a16z": 307,
-  "market": 499,
+  "a16z": 305,
+  "market": 498,
   "speedrun": 47
  },
  "companies": [
@@ -356,35 +356,6 @@
    ]
   },
   {
-   "slug": "alluxio",
-   "name": "Alluxio",
-   "url": "https://speedrun-talent-network.com/companies/alluxio",
-   "tier": "a16z",
-   "cohort": null,
-   "open_roles": 12,
-   "location": "San Mateo, California",
-   "industries": [
-    "Enterprise"
-   ],
-   "blurb": "Distributed caching layer that speeds up data access for AI workloads, from model training to inference cold starts, without replacing existing storage.",
-   "logo": "https://cdn.prod.website-files.com/66d9c7ee21a87e61fe5d0e22/66e2f556c7d7d868ced4d54f_webclip.svg",
-   "stage": "growth",
-   "remote_policy": "onsite-leaning",
-   "functions": [
-    "engineering",
-    "other",
-    "sales"
-   ],
-   "cities": [
-    "Beijing",
-    "China",
-    "Foster City",
-    "Shanghai",
-    "Shenzhen"
-   ],
-   "investors": []
-  },
-  {
    "slug": "alpha-9-oncology",
    "name": "Alpha-9 Oncology",
    "url": "https://speedrun-talent-network.com/companies/alpha-9-oncology",
@@ -516,7 +487,7 @@
    "url": "https://speedrun-talent-network.com/companies/anduril-industries",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 2640,
+   "open_roles": 2637,
    "location": "Costa Mesa, California",
    "industries": [
     "American Dynamism",
@@ -637,7 +608,7 @@
    "url": "https://speedrun-talent-network.com/companies/apex-space",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 134,
+   "open_roles": 132,
    "location": "Los Angeles, CA",
    "industries": [
     "American Dynamism"
@@ -735,7 +706,6 @@
     "Munich",
     "Poway",
     "Riyadh",
-    "SAN-Santa_Fe",
     "San Diego",
     "Seoul",
     "Stuttgart",
@@ -903,7 +873,7 @@
    "url": "https://speedrun-talent-network.com/companies/astranis",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 144,
+   "open_roles": 143,
    "location": "San Francisco, California",
    "industries": [
     "American Dynamism",
@@ -1076,7 +1046,7 @@
    "url": "https://speedrun-talent-network.com/companies/base-power-company",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 212,
+   "open_roles": 211,
    "location": "Austin, Texas",
    "industries": [
     "Industrials",
@@ -1486,41 +1456,6 @@
    ]
   },
   {
-   "slug": "braintrust-data",
-   "name": "Braintrust",
-   "url": "https://speedrun-talent-network.com/companies/braintrust-data",
-   "tier": "a16z",
-   "cohort": null,
-   "open_roles": 41,
-   "location": "San Francisco, California",
-   "industries": [
-    "AI"
-   ],
-   "blurb": "AI observability platform for teams shipping agents: trace production traffic, run evals, and catch regressions before they reach users.",
-   "logo": "https://www.braintrust.dev/icon180.png?v=2",
-   "stage": "growth",
-   "remote_policy": null,
-   "functions": [
-    "design",
-    "engineering",
-    "marketing",
-    "operations",
-    "sales"
-   ],
-   "cities": [
-    "Austin",
-    "Chicago",
-    "Denver",
-    "London",
-    "New York",
-    "San Francisco"
-   ],
-   "investors": [
-    "Andreessen Horowitz",
-    "Greylock Partners"
-   ]
-  },
-  {
    "slug": "brief",
    "name": "Brief",
    "url": "https://speedrun-talent-network.com/companies/brief",
@@ -1924,7 +1859,7 @@
    "url": "https://speedrun-talent-network.com/companies/clickup",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 37,
+   "open_roles": 35,
    "location": "Dublin, Ireland",
    "industries": [
     "Enterprise"
@@ -2283,7 +2218,7 @@
    "blurb": "Chat with an AI medical advisor free, then add a licensed physician to the same thread for a flat fee: symptoms, refills, labs, referrals. Sold direct and as a health plan or employer benefit.",
    "logo": "https://cdn.prod.website-files.com/68dd4bd4ddd2a6818d9fdde6/68efd884732f57c17f5c20f2_fav-256.png",
    "stage": "series-a",
-   "remote_policy": "onsite-leaning",
+   "remote_policy": "hybrid-friendly",
    "functions": [
     "engineering",
     "other"
@@ -2303,7 +2238,7 @@
    "url": "https://speedrun-talent-network.com/companies/cowboy-space-corporation",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 72,
+   "open_roles": 71,
    "location": "San Carlos, California",
    "industries": [
     "American Dynamism"
@@ -2807,7 +2742,7 @@
    "url": "https://speedrun-talent-network.com/companies/elevenlabs",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 67,
+   "open_roles": 66,
    "location": "New York, New York",
    "industries": [
     "Consumer"
@@ -3167,7 +3102,7 @@
    "url": "https://speedrun-talent-network.com/companies/exa",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 68,
+   "open_roles": 67,
    "location": "San Francisco, California",
    "industries": [
     "AI",
@@ -3444,7 +3379,7 @@
    "url": "https://speedrun-talent-network.com/companies/flexport",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 234,
+   "open_roles": 236,
    "location": "San Francisco, California",
    "industries": [
     "American Dynamism",
@@ -3613,7 +3548,7 @@
    "url": "https://speedrun-talent-network.com/companies/flow",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 19,
+   "open_roles": 20,
    "location": null,
    "industries": [
     "Consumer"
@@ -4135,7 +4070,7 @@
    "url": "https://speedrun-talent-network.com/companies/harvey",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 319,
+   "open_roles": 324,
    "location": "San Francisco, California",
    "industries": [
     "AI"
@@ -4202,7 +4137,7 @@
    "blurb": "Lets therapists and psychiatric providers take insurance, with credentialing, billing, an EHR and scheduling built in. Patients search in-network providers and book.",
    "logo": "https://app.ashbyhq.com/api/images/org-theme-logo/b1120523-8572-45e9-92ac-06cfd8a94d1c/d06e763f-0053-4f8e-8f7c-fbb08fe45d76/86e0c1b9-11a3-4776-a61d-65b48e3b9696.png",
    "stage": "growth",
-   "remote_policy": "hybrid-friendly",
+   "remote_policy": "remote-first",
    "functions": [
     "design",
     "engineering",
@@ -4612,7 +4547,7 @@
    "url": "https://speedrun-talent-network.com/companies/illumio",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 95,
+   "open_roles": 96,
    "location": "Sunnyvale, California",
    "industries": [
     "Enterprise"
@@ -4620,7 +4555,7 @@
    "blurb": "Breach containment platform: microsegmentation and AI-driven cloud detection that stop attacks from spreading across hybrid multi-cloud environments.",
    "logo": "https://cdn.prod.website-files.com/63cdb40b25368837c04197b3/67070e71483f78757e5486cb_Illumio_Glyph_Orange_RGB-256x256.jpg",
    "stage": "growth",
-   "remote_policy": "onsite-leaning",
+   "remote_policy": "hybrid-friendly",
    "functions": [
     "design",
     "engineering",
@@ -4672,7 +4607,7 @@
    "url": "https://speedrun-talent-network.com/companies/improbable",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 4,
+   "open_roles": 1,
    "location": "London, United Kingdom",
    "industries": [
     "Games"
@@ -4682,8 +4617,6 @@
    "stage": "growth",
    "remote_policy": "remote-first",
    "functions": [
-    "engineering",
-    "marketing",
     "operations"
    ],
    "cities": [
@@ -4738,7 +4671,7 @@
    "blurb": "Incredible Health is the #1 AI-powered healthcare career marketplace, transforming how healthcare employers hire permanent staff.",
    "logo": "https://profiles.speedrun-talent-network.com/logo?d=incrediblehealth.com",
    "stage": "series-b",
-   "remote_policy": null,
+   "remote_policy": "remote-first",
    "functions": [
     "other"
    ],
@@ -4850,7 +4783,7 @@
    "blurb": "Voice AI agents and copilots for healthcare admin: chasing the stuck prior authorizations and missed follow-ups that keep patients from care that's already approved.",
    "logo": "https://cdn.shortpixel.ai/spai/ret_img/www.infinitus.ai/wp-content/uploads/2023/10/icon-only.svg",
    "stage": "growth",
-   "remote_policy": "onsite-leaning",
+   "remote_policy": "hybrid-friendly",
    "functions": [
     "engineering",
     "operations",
@@ -4882,7 +4815,7 @@
    "blurb": "Memory system that recommends automations as you work",
    "logo": "https://cdn.a16zspeedrun.com/platform/companies/57888799-e959-46a9-809a-4fb5dce56afe/logos/cropped.png",
    "stage": "seed",
-   "remote_policy": "hybrid-friendly",
+   "remote_policy": "onsite-leaning",
    "functions": [
     "engineering",
     "other",
@@ -4966,7 +4899,7 @@
    "blurb": "The world's first Creative Platform for World Models.",
    "logo": "https://cdn.a16zspeedrun.com/platform/companies/b154fc12-da80-4c9e-9781-12c06d287daa/logos/Intangible_Mark.png",
    "stage": "seed",
-   "remote_policy": "hybrid-friendly",
+   "remote_policy": "remote-first",
    "functions": [
     "marketing",
     "other"
@@ -5019,7 +4952,7 @@
    "blurb": "AI drug design engine (IsoDDE) with predictive and generative models for discovering new medicines, applied through internal programs and pharma partnerships.",
    "logo": "https://cdn.prod.website-files.com/683d9417ea8f9b604314bfb1/6943e611af86b1bb63e2dbb4_63a1ea62b9dd95563ab9266f_ISO%20-%20Webclip%20Image.png",
    "stage": "series-a",
-   "remote_policy": null,
+   "remote_policy": "onsite-leaning",
    "functions": [
     "design",
     "engineering",
@@ -5123,7 +5056,7 @@
    "url": "https://speedrun-talent-network.com/companies/kaizen-labs",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 30,
+   "open_roles": 32,
    "location": "New York, New York",
    "industries": [
     "American Dynamism"
@@ -5279,7 +5212,7 @@
    "blurb": "Have you ever dreaded going to the doctor, knowing you're in for a lecture?",
    "logo": "https://cdn.prod.website-files.com/6398d63e05e43f0d0e5c350a/67b76cda5d089b4699085291_256_256_website_icon.png",
    "stage": "growth",
-   "remote_policy": "onsite-leaning",
+   "remote_policy": "hybrid-friendly",
    "functions": [
     "other",
     "research"
@@ -5585,7 +5518,7 @@
    "blurb": "Liquid staking for ETH: stake and get stETH back, tradable and usable across DeFi while it earns staking rewards.",
    "logo": "https://lido.fi/apple-touch-icon.png",
    "stage": "series-a",
-   "remote_policy": null,
+   "remote_policy": "onsite-leaning",
    "functions": [
     "engineering"
    ],
@@ -5642,7 +5575,7 @@
    "blurb": "Messaging API that lets AI agents talk to people over Apple Messages for Business, RCS, SMS, WhatsApp and voice, for developers building conversational agents.",
    "logo": "https://skywalker-next.linqapp.com/apple-touch-icon.png?v=3",
    "stage": "series-a",
-   "remote_policy": null,
+   "remote_policy": "onsite-leaning",
    "functions": [
     "design",
     "engineering",
@@ -5788,7 +5721,7 @@
    "blurb": "Identity governance run by AI agents: handles app access requests, runs access reviews for audits, revokes stale access, and tracks API keys, service accounts and agent MCP tool calls.",
    "logo": "https://cdn.prod.website-files.com/621003d040f8f6c74a3fae59/626591cabbfa2339a30df40b_256-256_FavIcon.png",
    "stage": "series-b",
-   "remote_policy": null,
+   "remote_policy": "remote-first",
    "functions": [
     "engineering",
     "other",
@@ -5806,7 +5739,7 @@
    "url": "https://speedrun-talent-network.com/companies/lyft",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 156,
+   "open_roles": 155,
    "location": "San Francisco, CA",
    "industries": [
     "Consumer"
@@ -5889,7 +5822,7 @@
    "blurb": "Management Leadership for Tomorrow (MLT) is a non-profit organization that is changing the face of leadership across sectors and driving breakthrough results for individuals and institutions.",
    "logo": "https://www.google.com/s2/favicons?domain=mlt.org&sz=128",
    "stage": "seed",
-   "remote_policy": "hybrid-friendly",
+   "remote_policy": "onsite-leaning",
    "functions": [
     "operations"
    ],
@@ -5904,7 +5837,7 @@
    "url": "https://speedrun-talent-network.com/companies/mariana-minerals",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 95,
+   "open_roles": 96,
    "location": "Moab, Utah",
    "industries": [
     "Industrials",
@@ -6201,7 +6134,7 @@
    "blurb": "Mines health systems' own supply chain and managed care data to surface real-time financial actions that move margin.",
    "logo": "https://www.google.com/s2/favicons?domain=midstream.health&sz=128",
    "stage": "series-a",
-   "remote_policy": "onsite-leaning",
+   "remote_policy": "hybrid-friendly",
    "functions": [
     "engineering",
     "operations",
@@ -6413,7 +6346,7 @@
    "url": "https://speedrun-talent-network.com/companies/modernfi",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 8,
+   "open_roles": 9,
    "location": "New York, New York",
    "industries": [
     "Fintech"
@@ -6741,7 +6674,7 @@
    "url": "https://speedrun-talent-network.com/companies/netlify",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 2,
+   "open_roles": 3,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise"
@@ -6752,7 +6685,8 @@
    "remote_policy": "remote-first",
    "functions": [
     "engineering",
-    "marketing"
+    "marketing",
+    "operations"
    ],
    "cities": [],
    "investors": []
@@ -6877,7 +6811,7 @@
    "url": "https://speedrun-talent-network.com/companies/offerup",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 6,
+   "open_roles": 4,
    "location": "Bellevue, Washington",
    "industries": [
     "Consumer"
@@ -6893,9 +6827,7 @@
    "cities": [
     "@ Colombia",
     "Bellevue/ Seattle",
-    "Colombia or Mexico",
     "Hybrid @ Bellevue or  @ Florida",
-    "Hybrid @Bellevue",
     "Texas"
    ],
    "investors": []
@@ -6987,7 +6919,7 @@
    "url": "https://speedrun-talent-network.com/companies/opengov",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 73,
+   "open_roles": 72,
    "location": "Chicago, Illinois",
    "industries": [
     "American Dynamism",
@@ -7065,7 +6997,7 @@
    "blurb": "At OpenSea, you'll be challenged to exceed your own expectations alongside a nimble, talent-dense crew shaping the future of digital economies for millions.",
    "logo": "https://opensea.io/icons/rebrand/icon-192x192.png",
    "stage": "growth",
-   "remote_policy": null,
+   "remote_policy": "hybrid-friendly",
    "functions": [
     "engineering",
     "marketing"
@@ -7293,7 +7225,7 @@
    "url": "https://speedrun-talent-network.com/companies/payrails",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 3,
+   "open_roles": 2,
    "location": "Berlin, Germany",
    "industries": [
     "Fintech"
@@ -7467,7 +7399,7 @@
    "url": "https://speedrun-talent-network.com/companies/pindrop",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 15,
+   "open_roles": 12,
    "location": "Atlanta, GA",
    "industries": [
     "Security",
@@ -7488,7 +7420,6 @@
    ],
    "cities": [
     "Anywhere UK; EMEA",
-    "EMEA",
     "US - ; US",
     "Ukraine",
     "United States"
@@ -7583,7 +7514,7 @@
    "blurb": "Cloud hosting for Postgres and Vitess: NVMe drives for unlimited IOPS, plus horizontal sharding on Vitess for workloads doing millions of queries per second.",
    "logo": "https://www.google.com/s2/favicons?domain=planetscale.com&sz=128",
    "stage": "growth",
-   "remote_policy": "hybrid-friendly",
+   "remote_policy": "remote-first",
    "functions": [
     "engineering",
     "marketing",
@@ -7639,7 +7570,7 @@
    "blurb": "Pomelo Care is building the first at-scale, evidence-based pregnancy and newborn care platform, transforming outcomes for pregnant people and babies.",
    "logo": "https://cdn.prod.website-files.com/6307b1a9769c5035558bb4a1/6669e706db03f45330eaf0df_Asset%202circle.png",
    "stage": "series-a",
-   "remote_policy": null,
+   "remote_policy": "hybrid-friendly",
    "functions": [
     "engineering",
     "marketing",
@@ -7762,7 +7693,7 @@
    "blurb": "Prisms of Reality defines the new paradigm in STEM education. We’re transforming the STEM learning experience from disengagement and intimidation to intuitive sense-making and problem solving.",
    "logo": "https://profiles.speedrun-talent-network.com/logo?d=prismsvr.com",
    "stage": "seed",
-   "remote_policy": null,
+   "remote_policy": "hybrid-friendly",
    "functions": [
     "design",
     "marketing",
@@ -7865,7 +7796,7 @@
    "url": "https://speedrun-talent-network.com/companies/prosper-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 19,
+   "open_roles": 21,
    "location": "New York, New York",
    "industries": [
     "AI"
@@ -7876,6 +7807,7 @@
    "remote_policy": "onsite-leaning",
    "functions": [
     "engineering",
+    "operations",
     "other",
     "product",
     "sales"
@@ -8056,8 +7988,8 @@
    ],
    "blurb": "Reface is an AI-powered app where people can swap faces in the videos and GIFs in just a few seconds.",
    "logo": "https://profiles.speedrun-talent-network.com/logo?d=reface.ai",
-   "stage": null,
-   "remote_policy": null,
+   "stage": "series-b",
+   "remote_policy": "remote-first",
    "functions": [
     "design"
    ],
@@ -8111,7 +8043,7 @@
    "url": "https://speedrun-talent-network.com/companies/resend",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 15,
+   "open_roles": 17,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise",
@@ -8276,7 +8208,7 @@
    "url": "https://speedrun-talent-network.com/companies/roblox",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 254,
+   "open_roles": 251,
    "location": "San Mateo, CA",
    "industries": [
     "Games",
@@ -8355,7 +8287,7 @@
    "blurb": "Flexible generative AI for image and video.",
    "logo": "https://cdn.a16zspeedrun.com/platform/companies/41c1aaa9-2b9a-4cad-9df5-6fd014c0ac17/logos/runware-social-logo-purple.png",
    "stage": "seed",
-   "remote_policy": "remote-first",
+   "remote_policy": "hybrid-friendly",
    "functions": [
     "design",
     "engineering",
@@ -8543,8 +8475,8 @@
    ],
    "blurb": "Digital food pharmacy that connects Healthcare providers and patients",
    "logo": "https://profiles.speedrun-talent-network.com/logo?d=seasonhealth.com",
-   "stage": null,
-   "remote_policy": null,
+   "stage": "seed",
+   "remote_policy": "onsite-leaning",
    "functions": [
     "engineering"
    ],
@@ -8569,7 +8501,7 @@
    "blurb": "What You Imagine is What You get.",
    "logo": "https://cdn.a16zspeedrun.com/platform/companies/5f1441c2-0445-4571-a980-64f690871646/logos/Sekai-Logo-small.png",
    "stage": "seed",
-   "remote_policy": "hybrid-friendly",
+   "remote_policy": "onsite-leaning",
    "functions": [
     "engineering",
     "product"
@@ -8721,7 +8653,7 @@
    "blurb": "Our team—comprised of former elite military operators, including Navy SEALs, Green Berets, Army Rangers, and Marine Raiders—delivers elite cognitive performance coaching to law enforcement agencies...",
    "logo": "https://profiles.speedrun-talent-network.com/logo?d=sharpperformance.com",
    "stage": "series-a",
-   "remote_policy": null,
+   "remote_policy": "remote-first",
    "functions": [
     "engineering",
     "operations",
@@ -8740,7 +8672,7 @@
    "url": "https://speedrun-talent-network.com/companies/shield-ai",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 723,
+   "open_roles": 722,
    "location": "San Diego, California",
    "industries": [
     "American Dynamism",
@@ -8749,7 +8681,7 @@
    "blurb": "Builds Hivemind, an AI pilot that flies drones and jets through GPS and comms jamming, plus its own V-BAT drone and X-BAT, an AI-piloted VTOL fighter jet, for the US and its allies.",
    "logo": "https://shield.ai/wp-content/uploads/2025/03/favicon.png",
    "stage": "growth",
-   "remote_policy": null,
+   "remote_policy": "onsite-leaning",
    "functions": [
     "design",
     "engineering",
@@ -8855,7 +8787,7 @@
    "url": "https://speedrun-talent-network.com/companies/skydio",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 197,
+   "open_roles": 150,
    "location": "San Mateo, California",
    "industries": [
     "AI",
@@ -8886,7 +8818,6 @@
     "Taiwan",
     "Tampere",
     "Tokyo",
-    "United States",
     "Zurich"
    ],
    "investors": [
@@ -9269,7 +9200,7 @@
    "blurb": "Building the world's first AI-powered, cross-border compliance engine.",
    "logo": "https://cdn.prod.website-files.com/6750a6d3239ddbf81847542b/691a226fb296f96efe46b1e9_big.png",
    "stage": "series-a",
-   "remote_policy": "hybrid-friendly",
+   "remote_policy": "onsite-leaning",
    "functions": [
     "engineering",
     "marketing",
@@ -9293,7 +9224,7 @@
    "url": "https://speedrun-talent-network.com/companies/spoton",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 57,
+   "open_roles": 56,
    "location": "Chicago, Illinois",
    "industries": [
     "Enterprise"
@@ -9303,7 +9234,6 @@
    "stage": "growth",
    "remote_policy": "onsite-leaning",
    "functions": [
-    "engineering",
     "operations",
     "other",
     "product",
@@ -9552,7 +9482,7 @@
    "url": "https://speedrun-talent-network.com/companies/stuut",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 25,
+   "open_roles": 27,
    "location": "San Francisco, California",
    "industries": [
     "AI",
@@ -9685,7 +9615,7 @@
    "blurb": "We are turning every corner of the world into a social fitness community.",
    "logo": "https://cdn.a16zspeedrun.com/platform/companies/53a183d9-69f3-46d8-ab49-40972b17f58d/logos/SweatPals_group_Logo_finals_3.png",
    "stage": "series-a",
-   "remote_policy": "hybrid-friendly",
+   "remote_policy": "onsite-leaning",
    "functions": [
     "marketing",
     "sales"
@@ -9752,7 +9682,7 @@
    "url": "https://speedrun-talent-network.com/companies/talkiatry",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 189,
+   "open_roles": 188,
    "location": "New York, New York",
    "industries": [
     "Bio Health",
@@ -9886,7 +9816,7 @@
    "url": "https://speedrun-talent-network.com/companies/tanium",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 70,
+   "open_roles": 71,
    "location": "Kirkland, Washington",
    "industries": [
     "Enterprise"
@@ -9919,6 +9849,7 @@
     "Reading",
     "Reston",
     "San Francisco",
+    "Seoul",
     "Singapore",
     "Suffolk",
     "Tokyo",
@@ -9968,7 +9899,7 @@
    "blurb": "Open-source durable execution platform: Workflows capture state at every step and resume exactly where they left off after failures, no manual recovery needed.",
    "logo": "https://temporal.io/apple-touch-icon.png",
    "stage": "growth",
-   "remote_policy": null,
+   "remote_policy": "remote-first",
    "functions": [
     "engineering",
     "marketing",
@@ -10256,7 +10187,7 @@
    "blurb": "Treeline is reinventing IT, security, and compliance operations for businesses by rebuilding the traditional IT services model with a software and AI-powered operating system.",
    "logo": "https://cdn.prod.website-files.com/698c972e863e32ea589386ce/69ca5f9aa911515c58733c8f_treeline_webclip.png",
    "stage": null,
-   "remote_policy": "onsite-leaning",
+   "remote_policy": "hybrid-friendly",
    "functions": [
     "marketing",
     "operations",
@@ -10331,7 +10262,7 @@
    "url": "https://speedrun-talent-network.com/companies/tutor-intelligence",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 64,
+   "open_roles": 57,
    "location": "Watertown, MA",
    "industries": [
     "AI",
@@ -10340,7 +10271,7 @@
    "blurb": "Robot workers that palletize, depalletize and pick cases and items in factories and warehouses, running on Tutor's own foundation models and billed by the hour.",
    "logo": "https://cdn.prod.website-files.com/68fa203de60162c631624d70/690be9731d2cafe911366204_Webclip.png",
    "stage": "series-a",
-   "remote_policy": null,
+   "remote_policy": "onsite-leaning",
    "functions": [
     "design",
     "engineering",
@@ -10467,7 +10398,7 @@
    "blurb": "Rebuilding AI compute from the physics up: analog, oscillator-based chips and the models designed to run on them, aiming for biology-scale energy efficiency.",
    "logo": "https://unconv.ai/wp-content/uploads/2026/07/cropped-Display-Picture.png",
    "stage": "series-a",
-   "remote_policy": "hybrid-friendly",
+   "remote_policy": "onsite-leaning",
    "functions": [
     "design",
     "engineering",
@@ -10690,7 +10621,7 @@
    "blurb": "Character universe from Gary Vaynerchuk: animated series, trading cards, comics, and digital collectibles built around a cast of VeeFriends.",
    "logo": "https://veefriends.com/apple-touch-icon.png",
    "stage": "seed",
-   "remote_policy": null,
+   "remote_policy": "onsite-leaning",
    "functions": [
     "design",
     "engineering",
@@ -10886,7 +10817,7 @@
    "blurb": "Westmag is the American manufacturer of drone motors and robot actuators, backed by Andreessen Horowitz, Founders Fund, Lux Capital, NFDG, Menlo Ventures, and other top investors.",
    "logo": "https://profiles.speedrun-talent-network.com/logo?d=westmag.com",
    "stage": "series-a",
-   "remote_policy": null,
+   "remote_policy": "onsite-leaning",
    "functions": [
     "design",
     "engineering",
@@ -10986,7 +10917,7 @@
    "blurb": "Supplies robotics labs and robotics companies with production-scale datasets, robotic systems and tooling for physical AI. Co-founders authored GELLO, used for teleoperation.",
    "logo": "https://profiles.speedrun-talent-network.com/logo?d=xdof.ai",
    "stage": "series-a",
-   "remote_policy": null,
+   "remote_policy": "onsite-leaning",
    "functions": [
     "engineering",
     "marketing",
@@ -11067,7 +10998,7 @@
    "blurb": "We're on a mission to simplify health plan administration from the ground up, starting with claims processing as a third-party administrator (TPA) for Plan Designers who create employer health...",
    "logo": "https://profiles.speedrun-talent-network.com/logo?d=yuzu.health",
    "stage": "series-a",
-   "remote_policy": null,
+   "remote_policy": "hybrid-friendly",
    "functions": [
     "engineering",
     "marketing",
@@ -11093,7 +11024,7 @@
    "blurb": "AI targeting layer that turns any existing weapon into a precision counter-drone system, neutralizing drone threats in under 2 seconds.",
    "logo": "https://cdn.prod.website-files.com/696ea47b69e2825585838949/69a02043ed8d4b1471a2eeb1_ZeroMark_Favicon_256x256.png",
    "stage": "series-a",
-   "remote_policy": null,
+   "remote_policy": "onsite-leaning",
    "functions": [
     "design",
     "engineering",
@@ -11117,7 +11048,7 @@
    "url": "https://speedrun-talent-network.com/companies/zipline",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 246,
+   "open_roles": 245,
    "location": "South San Francisco, CA",
    "industries": [
     "American Dynamism",
