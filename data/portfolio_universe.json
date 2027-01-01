@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-31T17:43:38Z",
+ "fetched_at": "2027-01-01T17:57:38Z",
  "source_fetched_at": {
-  "portfolio": "2026-12-31T17:43:38Z",
-  "speedrun": "2026-12-31T17:43:38Z",
-  "investments": "2026-12-31T17:43:38Z"
+  "portfolio": "2027-01-01T17:57:38Z",
+  "speedrun": "2027-01-01T17:57:38Z",
+  "investments": "2027-01-01T17:57:38Z"
  },
- "on_network": 352,
- "off_network": 996,
+ "on_network": 360,
+ "off_network": 989,
  "companies": [
   {
    "slug": "abridge",
@@ -565,7 +565,7 @@
    "url": "https://speedrun-talent-network.com/companies/anduril-industries",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 2637,
+   "open_roles": 2638,
    "location": "Costa Mesa, California",
    "industries": [
     "American Dynamism",
@@ -1099,6 +1099,59 @@
     "Andreessen Horowitz",
     "Initialized"
    ],
+   "on_network": true
+  },
+  {
+   "slug": "aztec",
+   "name": "Aztec",
+   "url": "https://speedrun-talent-network.com/companies/aztec",
+   "tier": "a16z",
+   "cohort": null,
+   "open_roles": 1,
+   "location": null,
+   "industries": [
+    "Crypto/Web3",
+    "Fintech"
+   ],
+   "blurb": "Aztec is a privacy-first Layer 2 built to bring confidential, programmable smart contracts to Ethereum.",
+   "logo": "https://dzh2zima160vx.cloudfront.net/logo/4de0c129838f2aa446f48e7e6bf35a28_224_160?Expires=1861920000&Signature=dBz~04AiEia7~XmTJOB421Kzt0lwe27GeBOiP7VwG9e5q7Vza0VlJpZbbCq6CkOyu8AeDU700iGTqsBCQ5yVgnhEaOJKtfaFuqJ3TXwtEc0tQSfbnkJa~AnUOCId6F6XTt1-OAUP0NJbYyzO2z4mWiR60rBdH1T3hc5~ZQtUAIHoS3nmQKoVCg52MQMYDxCTI1t1WmqC~SP2KI6jmMqytd96X1dXf9aT2bzaeU2SirUwE1~BvGqMs9bLJROoQQ~UCgl38TVD7kkuaOZT~65MTbd5a0lBdpemEVEmMH4AAf9DGXHSwv~DLpvSyx9KbnyJ7JdPb5fRsOJtpTZXU~t1kg__&Key-Pair-Id=APKAII5OVX4LZ3WT422Q",
+   "stage": null,
+   "remote_policy": null,
+   "functions": [
+    "operations"
+   ],
+   "cities": [
+    "London HQ"
+   ],
+   "investors": [],
+   "on_network": true,
+   "also": [
+    "a16z:aztec"
+   ],
+   "website": "https://aztec.network"
+  },
+  {
+   "slug": "backbone",
+   "name": "Backbone",
+   "url": "https://speedrun-talent-network.com/companies/backbone",
+   "tier": "a16z",
+   "cohort": null,
+   "open_roles": 3,
+   "location": null,
+   "industries": [
+    "AI"
+   ],
+   "blurb": "Backbone proactively reviews the full clinical record against live payer policies and contracts, pre-service and pre-bill: so every authorization and claim is complete, compliant, and fully...",
+   "logo": "https://dzh2zima160vx.cloudfront.net/logo/b2a275827a809152923067630c3bb104_304_160?Expires=1861920000&Signature=lAeefsbiS9niEPkDWb1M~7WuGF-f8B5nvVjH-ibhf02iNcV0F-1iER01auFMKeRONpV71XwQUjz2ClS8zMRM3gBmcHcgNWD-YQVsdpIDFjXpXcP5pWxna5HK3wrBfYTD5kvrNZFfmJ16xD3Kzg9ISlivOsuuDCxqBZWimYxFZSCMNULn79GkbccEh5AJ2QMvyIco30BS2nuwpGh3fOkgU11ALFZIJpUVGwOOkKbT7ubLcN-1qS83y~5LhH3J9Q~dMvocheAyJ2TR4VXW8DulfYqUL2rGWd2lhliP04qaF6t0-Iae60zr-3zwEzZEVi2zIywFChlPaDtSfoBYHJaxMg__&Key-Pair-Id=APKAII5OVX4LZ3WT422Q",
+   "stage": null,
+   "remote_policy": null,
+   "functions": [
+    "engineering"
+   ],
+   "cities": [
+    "San Francisco"
+   ],
+   "investors": [],
    "on_network": true
   },
   {
@@ -2103,7 +2156,7 @@
    "url": "https://speedrun-talent-network.com/companies/clerk",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 1,
+   "open_roles": 2,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise"
@@ -2113,7 +2166,8 @@
    "stage": "growth",
    "remote_policy": "remote-first",
    "functions": [
-    "engineering"
+    "engineering",
+    "sales"
    ],
    "cities": [
     "or In-Office in San Francisco"
@@ -2136,7 +2190,7 @@
    "url": "https://speedrun-talent-network.com/companies/clickup",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 35,
+   "open_roles": 37,
    "location": "Dublin, Ireland",
    "industries": [
     "Enterprise"
@@ -2314,7 +2368,7 @@
    "url": "https://speedrun-talent-network.com/companies/cognition-technologies",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 188,
+   "open_roles": 189,
    "location": "San Francisco, CA",
    "industries": [
     "AI",
@@ -2370,6 +2424,37 @@
     "a16z:cognition-ai"
    ],
    "website": "https://cognition.com/"
+  },
+  {
+   "slug": "concept",
+   "name": "Concept",
+   "url": "https://speedrun-talent-network.com/companies/concept",
+   "tier": "a16z",
+   "cohort": null,
+   "open_roles": 5,
+   "location": null,
+   "industries": [
+    "AI",
+    "Enterprise"
+   ],
+   "blurb": "Building Operator, the first company-aligned agent you hire for a job, not a task.",
+   "logo": "https://www.google.com/s2/favicons?domain=concept.dev&sz=128",
+   "stage": null,
+   "remote_policy": null,
+   "functions": [
+    "design",
+    "engineering",
+    "research"
+   ],
+   "cities": [
+    "San Francisco"
+   ],
+   "investors": [],
+   "on_network": true,
+   "also": [
+    "a16z:concept"
+   ],
+   "website": "https://www.concept.dev/"
   },
   {
    "slug": "concourse",
@@ -2603,7 +2688,7 @@
    "url": "https://speedrun-talent-network.com/companies/cresta",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 57,
+   "open_roles": 56,
    "location": "Sunnyvale, California",
    "industries": [
     "Enterprise"
@@ -3029,6 +3114,38 @@
    "website": "https://www.earnin.com/"
   },
   {
+   "slug": "ease-health",
+   "name": "Ease Health",
+   "url": "https://speedrun-talent-network.com/companies/ease-health",
+   "tier": "a16z",
+   "cohort": null,
+   "open_roles": 14,
+   "location": null,
+   "industries": [
+    "Bio Health"
+   ],
+   "blurb": "A transformational behavioral health EHR",
+   "logo": "https://dzh2zima160vx.cloudfront.net/logo/b59c914f15b05c3df06522a437327a0a_176_160?Expires=1861920000&Signature=M~eVqfSfpfky4pSx3Kn~kYUGwtiwTtQ9hqIgqZE1DeMU7R~xOPbae2HpQILe4VK2U3CteUSzcxKxS6jPXVlMIArV27uQS9JcRZA2LnkAVNWj713KaFEjYwaEtmKWvkrP6piqIvtlPew5af9JDx1ly1w6WqVYht8s~b35pjHH7UeTyvipfI9oh~svOS49DGLX80xnuW83-YYzSb~DPzfBOknjyk9wcyFc0a6vVO1WqEguuAh0YcGgfldwKMwNQdy70Nvpx-OVQyHWt2B0-VrWd95Ok0F5UVWvMqgp9bqYAiL--RtISoCsfh5yaWQSARbmUmongqCsgLRmy0tWp8oTcQ__&Key-Pair-Id=APKAII5OVX4LZ3WT422Q",
+   "stage": null,
+   "remote_policy": null,
+   "functions": [
+    "engineering",
+    "operations",
+    "other",
+    "sales"
+   ],
+   "cities": [
+    "New York",
+    "United States"
+   ],
+   "investors": [],
+   "on_network": true,
+   "also": [
+    "a16z:ease-health"
+   ],
+   "website": "https://easehealth.com"
+  },
+  {
    "slug": "eigenlayer",
    "name": "EigenLayer",
    "url": "https://speedrun-talent-network.com/companies/eigenlayer",
@@ -3154,7 +3271,7 @@
    "url": "https://speedrun-talent-network.com/companies/elevenlabs",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 66,
+   "open_roles": 63,
    "location": "New York, New York",
    "industries": [
     "Consumer"
@@ -4189,7 +4306,7 @@
    "url": "https://speedrun-talent-network.com/companies/freenome",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 29,
+   "open_roles": 28,
    "location": "Brisbane, California",
    "industries": [
     "Bio Health"
@@ -4580,7 +4697,7 @@
    "url": "https://speedrun-talent-network.com/companies/hadrian",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 194,
+   "open_roles": 193,
    "location": "Los Angeles, California",
    "industries": [
     "American Dynamism",
@@ -6268,6 +6385,38 @@
    "website": "https://labelbox.com/"
   },
   {
+   "slug": "larridin",
+   "name": "Larridin",
+   "url": "https://speedrun-talent-network.com/companies/larridin",
+   "tier": "a16z",
+   "cohort": null,
+   "open_roles": 6,
+   "location": "San Francisco, California",
+   "industries": [
+    "AI",
+    "Enterprise"
+   ],
+   "blurb": "Larridin is building the measurement and enablement layer for enterprise AI—helping organizations unlock literacy, engagement, and ROI from their AI investments.",
+   "logo": "https://dzh2zima160vx.cloudfront.net/logo/506f1f80576f49e9529fc2852bc765de_288_160?Expires=1861920000&Signature=FB9b-9tmNwQG~fbNIeH2aSXQqBlCvwfvacTKPy80IBshPBMpa5Gyr0ZOWI3Vx-5lLfXzfowk33KE0ld-aY7dTp2PsrdTwaQKZGt7-KVjvcZEu0gtT9NhH1BoRn1LP3hyAczp5TAnAqBD1hXClTicjH3oS9pKZT0levVUtOF7ZkmFCbVG19vySPQkHGt5Bgj2cbeVlBPpoPVNHZI64CxLrdS8SQizRKrjby10~SnnGRfTBYW0XuEdZ6xmnS-zXnHpx0b9awKaIdPF6nufVDuG3eRbqEJ9Gyw6o2oP3k4EPlt~2rkKsyFdLzm7BFob9tpu9YmdzbF~QZXf-5cda-415w__&Key-Pair-Id=APKAII5OVX4LZ3WT422Q",
+   "stage": null,
+   "remote_policy": null,
+   "functions": [
+    "engineering",
+    "other",
+    "sales"
+   ],
+   "cities": [
+    "Hamilton",
+    "South San Francisco"
+   ],
+   "investors": [],
+   "on_network": true,
+   "also": [
+    "a16z:larridin"
+   ],
+   "website": "https://www.larridin.com/"
+  },
+  {
    "slug": "lassie",
    "name": "Lassie",
    "url": "https://speedrun-talent-network.com/companies/lassie",
@@ -6369,7 +6518,7 @@
    "url": "https://speedrun-talent-network.com/companies/lightspark",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 6,
+   "open_roles": 5,
    "location": "Los Angeles, California",
    "industries": [
     "Fintech"
@@ -7171,7 +7320,6 @@
     "design",
     "engineering",
     "marketing",
-    "operations",
     "research"
    ],
    "cities": [
@@ -7595,7 +7743,7 @@
    "url": "https://speedrun-talent-network.com/companies/nash",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 25,
+   "open_roles": 24,
    "location": "San Francisco, California",
    "industries": [
     "Consumer"
@@ -7971,7 +8119,7 @@
    "url": "https://speedrun-talent-network.com/companies/opengov",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 72,
+   "open_roles": 71,
    "location": "Chicago, Illinois",
    "industries": [
     "American Dynamism",
@@ -8279,7 +8427,7 @@
    "url": "https://speedrun-talent-network.com/companies/pave",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 22,
+   "open_roles": 21,
    "location": "San Francisco, California",
    "industries": [
     "Enterprise",
@@ -8298,7 +8446,6 @@
    ],
    "cities": [
     "Krakow",
-    "Salt Lake City",
     "San Francisco"
    ],
    "investors": [],
@@ -8412,6 +8559,39 @@
    "website": "https://periodic.com/"
   },
   {
+   "slug": "petual",
+   "name": "Petual",
+   "url": "https://speedrun-talent-network.com/companies/petual",
+   "tier": "a16z",
+   "cohort": null,
+   "open_roles": 10,
+   "location": "San Francisco, California",
+   "industries": [
+    "AI"
+   ],
+   "blurb": "Petual is building the AI-powered platform for audit and compliance, transforming how enterprises manage SOX, operational, financial, and compliance risk.",
+   "logo": "https://dzh2zima160vx.cloudfront.net/logo/f0811ec9f958771576968a8eb3e631e9_240_160?Expires=1861920000&Signature=cHMqqL6ecOkX45-x~ckLL4lXt1kOBSn002K2j5KllqmHjmDpPubIDSjY6GVpb5o9971GU1Lz4oFoSVHxgzvVLtK~-DylqSDSbzbS55ZZQTxLOpmEa7gUGMYiL4PpQpd5FE8tisbBovoXVU48T6~JJfVw8x37dHsYM5kKlZO9pkQbKErbrhrYmgg9vNi-sdK2~Xv7riCAQynVOuu4uvCSY~b-Zs8BuiwF5yrCbpH4F4OEdNfqU3VOk7KfZJBVUk~1Oy-upX6nsCuo~JAGgCBtFowHdXPPo0F~M6knrWXieiebeQuP6JWf4e5m0LeShqawGP-NIuqElAWTxd0~pxp5AQ__&Key-Pair-Id=APKAII5OVX4LZ3WT422Q",
+   "stage": null,
+   "remote_policy": null,
+   "functions": [
+    "design",
+    "engineering",
+    "marketing",
+    "operations",
+    "sales"
+   ],
+   "cities": [
+    "New York",
+    "San Francisco"
+   ],
+   "investors": [],
+   "on_network": true,
+   "also": [
+    "a16z:petual"
+   ],
+   "website": "https://petual.com/"
+  },
+  {
    "slug": "phantom",
    "name": "Phantom",
    "url": "https://speedrun-talent-network.com/companies/phantom",
@@ -8515,7 +8695,7 @@
    "url": "https://speedrun-talent-network.com/companies/pindrop",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 12,
+   "open_roles": 10,
    "location": "Atlanta, GA",
    "industries": [
     "Security",
@@ -8528,8 +8708,6 @@
    "functions": [
     "engineering",
     "marketing",
-    "operations",
-    "other",
     "product",
     "research",
     "sales"
@@ -8942,7 +9120,7 @@
    "url": "https://speedrun-talent-network.com/companies/propel",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 3,
+   "open_roles": 4,
    "location": "Brooklyn, New York",
    "industries": [
     "American Dynamism",
@@ -8955,6 +9133,7 @@
    "functions": [
     "design",
     "engineering",
+    "marketing",
     "operations"
    ],
    "cities": [
@@ -9117,7 +9296,7 @@
    "url": "https://speedrun-talent-network.com/companies/radiant",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 127,
+   "open_roles": 126,
    "location": "El Segundo, California",
    "industries": [
     "Industrials",
@@ -9937,7 +10116,7 @@
    "url": "https://speedrun-talent-network.com/companies/sharp-performance",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 8,
+   "open_roles": 7,
    "location": "Carlsbad, CA",
    "industries": [
     "American Dynamism"
@@ -9953,7 +10132,6 @@
     "sales"
    ],
    "cities": [
-    "Carlsbad",
     "United States"
    ],
    "investors": [],
@@ -11066,6 +11244,41 @@
    "on_network": true
   },
   {
+   "slug": "tacit-labs",
+   "name": "Tacit Labs",
+   "url": "https://speedrun-talent-network.com/companies/tacit-labs",
+   "tier": "a16z",
+   "cohort": null,
+   "open_roles": 6,
+   "location": "San Francisco, California",
+   "industries": [
+    "AI",
+    "Infra"
+   ],
+   "blurb": "Tacit is an applied research lab at the intersection of AI and the life sciences.",
+   "logo": "https://dzh2zima160vx.cloudfront.net/profile/11a75e2f5ae5ac7065e58754a025c553_100_100?Expires=1893456000&Signature=FGeckPHxyzLUMgOFZbyldtJmVwWY5XCCf8GqOuwVYyJV-DI2RgF3YNAwY9isg~MorG-9RF0168VbRiKSMGoSbbBMEoJKdTiHcFvAT37jQ6YACtOeiKEI~pLiUkIpVqkQJI6qjBciCDcmAQJDCPMKmoQbKOzRei50S9jTkGRiHb-msskaTNTQBjo0ohUUYmuuGms~yd1VIUfW-7xM-5IEQ5TWF8-~cVtGVNJ~HCXt4n1SzSAsANgw0ZofhSBKbE1PUz-7S9gt0ZpDUDdloz2GnRM1xxXyj6DwxEHPc-WvtKyIbMaIl3HmJshJjfPufKZL7lEGzPt0kN-IKQF~-OWivA__&Key-Pair-Id=APKAII5OVX4LZ3WT422Q",
+   "stage": null,
+   "remote_policy": null,
+   "functions": [
+    "engineering",
+    "operations",
+    "product",
+    "research"
+   ],
+   "cities": [
+    "San Francisco"
+   ],
+   "investors": [],
+   "on_network": true,
+   "aliases": [
+    "Tacit Labs Inc"
+   ],
+   "also": [
+    "a16z:tacit-labs-inc"
+   ],
+   "website": "https://tacitlabs.co"
+  },
+  {
    "slug": "tako",
    "name": "Tako",
    "url": "https://speedrun-talent-network.com/companies/tako",
@@ -11104,7 +11317,7 @@
    "url": "https://speedrun-talent-network.com/companies/talkiatry",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 188,
+   "open_roles": 191,
    "location": "New York, New York",
    "industries": [
     "Bio Health",
@@ -11176,6 +11389,7 @@
     "Rhode Island",
     "Salt Lake City",
     "San Antonio",
+    "San Francisco",
     "Seattle",
     "South Carolina",
     "South Dakota",
@@ -11513,7 +11727,7 @@
    "url": "https://speedrun-talent-network.com/companies/the-better-money-company",
    "tier": "a16z",
    "cohort": null,
-   "open_roles": 7,
+   "open_roles": 5,
    "location": "New York, New York",
    "industries": [
     "Fintech"
@@ -11524,7 +11738,9 @@
    "remote_policy": "onsite-leaning",
    "functions": [
     "engineering",
-    "other"
+    "other",
+    "product",
+    "sales"
    ],
    "cities": [
     "New York"
@@ -12471,6 +12687,40 @@
    "website": "https://www.wonderschool.com"
   },
   {
+   "slug": "world-mechanics",
+   "name": "World Mechanics",
+   "url": "https://speedrun-talent-network.com/companies/world-mechanics",
+   "tier": "a16z",
+   "cohort": null,
+   "open_roles": 12,
+   "location": null,
+   "industries": [
+    "Infra"
+   ],
+   "blurb": "World Mechanics develops interpretability methods for physical AI, helping teams understand how models perceive the world, diagnose failures, and improve systems before deployment.",
+   "logo": "https://worldmechanics.ai/apple-touch-icon.png",
+   "stage": null,
+   "remote_policy": null,
+   "functions": [
+    "engineering",
+    "marketing",
+    "operations",
+    "other",
+    "research",
+    "sales"
+   ],
+   "cities": [
+    "Berkeley",
+    "San Francisco"
+   ],
+   "investors": [],
+   "on_network": true,
+   "also": [
+    "a16z:world-mechanics"
+   ],
+   "website": "https://worldmechanics.ai"
+  },
+  {
    "slug": "wrapbook",
    "name": "Wrapbook",
    "url": "https://speedrun-talent-network.com/companies/wrapbook",
@@ -12749,21 +12999,6 @@
    "first_funded": "2026-12-15 00:00:00"
   },
   {
-   "slug": "a16z:tacit-labs-inc",
-   "name": "Tacit Labs Inc",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": "Tacit Labs builds evaluations that test how AI agents make decisions across drug discovery and development, identifying weaknesses and the experimental data needed to improve performance.",
-   "url": "https://a16z.com/companies/tacit-labs-inc/",
-   "website": "https://tacitlabs.co",
-   "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/12/logo_001Up00000RyiDBIAZ-20261201191419.svg",
-   "focus_areas": [
-    "Infra"
-   ],
-   "first_funded": "2026-12-10 00:00:00"
-  },
-  {
    "slug": "a16z:kaon",
    "name": "Kaon",
    "tier": "a16z",
@@ -12792,36 +13027,6 @@
     "Growth"
    ],
    "first_funded": "2026-12-09 00:00:00"
-  },
-  {
-   "slug": "a16z:world-mechanics",
-   "name": "World Mechanics",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": "World Mechanics develops interpretability methods for physical AI, helping teams understand how models perceive the world, diagnose failures, and improve systems before deployment.",
-   "url": "https://a16z.com/companies/world-mechanics/",
-   "website": "https://worldmechanics.ai",
-   "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/12/logo_001Uh00001D2Fe6IAF-20261208171340.svg",
-   "focus_areas": [
-    "Infra"
-   ],
-   "first_funded": "2026-12-09 00:00:00"
-  },
-  {
-   "slug": "a16z:concept",
-   "name": "Concept",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": "Concept builds Operator, an AI agent that learns a company’s goals and workflows, identifies work that needs attention, and completes it across connected business tools.",
-   "url": "https://a16z.com/companies/concept/",
-   "website": "https://www.concept.dev/",
-   "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/12/logo_0018b000026I6sWAAS-20261209142351.svg",
-   "focus_areas": [
-    "Enterprise"
-   ],
-   "first_funded": "2026-12-08 00:00:00"
   },
   {
    "slug": "a16z:formal",
@@ -13348,21 +13553,6 @@
     "Frontier"
    ],
    "first_funded": "2022-04-19 00:00:00"
-  },
-  {
-   "slug": "a16z:aztec",
-   "name": "Aztec",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": "Aztec develops an ethereum trading protocol that enables private transactions across the public blockchain. Aztec develops an ethereum trading protocol that enables private transactions across the public blockchain. Its renowned research team is the force behind PLONK, the lightning-fast standard in zero-knowledge technologies. The team has brought multiple R&D breakthroughs to Layer 2 on Ethereum",
-   "url": "https://a16z.com/companies/aztec/",
-   "website": "https://aztec.network",
-   "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2023/09/logo_0011E00001j8u21-20230417220802.svg",
-   "focus_areas": [
-    "Frontier"
-   ],
-   "first_funded": "2025-12-15 00:00:00"
   },
   {
    "slug": "a16z:babylon",
@@ -14677,21 +14867,6 @@
    "first_funded": "2018-09-17 00:00:00"
   },
   {
-   "slug": "a16z:ease-health",
-   "name": "Ease Health",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": "Vertical operating system for behavioral health, including EHR, RCM, and AI solutions",
-   "url": "https://a16z.com/companies/ease-health/",
-   "website": "https://easehealth.com",
-   "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/02/logo_001Up00000QXR8wIAH-20260225204446.svg",
-   "focus_areas": [
-    "Bio + Health"
-   ],
-   "first_funded": "2026-03-02 00:00:00"
-  },
-  {
    "slug": "a16z:eclypsium-inc",
    "name": "Eclypsium, Inc.",
    "tier": "a16z",
@@ -15995,21 +16170,6 @@
    "first_funded": "2021-02-05 00:00:00"
   },
   {
-   "slug": "a16z:larridin",
-   "name": "Larridin",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": null,
-   "url": "https://a16z.com/companies/larridin/",
-   "website": "https://www.larridin.com/",
-   "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2025/04/logo_001Up00000AP8JCIA1-20250401181643.svg",
-   "focus_areas": [
-    "Enterprise"
-   ],
-   "first_funded": "2024-09-17 00:00:00"
-  },
-  {
    "slug": "a16z:layerzero",
    "name": "LayerZero",
    "tier": "a16z",
@@ -17252,21 +17412,6 @@
     "Enterprise"
    ],
    "first_funded": "2018-04-20 00:00:00"
-  },
-  {
-   "slug": "a16z:petual",
-   "name": "Petual",
-   "tier": "a16z",
-   "on_network": false,
-   "location": null,
-   "blurb": "Petual's AI agents deliver audit testing results from any dataset in minutes, with better than human precision.",
-   "url": "https://a16z.com/companies/petual/",
-   "website": "https://petual.com/",
-   "logo": "https://d1lamhf6l6yk6d.cloudfront.net/uploads/2026/03/logo_001Up000007SmAXIA0-20260319110201.svg",
-   "focus_areas": [
-    "Fintech"
-   ],
-   "first_funded": "2026-04-23 00:00:00"
   },
   {
    "slug": "a16z:phaze",
